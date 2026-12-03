@@ -243,7 +243,7 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Other / not yet classified"
+    "dataType": "Censored event-time data"
   },
   {
     "id": "7",
@@ -722,7 +722,7 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Other / not yet classified"
+    "dataType": "Clinical trial design"
   },
   {
     "id": "31",
@@ -743,7 +743,7 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Other / not yet classified"
+    "dataType": "Censored event-time data"
   },
   {
     "id": "32",
@@ -764,6 +764,6 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Other / not yet classified"
+    "dataType": "Censored event-time data"
   }
 ];

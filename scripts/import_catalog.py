@@ -87,6 +87,7 @@ TOPIC_RULES = [
 # added as the catalog expands into other research areas and observation schemes.
 DATA_TYPE_RULES = [
     ("Prognostic model evaluation", ["c-index", "c index", "concordance index", "prognostic models", "predictive accuracy"]),
+    ("Clinical trial design", ["clinical trial", "trial design", "trial designs"]),
     ("Current status data", ["current status", "current-status", "examined once", "single monitoring", "at one examination", "single scheduled sacrifice"]),
     ("Interval-censored data", ["interval-censored", "interval censored", "between two events"]),
     ("Tumor-incidence data", ["tumor incidence", "tumorigenicity", "carcinogenesis"]),
@@ -94,7 +95,11 @@ DATA_TYPE_RULES = [
     ("Binary response data", ["binary response", "binary choice"]),
     ("Binary characteristic data", ["binary characteristic", "binary data"]),
     ("Threshold / incomplete-information data", ["above or below a threshold", "incomplete information"]),
-    ("Censored event-time data", ["censoring", "failure time", "event-time"]),
+    ("Censored event-time data", [
+        "censoring", "censored data", "censored survival", "survival time",
+        "failure time", "event-time", "time-to-event", "time to event",
+        "kaplan-meier", "kaplan–meier",
+    ]),
 ]
 
 
