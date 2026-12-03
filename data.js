@@ -13,7 +13,8 @@ window.PAPER_CATALOG = [
         "english": "Binary outcomes",
         "chinese": "二元結果；是否發病；二元反應"
       }
-    ]
+    ],
+    "dataType": "Binary characteristic data"
   },
   {
     "id": "2",
@@ -29,7 +30,8 @@ window.PAPER_CATALOG = [
         "english": "Binary outcomes",
         "chinese": "二元結果；是否發病；二元反應"
       }
-    ]
+    ],
+    "dataType": "Correlated binary outcomes"
   },
   {
     "id": "3",
@@ -45,7 +47,8 @@ window.PAPER_CATALOG = [
         "english": "Nonparametric inference",
         "chinese": "無母數推論；NPMLE；單調估計"
       }
-    ]
+    ],
+    "dataType": "Threshold / incomplete-information data"
   },
   {
     "id": "8",
@@ -65,7 +68,8 @@ window.PAPER_CATALOG = [
         "english": "Binary outcomes",
         "chinese": "二元結果；是否發病；二元反應"
       }
-    ]
+    ],
+    "dataType": "Binary response data"
   },
   {
     "id": "4",
@@ -85,7 +89,8 @@ window.PAPER_CATALOG = [
         "english": "Binary outcomes",
         "chinese": "二元結果；是否發病；二元反應"
       }
-    ]
+    ],
+    "dataType": "Tumor-incidence data"
   },
   {
     "id": "1",
@@ -109,7 +114,8 @@ window.PAPER_CATALOG = [
         "english": "Regression models",
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
-    ]
+    ],
+    "dataType": "Interval-censored data"
   },
   {
     "id": "7",
@@ -133,7 +139,8 @@ window.PAPER_CATALOG = [
         "english": "Binary outcomes",
         "chinese": "二元結果；是否發病；二元反應"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "6",
@@ -153,7 +160,8 @@ window.PAPER_CATALOG = [
         "english": "Survival analysis",
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "9",
@@ -181,7 +189,8 @@ window.PAPER_CATALOG = [
         "english": "Binary outcomes",
         "chinese": "二元結果；是否發病；二元反應"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "10",
@@ -205,7 +214,8 @@ window.PAPER_CATALOG = [
         "english": "Regression models",
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
-    ]
+    ],
+    "dataType": "Interval-censored data"
   },
   {
     "id": "11",
@@ -233,7 +243,8 @@ window.PAPER_CATALOG = [
         "english": "Regression models",
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "15",
@@ -246,6 +257,10 @@ window.PAPER_CATALOG = [
     "year": 1996,
     "topics": [
       {
+        "english": "Current status data",
+        "chinese": "現況資料；每人只檢查一次；只知道檢查時是否已發病"
+      },
+      {
         "english": "Survival analysis",
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       },
@@ -257,7 +272,8 @@ window.PAPER_CATALOG = [
         "english": "Binary outcomes",
         "chinese": "二元結果；是否發病；二元反應"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "14",
@@ -277,7 +293,8 @@ window.PAPER_CATALOG = [
         "english": "Survival analysis",
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "12",
@@ -301,7 +318,8 @@ window.PAPER_CATALOG = [
         "english": "Regression models",
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
-    ]
+    ],
+    "dataType": "Interval-censored data"
   },
   {
     "id": "13",
@@ -329,7 +347,8 @@ window.PAPER_CATALOG = [
         "english": "Regression models",
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
-    ]
+    ],
+    "dataType": "Interval-censored data"
   },
   {
     "id": "16",
@@ -357,7 +376,8 @@ window.PAPER_CATALOG = [
         "english": "Regression models",
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "22",
@@ -381,7 +401,8 @@ window.PAPER_CATALOG = [
         "english": "Nonparametric inference",
         "chinese": "無母數推論；NPMLE；單調估計"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "21",
@@ -413,7 +434,8 @@ window.PAPER_CATALOG = [
         "english": "Regression models",
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "20",
@@ -437,7 +459,8 @@ window.PAPER_CATALOG = [
         "english": "Nonparametric inference",
         "chinese": "無母數推論；NPMLE；單調估計"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "18",
@@ -457,7 +480,8 @@ window.PAPER_CATALOG = [
         "english": "Survival analysis",
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "19",
@@ -481,7 +505,8 @@ window.PAPER_CATALOG = [
         "english": "Nonparametric inference",
         "chinese": "無母數推論；NPMLE；單調估計"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   },
   {
     "id": "17",
@@ -505,6 +530,7 @@ window.PAPER_CATALOG = [
         "english": "Binary outcomes",
         "chinese": "二元結果；是否發病；二元反應"
       }
-    ]
+    ],
+    "dataType": "Current status data"
   }
 ];

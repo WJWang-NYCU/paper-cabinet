@@ -68,7 +68,19 @@ function render() {
     const section = document.createElement('section'); section.className = 'area';
     const heading = document.createElement('h2'); heading.className = 'area-title'; heading.textContent = area;
     section.append(heading);
-    papers.forEach(paper => section.append(makePaper(paper)));
+    const byDataType = new Map();
+    papers.forEach(paper => {
+      const dataType = paper.dataType || 'Other / not yet classified';
+      if (!byDataType.has(dataType)) byDataType.set(dataType, []);
+      byDataType.get(dataType).push(paper);
+    });
+    [...byDataType.entries()].sort(([a], [b]) => a.localeCompare(b)).forEach(([dataType, typedPapers]) => {
+      const group = document.createElement('section'); group.className = 'data-type';
+      const subheading = document.createElement('h3'); subheading.className = 'data-type-title'; subheading.textContent = dataType;
+      group.append(subheading);
+      typedPapers.forEach(paper => group.append(makePaper(paper)));
+      section.append(group);
+    });
     catalogElement.append(section);
   });
 }
