@@ -52,6 +52,10 @@ def read_sheet(path):
 
 
 TOPIC_RULES = [
+    ("Long-term survival", "長期存活；持久療效；無治療存活；功能性治癒", [
+        "long-term survival", "durable survival", "survival plateau", "survival plateaus",
+        "treatment-free survival", "functional cure",
+    ]),
     ("Current status data", "現況資料；每人只檢查一次；只知道檢查時是否已發病", [
         "current status", "current-status", "examined once", "single monitoring", "at one examination",
         "status at examination", "single scheduled sacrifice",
@@ -60,7 +64,7 @@ TOPIC_RULES = [
         "interval-censored", "interval censored", "between two events", "failure-time",
     ]),
     ("Survival analysis", "存活分析；事件時間；發病時間；設限資料", [
-        "survival", "failure time", "event-time", "censoring", "tumor incidence",
+        "survival analysis", "failure time", "event-time", "censoring", "tumor incidence",
     ]),
     ("Semiparametric inference", "半參數推論；未知基線函數；效率界", [
         "semiparametric", "efficiency bound", "information bound", "one-step estimator",

@@ -8,12 +8,7 @@ window.PAPER_CATALOG = [
     "summary": "This position paper identifies challenges in demonstrating long-term immunotherapy benefit for health technology assessment. It discusses survival extrapolation, immature data, surrogate outcomes and real-world evidence.",
     "area": "Clinical oncology",
     "year": 2020,
-    "topics": [
-      {
-        "english": "Survival analysis",
-        "chinese": "存活分析；事件時間；發病時間；設限資料"
-      }
-    ],
+    "topics": [],
     "dataType": "Other / not yet classified"
   },
   {
@@ -27,8 +22,8 @@ window.PAPER_CATALOG = [
     "year": 2020,
     "topics": [
       {
-        "english": "Survival analysis",
-        "chinese": "存活分析；事件時間；發病時間；設限資料"
+        "english": "Long-term survival",
+        "chinese": "長期存活；持久療效；無治療存活；功能性治癒"
       }
     ],
     "dataType": "Other / not yet classified"
