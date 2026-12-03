@@ -53,6 +53,7 @@ function makePaper(paper) {
   fragment.querySelector('.paper-title').textContent = paper.title;
   fragment.querySelector('.authors').textContent = paper.authors;
   fragment.querySelector('.publication').textContent = paper.journal;
+  fragment.querySelector('.classification').textContent = `Filed under: ${paper.area} → ${paper.dataType || 'Unclassified'}`;
   const link = fragment.querySelector('.paper-link');
   link.href = paper.url;
   const summary = fragment.querySelector('.summary');
