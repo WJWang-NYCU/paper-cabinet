@@ -52,6 +52,9 @@ def read_sheet(path):
 
 
 TOPIC_RULES = [
+    ("C-index", "一致性指數；預後模型辨識力；concordance", [
+        "c-index", "c index", "concordance index", "concordance for prognostic",
+    ]),
     ("Long-term survival", "長期存活；持久療效；無治療存活；功能性治癒", [
         "long-term survival", "durable survival", "survival plateau", "survival plateaus",
         "treatment-free survival", "functional cure",

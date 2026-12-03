@@ -49,7 +49,12 @@ window.PAPER_CATALOG = [
     "summary": "This conference abstract compares AI-generated and human-generated renal tumor centrality scores from preoperative CT scans. It evaluates agreement and prediction of tumor features and surgical approach.",
     "area": "Clinical oncology",
     "year": 2023,
-    "topics": [],
+    "topics": [
+      {
+        "english": "C-index",
+        "chinese": "一致性指數；預後模型辨識力；concordance"
+      }
+    ],
     "dataType": "Clinical review / outcome perspective"
   },
   {
@@ -666,6 +671,10 @@ window.PAPER_CATALOG = [
     "area": "Survival analysis",
     "year": 2014,
     "topics": [
+      {
+        "english": "C-index",
+        "chinese": "一致性指數；預後模型辨識力；concordance"
+      },
       {
         "english": "Survival analysis",
         "chinese": "存活分析；事件時間；發病時間；設限資料"
