@@ -55,7 +55,7 @@ window.PAPER_CATALOG = [
         "chinese": "一致性指數；預後模型辨識力；concordance"
       }
     ],
-    "dataType": "Clinical review / outcome perspective"
+    "dataType": "Prognostic model evaluation"
   },
   {
     "id": "24",
@@ -680,7 +680,7 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Censored event-time data"
+    "dataType": "Prognostic model evaluation"
   },
   {
     "id": "33",

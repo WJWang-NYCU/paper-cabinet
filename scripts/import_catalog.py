@@ -86,6 +86,7 @@ TOPIC_RULES = [
 # The first matching rule supplies the primary browsing folder. New rules can be
 # added as the catalog expands into other research areas and observation schemes.
 DATA_TYPE_RULES = [
+    ("Prognostic model evaluation", ["c-index", "c index", "concordance index", "prognostic models", "predictive accuracy"]),
     ("Current status data", ["current status", "current-status", "examined once", "single monitoring", "at one examination", "single scheduled sacrifice"]),
     ("Interval-censored data", ["interval-censored", "interval censored", "between two events"]),
     ("Tumor-incidence data", ["tumor incidence", "tumorigenicity", "carcinogenesis"]),
