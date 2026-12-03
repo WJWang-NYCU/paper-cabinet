@@ -158,6 +158,11 @@ def main():
         }
         paper["topics"] = infer_topics(paper)
         paper["dataType"] = infer_data_type(paper)
+        # Survival analysis is the catalog's broad subject, not a useful
+        # browsing bucket. Surface the specific observation scheme or method
+        # under a shared methodology collection instead.
+        if paper["area"] == "Survival analysis":
+            paper["area"] = "Statistical methodology"
         # Keep C-index and concordance papers together as one methodological
         # collection, regardless of their clinical or survival-analysis origin.
         if any(topic["english"] == "C-index" for topic in paper["topics"]):

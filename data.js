@@ -181,7 +181,7 @@ window.PAPER_CATALOG = [
     "journal": "Journal of the American Statistical Association (1984)",
     "url": "https://doi.org/10.1080/01621459.1984.10478091",
     "summary": "McKnight and Crowley examine when occult tumor incidence rates can be compared across groups in animal studies. They show how survival and scheduled sacrifice data inform those comparisons and why comparisons based on tumor prevalence can be biased.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1984,
     "topics": [
       {
@@ -202,7 +202,7 @@ window.PAPER_CATALOG = [
     "journal": "Biometrics (1986)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3814726/",
     "summary": "Finkelstein extends proportional hazards regression to interval-censored failure times. Testing whether a regression coefficient is zero yields a generalization of the log-rank test for comparing survival curves.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1986,
     "topics": [
       {
@@ -227,7 +227,7 @@ window.PAPER_CATALOG = [
     "journal": "Scandinavian Journal of Statistics (1987)",
     "url": "https://www.jstor.org/stable/4616062",
     "summary": "This paper studies nonparametric regression for censored survival times, allowing the survival distribution to vary with covariates.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1987,
     "topics": [
       {
@@ -252,7 +252,7 @@ window.PAPER_CATALOG = [
     "journal": "Biometrics (1991)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/1912267/",
     "summary": "Dinse estimates tumor incidence when tumors are detected at necropsy and the cause of death is unknown. Assuming a constant difference in mortality rates between tumor-bearing and tumor-free animals permits likelihood analysis with a single scheduled sacrifice.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1991,
     "topics": [
       {
@@ -277,7 +277,7 @@ window.PAPER_CATALOG = [
     "journal": "Journal of the American Statistical Association (1993)",
     "url": "https://doi.org/10.1080/01621459.1993.10476432",
     "summary": "Each subject is examined once, revealing the cumulative event count but not the event times. The authors develop a test for comparing mean count functions across groups and illustrate it with multiple-tumor data.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1993,
     "topics": [
       {
@@ -298,7 +298,7 @@ window.PAPER_CATALOG = [
     "journal": "Statistics & Probability Letters (1995)",
     "url": "https://www.sciencedirect.com/science/article/pii/016771529400180G",
     "summary": "Two rank-based procedures estimate regression coefficients when each observation indicates only whether the event occurred before examination. The authors establish consistency while leaving the error distribution unspecified.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1995,
     "topics": [
       {
@@ -327,7 +327,7 @@ window.PAPER_CATALOG = [
     "journal": "Biometrika (1995)",
     "url": "https://doi.org/10.1093/biomet/82.3.501",
     "summary": "The authors use score statistics to estimate covariate effects and construct confidence intervals in an accelerated failure time model for interval-censored observations. They explore an adaptive procedure that estimates the optimal score within this class.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1995,
     "topics": [
       {
@@ -352,7 +352,7 @@ window.PAPER_CATALOG = [
     "journal": "Journal of the American Statistical Association (1996)",
     "url": "https://doi.org/10.1080/01621459.1996.10476939",
     "summary": "The authors estimate covariate effects on the odds of failure by a given time when each subject is examined once. They approximate the baseline log odds with a step function and show that the resulting regression estimates attain the semiparametric efficiency bound.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1996,
     "topics": [
       {
@@ -381,7 +381,7 @@ window.PAPER_CATALOG = [
     "journal": "Lifetime Data Analysis (1996)",
     "url": "https://doi.org/10.1007/BF00128570",
     "summary": "Using a seroprevalence survey, the authors compare nonparametric, parametric and spline-based approaches to estimating age-specific immunization rates. They also examine the assumptions needed to estimate the basic reproduction number.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1996,
     "topics": [
       {
@@ -410,7 +410,7 @@ window.PAPER_CATALOG = [
     "journal": "Book chapter in Lifetime Data: Models in Reliability and Survival Analysis (1996)",
     "url": "https://doi.org/10.1007/978-1-4757-5654-8_20",
     "summary": "The chapter reviews two extensions of current status data: incomplete observation of the time origin and observation of a more complex stochastic process at a single monitoring time.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1996,
     "topics": [
       {
@@ -431,7 +431,7 @@ window.PAPER_CATALOG = [
     "journal": "Lifetime Data Analysis (1997)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9384627/",
     "summary": "The authors use covariates to estimate the marginal distribution of the time between two events when the second event is interval censored. They extend a one-step estimation procedure and derive an influence curve for constructing confidence intervals.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1997,
     "topics": [
       {
@@ -456,7 +456,7 @@ window.PAPER_CATALOG = [
     "journal": "Journal of the American Statistical Association (1997)",
     "url": "https://doi.org/10.1080/01621459.1997.10474050",
     "summary": "The authors fit a proportional-odds model to interval-censored event times by approximating the baseline function with monotone piecewise linear functions. They show that the regression coefficient estimator attains the semiparametric information bound.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1997,
     "topics": [
       {
@@ -485,7 +485,7 @@ window.PAPER_CATALOG = [
     "journal": "Lifetime Data Analysis (1998)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9567054/",
     "summary": "Shiboski combines generalized additive modeling with isotonic regression to estimate the baseline event-time distribution and covariate effects jointly. Applications include breastfeeding duration and HIV transmission.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1998,
     "topics": [
       {
@@ -514,7 +514,7 @@ window.PAPER_CATALOG = [
     "journal": "Lifetime Data Analysis (1998)",
     "url": "https://doi.org/10.1023/A:1009660226816",
     "summary": "An empirical-process identity provides a way to establish consistency and efficiency of nonparametric and regularized maximum likelihood estimators. Examples cover right censoring, current status data and mixtures of the two observation schemes.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1998,
     "topics": [
       {
@@ -539,7 +539,7 @@ window.PAPER_CATALOG = [
     "journal": "Journal of the American Statistical Association (1998)",
     "url": "https://doi.org/10.1080/01621459.1998.10473721",
     "summary": "The authors use covariate histories and inverse probability of censoring weights to estimate the marginal failure-time distribution under coarsening at random. With a correctly specified monitoring model, a one-step estimator retains consistency and achieves local efficiency when the conditional failure-time model is also correct.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1998,
     "topics": [
       {
@@ -572,7 +572,7 @@ window.PAPER_CATALOG = [
     "journal": "Journal of the Royal Statistical Society: Series B (Statistical Methodology) (1999)",
     "url": "https://doi.org/10.1111/1467-9868.00174",
     "summary": "Sun compares treatment groups when each subject is examined once and the distribution of examination times differs between groups. He derives the asymptotic distribution of the test and illustrates it with tumorigenicity data.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 1999,
     "topics": [
       {
@@ -597,7 +597,7 @@ window.PAPER_CATALOG = [
     "journal": "Biometrika (2000)",
     "url": "https://doi.org/10.1093/biomet/87.1.218",
     "summary": "Betensky examines when examination times can be ignored in estimating the event-time distribution. The constant-sum condition permits identification, whereas monotonicity of the observed event probability alone does not.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 2000,
     "topics": [
       {
@@ -618,7 +618,7 @@ window.PAPER_CATALOG = [
     "journal": "Biometrika (2000)",
     "url": "https://doi.org/10.1093/biomet/87.1.61",
     "summary": "The authors estimate the distribution of time from exposure to infection when the time origin is uncertain and infection status is observed at one examination. They develop an algorithm for the nonparametric maximum likelihood estimator and apply it to the California Partners’ Study.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 2000,
     "topics": [
       {
@@ -643,7 +643,7 @@ window.PAPER_CATALOG = [
     "journal": "Biometrics (2001)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/11414562/",
     "summary": "The authors combine disease status at examination with recalled age at first diagnosis to distinguish disease onset from detection. They use uterine fibroid data to study age-specific incidence and the delay to diagnosis.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 2001,
     "topics": [
       {
@@ -689,7 +689,7 @@ window.PAPER_CATALOG = [
     "journal": "Book chapter in From Statistics to Mathematical Finance: Festschrift in Honour of Winfried Stute (2017)",
     "url": "https://doi.org/10.1007/978-3-319-50986-0_2",
     "summary": "This chapter reviews Kaplan–Meier integrals for estimating functionals of the joint distribution of event times and covariates under right censoring. Applications include transition probabilities in non-Markov illness-death models.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 2017,
     "topics": [
       {
@@ -710,7 +710,7 @@ window.PAPER_CATALOG = [
     "journal": "Journal of Hematology & Oncology (2020)",
     "url": "https://doi.org/10.1186/s13045-020-0847-x",
     "summary": "The authors investigate how a mixture of responders and nonresponders can produce non-proportional hazards and reduce trial power. They propose incorporating a prespecified responder proportion into trial design and analysis.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 2020,
     "topics": [
       {
@@ -731,7 +731,7 @@ window.PAPER_CATALOG = [
     "journal": "Journal of Biomedical Informatics (2022)",
     "url": "https://doi.org/10.1016/j.jbi.2022.104117",
     "summary": "CondiS imputes censored survival times using conditional survival distributions derived from Kaplan–Meier estimates. A covariate-based extension uses machine learning to support downstream prediction.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 2022,
     "topics": [
       {
@@ -752,7 +752,7 @@ window.PAPER_CATALOG = [
     "journal": "Stats (2022)",
     "url": "https://doi.org/10.3390/stats5040066",
     "summary": "The authors use kernel weights to estimate survival conditional on functional predictors. They establish asymptotic properties and select bandwidths using a time-dependent Brier score.",
-    "area": "Survival analysis",
+    "area": "Statistical methodology",
     "year": 2022,
     "topics": [
       {
