@@ -108,6 +108,10 @@ def infer_data_type(record):
     for label, terms in DATA_TYPE_RULES:
         if any(term in corpus for term in terms):
             return label
+    # Clinical reviews and outcome perspectives are not statistical data sets.
+    # Give them a reader-facing record type instead of the generic fallback.
+    if record.get("area") == "Clinical oncology":
+        return "Clinical review / outcome perspective"
     return "Other / not yet classified"
 
 

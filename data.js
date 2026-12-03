@@ -9,7 +9,7 @@ window.PAPER_CATALOG = [
     "area": "Clinical oncology",
     "year": 2020,
     "topics": [],
-    "dataType": "Other / not yet classified"
+    "dataType": "Clinical review / outcome perspective"
   },
   {
     "id": "23",
@@ -26,7 +26,7 @@ window.PAPER_CATALOG = [
         "chinese": "長期存活；持久療效；無治療存活；功能性治癒"
       }
     ],
-    "dataType": "Other / not yet classified"
+    "dataType": "Clinical review / outcome perspective"
   },
   {
     "id": "25",
@@ -38,7 +38,7 @@ window.PAPER_CATALOG = [
     "area": "Clinical oncology",
     "year": 2023,
     "topics": [],
-    "dataType": "Other / not yet classified"
+    "dataType": "Clinical review / outcome perspective"
   },
   {
     "id": "35",
@@ -50,7 +50,7 @@ window.PAPER_CATALOG = [
     "area": "Clinical oncology",
     "year": 2023,
     "topics": [],
-    "dataType": "Other / not yet classified"
+    "dataType": "Clinical review / outcome perspective"
   },
   {
     "id": "24",
@@ -62,7 +62,7 @@ window.PAPER_CATALOG = [
     "area": "Clinical oncology",
     "year": 2024,
     "topics": [],
-    "dataType": "Other / not yet classified"
+    "dataType": "Clinical review / outcome perspective"
   },
   {
     "id": "5",
