@@ -1,5 +1,75 @@
 window.PAPER_CATALOG = [
   {
+    "id": "29",
+    "title": "Current challenges for assessing the long-term clinical benefit of cancer immunotherapy: a multi-stakeholder perspective",
+    "authors": "Casey Quinn, Louis P. Garrison, Anja K. Pownell, Michael B. Atkins, Gérard de Pouvourville, Kevin Harrington, Paolo Antonio Ascierto, Phil McEwan, Samuel Wagner, John Borrill, Elise Wu",
+    "journal": "Journal for ImmunoTherapy of Cancer (2020)",
+    "url": "https://doi.org/10.1136/jitc-2020-000648",
+    "summary": "This position paper identifies challenges in demonstrating long-term immunotherapy benefit for health technology assessment. It discusses survival extrapolation, immature data, surrogate outcomes and real-world evidence.",
+    "area": "Clinical oncology",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Other / not yet classified"
+  },
+  {
+    "id": "23",
+    "title": "Evolving impact of long-term survival results on metastatic melanoma treatment",
+    "authors": "Olivier Michielin, Michael B. Atkins, Henry B. Koon, Reinhard Dummer, Paolo Antonio Ascierto",
+    "journal": "Journal for ImmunoTherapy of Cancer (2020)",
+    "url": "https://doi.org/10.1136/jitc-2020-000948",
+    "summary": "This review examines durable survival after immunotherapy and targeted therapy for metastatic melanoma. It discusses survival plateaus, functional cure, treatment-free survival and the implications for treatment decisions.",
+    "area": "Clinical oncology",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Other / not yet classified"
+  },
+  {
+    "id": "25",
+    "title": "Are We Getting Closer to the Promise of Cure? New Progress and Future Directions in the Treatment of Early-Stage Non–Small-Cell Lung Cancer",
+    "authors": "Millie Das",
+    "journal": "JCO Oncology Practice (2023)",
+    "url": "https://doi.org/10.1200/OP.23.00170",
+    "summary": "This editorial discusses perioperative treatment for resectable non-small-cell lung cancer, including immunotherapy and targeted therapy. It considers circulating tumor DNA, overtreatment and uncertainty about the optimal duration of adjuvant therapy.",
+    "area": "Clinical oncology",
+    "year": 2023,
+    "topics": [],
+    "dataType": "Other / not yet classified"
+  },
+  {
+    "id": "35",
+    "title": "Predictive accuracy of computer-generated C-index nephrometry scores compared with human-generated scores in predicting oncologic and perioperative outcomes",
+    "authors": "Andrew Wood, Tarik Benidir, Nour Abdallah, Nicholas Heller, Fabian Isensee, Resha Tejpaul, Chalairat Suk-ouichai, Caleb Curry, Alex You, Erick M. Remer, Samuel Haywood, Steven Campbell, Nikolaos Papanikolaou, Christopher J. Weight",
+    "journal": "Journal of Clinical Oncology — conference abstract (2023)",
+    "url": "https://doi.org/10.1200/JCO.2023.41.6_suppl.623",
+    "summary": "This conference abstract compares AI-generated and human-generated renal tumor centrality scores from preoperative CT scans. It evaluates agreement and prediction of tumor features and surgical approach.",
+    "area": "Clinical oncology",
+    "year": 2023,
+    "topics": [],
+    "dataType": "Other / not yet classified"
+  },
+  {
+    "id": "24",
+    "title": "Immunotherapy: balancing the risks and benefits",
+    "authors": "The Lancet Oncology",
+    "journal": "The Lancet Oncology (2024)",
+    "url": "https://doi.org/10.1016/S1470-2045(24)00028-7",
+    "summary": "This editorial discusses immune-related adverse events and the need to balance treatment benefit against toxicity. It considers long-term safety, adverse-event management and treatment decisions near the end of life.",
+    "area": "Clinical oncology",
+    "year": 2024,
+    "topics": [],
+    "dataType": "Other / not yet classified"
+  },
+  {
     "id": "5",
     "title": "A Direct Nondimensional Clustering Method for Binary Data",
     "authors": "Mauro W. Buser, Cesare Baroni-Urbani",
@@ -34,6 +104,18 @@ window.PAPER_CATALOG = [
     "dataType": "Correlated binary outcomes"
   },
   {
+    "id": "34",
+    "title": "Deep Kernel Learning",
+    "authors": "Andrew Gordon Wilson, Zhiting Hu, Ruslan Salakhutdinov, Eric P. Xing",
+    "journal": "Proceedings of Machine Learning Research — AISTATS conference paper (2016)",
+    "url": "https://proceedings.mlr.press/v51/wilson16.html",
+    "summary": "The authors combine neural-network representations with Gaussian-process kernels. Structured kernel computations allow flexible nonlinear predictions on large datasets.",
+    "area": "Machine learning",
+    "year": 2016,
+    "topics": [],
+    "dataType": "Other / not yet classified"
+  },
+  {
     "id": "3",
     "title": "An Empirical Distribution Function for Sampling with Incomplete Information",
     "authors": "Miriam Ayer, H. D. Brunk, G. M. Ewing, W. T. Reid, Edward Silverman",
@@ -49,6 +131,27 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Threshold / incomplete-information data"
+  },
+  {
+    "id": "26",
+    "title": "Nonparametric Covariate-Adjusted Association Tests Based on the Generalized Kendall's Tau",
+    "authors": "Wensheng Zhu, Yuan Jiang, Heping Zhang",
+    "journal": "Journal of the American Statistical Association (2012)",
+    "url": "https://doi.org/10.1080/01621459.2011.643707",
+    "summary": "The authors extend generalized Kendall's tau association tests to adjust for covariates when studying multiple traits and genetic markers. Simulations and a psychiatric genetics application illustrate power gains and robustness to model misspecification.",
+    "area": "Nonparametric inference",
+    "year": 2012,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified"
   },
   {
     "id": "8",
@@ -116,6 +219,31 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Interval-censored data"
+  },
+  {
+    "id": "28",
+    "title": "Non-Parametric Regression with Censored Survival Time Data",
+    "authors": "Dorota M. Dabrowska",
+    "journal": "Scandinavian Journal of Statistics (1987)",
+    "url": "https://www.jstor.org/stable/4616062",
+    "summary": "This paper studies nonparametric regression for censored survival times, allowing the survival distribution to vary with covariates.",
+    "area": "Survival analysis",
+    "year": 1987,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified"
   },
   {
     "id": "7",
@@ -532,5 +660,106 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Current status data"
+  },
+  {
+    "id": "30",
+    "title": "Concordance for prognostic models with competing risks",
+    "authors": "Marcel Wolbers, Paul Blanche, Michael T. Koller, Jacqueline C. M. Witteman, Thomas A. Gerds",
+    "journal": "Biostatistics (2014)",
+    "url": "https://doi.org/10.1093/biostatistics/kxt059",
+    "summary": "The authors define concordance for predictions of absolute event risk in the presence of competing events. They develop inverse probability of censoring weighted estimators and relate concordance to time-dependent AUC.",
+    "area": "Survival analysis",
+    "year": 2014,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data"
+  },
+  {
+    "id": "33",
+    "title": "The Kaplan–Meier Integral in the Presence of Covariates: A Review",
+    "authors": "Thomas A. Gerds, Jan Beyersmann, Liis Starkopf, Sandra Frank, Mark J. van der Laan, Martin Schumacher",
+    "journal": "Book chapter in From Statistics to Mathematical Finance: Festschrift in Honour of Winfried Stute (2017)",
+    "url": "https://doi.org/10.1007/978-3-319-50986-0_2",
+    "summary": "This chapter reviews Kaplan–Meier integrals for estimating functionals of the joint distribution of event times and covariates under right censoring. Applications include transition probabilities in non-Markov illness-death models.",
+    "area": "Survival analysis",
+    "year": 2017,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Censored event-time data"
+  },
+  {
+    "id": "27",
+    "title": "Treating non-responders: pitfalls and implications for cancer immunotherapy trial design",
+    "authors": "Zhenzhen Xu, Yongseok Park, Ke Liu, Bin Zhu",
+    "journal": "Journal of Hematology & Oncology (2020)",
+    "url": "https://doi.org/10.1186/s13045-020-0847-x",
+    "summary": "The authors investigate how a mixture of responders and nonresponders can produce non-proportional hazards and reduce trial power. They propose incorporating a prespecified responder proportion into trial design and analysis.",
+    "area": "Survival analysis",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified"
+  },
+  {
+    "id": "31",
+    "title": "CondiS: A conditional survival distribution-based method for censored data imputation overcoming the hurdle in machine learning-based survival analysis",
+    "authors": "Yizhuo Wang, Christopher R. Flowers, Ziyi Li, Xuelin Huang",
+    "journal": "Journal of Biomedical Informatics (2022)",
+    "url": "https://doi.org/10.1016/j.jbi.2022.104117",
+    "summary": "CondiS imputes censored survival times using conditional survival distributions derived from Kaplan–Meier estimates. A covariate-based extension uses machine learning to support downstream prediction.",
+    "area": "Survival analysis",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified"
+  },
+  {
+    "id": "32",
+    "title": "Conditional Kaplan–Meier Estimator with Functional Covariates for Time-to-Event Data",
+    "authors": "Sudaraka Tholkage, Qi Zheng, Karunamuni B. Kulasekera",
+    "journal": "Stats (2022)",
+    "url": "https://doi.org/10.3390/stats5040066",
+    "summary": "The authors use kernel weights to estimate survival conditional on functional predictors. They establish asymptotic properties and select bandwidths using a time-dependent Brier score.",
+    "area": "Survival analysis",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified"
   }
 ];
