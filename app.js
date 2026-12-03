@@ -14,6 +14,18 @@ const conceptAliases = [
 ];
 
 function normalized(value) { return String(value || '').toLowerCase().replace(/[\s\-–—_.,;:()]/g, ''); }
+function searchableWords(value) {
+  return String(value || '')
+    .toLowerCase()
+    .replace(/[‐‑–—-]/g, ' ')
+    .replace(/censor(?:ed|ing)?/g, 'censor')
+    .replace(/analyses/g, 'analysis')
+    .replace(/\bdata\b/g, 'data')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim()
+    .split(/\s+/)
+    .filter(word => word.length > 1);
+}
 function activeConcepts(query) {
   const text = String(query).toLowerCase();
   return conceptAliases.filter(({ aliases }) => aliases.some(alias => text.includes(alias))).map(({ topic }) => topic);
@@ -21,11 +33,19 @@ function activeConcepts(query) {
 function paperText(paper) {
   return normalized([paper.title, paper.authors, paper.journal, paper.summary, paper.area, ...paper.topics.map(topic => `${topic.english} ${topic.chinese}`)].join(' '));
 }
+function paperWords(paper) {
+  return new Set(searchableWords([paper.title, paper.authors, paper.journal, paper.summary, paper.area, paper.dataType, ...paper.topics.map(topic => `${topic.english} ${topic.chinese}`)].join(' ')));
+}
+function wordMatches(words, queryWord) {
+  return [...words].some(word => word === queryWord || word.startsWith(queryWord) || queryWord.startsWith(word));
+}
 function matches(paper, query) {
   if (!query.trim()) return true;
   const direct = paperText(paper).includes(normalized(query));
   const concepts = activeConcepts(query);
-  return direct || concepts.some(concept => paper.topics.some(topic => topic.english === concept));
+  const words = searchableWords(query);
+  const flexibleTextMatch = words.length > 0 && words.every(word => wordMatches(paperWords(paper), word));
+  return direct || flexibleTextMatch || concepts.some(concept => paper.topics.some(topic => topic.english === concept));
 }
 function makePaper(paper) {
   const fragment = template.content.cloneNode(true);

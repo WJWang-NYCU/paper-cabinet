@@ -53,7 +53,7 @@ def read_sheet(path):
 
 TOPIC_RULES = [
     ("Current status data", "現況資料；每人只檢查一次；只知道檢查時是否已發病", [
-        "current status", "examined once", "single monitoring", "at one examination",
+        "current status", "current-status", "examined once", "single monitoring", "at one examination",
         "status at examination", "single scheduled sacrifice",
     ]),
     ("Interval censoring", "區間設限；兩次回診之間發病；只知道事件發生的時間區間", [
@@ -76,6 +76,19 @@ TOPIC_RULES = [
     ]),
 ]
 
+# The first matching rule supplies the primary browsing folder. New rules can be
+# added as the catalog expands into other research areas and observation schemes.
+DATA_TYPE_RULES = [
+    ("Current status data", ["current status", "current-status", "examined once", "single monitoring", "at one examination", "single scheduled sacrifice"]),
+    ("Interval-censored data", ["interval-censored", "interval censored", "between two events"]),
+    ("Tumor-incidence data", ["tumor incidence", "tumorigenicity", "carcinogenesis"]),
+    ("Correlated binary outcomes", ["correlated binary", "two eyes"]),
+    ("Binary response data", ["binary response", "binary choice"]),
+    ("Binary characteristic data", ["binary characteristic", "binary data"]),
+    ("Threshold / incomplete-information data", ["above or below a threshold", "incomplete information"]),
+    ("Censored event-time data", ["censoring", "failure time", "event-time"]),
+]
+
 
 def infer_topics(record):
     corpus = " ".join(str(value) for value in record.values()).lower()
@@ -84,6 +97,14 @@ def infer_topics(record):
         if any(term in corpus for term in terms):
             tags.append({"english": english, "chinese": chinese})
     return tags
+
+
+def infer_data_type(record):
+    corpus = " ".join(str(value) for value in record.values()).lower()
+    for label, terms in DATA_TYPE_RULES:
+        if any(term in corpus for term in terms):
+            return label
+    return "Other / not yet classified"
 
 
 def clean_year(value):
@@ -119,6 +140,7 @@ def main():
             "year": clean_year(raw["Year"] or raw["Journal (year)"]),
         }
         paper["topics"] = infer_topics(paper)
+        paper["dataType"] = infer_data_type(paper)
         catalog.append(paper)
 
     payload = "window.PAPER_CATALOG = " + json.dumps(catalog, ensure_ascii=False, indent=2) + ";\n"
