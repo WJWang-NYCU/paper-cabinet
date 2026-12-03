@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Convert Paper_Catalog.xlsx to the data.js consumed by the static site.
+
+Run: python3 scripts/import_catalog.py /path/to/Paper_Catalog.xlsx
+"""
+import json
+import re
+import sys
+import zipfile
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+
+
+def column_number(cell_ref):
+    letters = re.match(r"[A-Z]+", cell_ref).group(0)
+    value = 0
+    for letter in letters:
+        value = value * 26 + ord(letter) - 64
+    return value - 1
+
+
+def cell_text(cell, shared):
+    value = cell.find(NS + "v")
+    if cell.get("t") == "s" and value is not None:
+        return shared[int(value.text)]
+    if cell.get("t") == "inlineStr":
+        inline = cell.find(NS + "is")
+        return "".join(inline.itertext()) if inline is not None else ""
+    return value.text if value is not None else ""
+
+
+def read_sheet(path):
+    with zipfile.ZipFile(path) as archive:
+        try:
+            strings_root = ET.fromstring(archive.read("xl/sharedStrings.xml"))
+            shared = ["".join(item.itertext()) for item in strings_root.iter(NS + "si")]
+        except KeyError:
+            shared = []
+        root = ET.fromstring(archive.read("xl/worksheets/sheet1.xml"))
+    rows = []
+    for row in root.iter(NS + "row"):
+        values = []
+        for cell in row.iter(NS + "c"):
+            index = column_number(cell.get("r"))
+            while len(values) <= index:
+                values.append("")
+            values[index] = cell_text(cell, shared).strip()
+        rows.append(values)
+    return rows
+
+
+TOPIC_RULES = [
+    ("Current status data", "現況資料；每人只檢查一次；只知道檢查時是否已發病", [
+        "current status", "examined once", "single monitoring", "at one examination",
+        "status at examination", "single scheduled sacrifice",
+    ]),
+    ("Interval censoring", "區間設限；兩次回診之間發病；只知道事件發生的時間區間", [
+        "interval-censored", "interval censored", "between two events", "failure-time",
+    ]),
+    ("Survival analysis", "存活分析；事件時間；發病時間；設限資料", [
+        "survival", "failure time", "event-time", "censoring", "tumor incidence",
+    ]),
+    ("Semiparametric inference", "半參數推論；未知基線函數；效率界", [
+        "semiparametric", "efficiency bound", "information bound", "one-step estimator",
+    ]),
+    ("Nonparametric inference", "無母數推論；NPMLE；單調估計", [
+        "nonparametric", "maximum likelihood", "isotonic", "empirical distribution",
+    ]),
+    ("Regression models", "迴歸分析；共變數效果；比例勝算；比例風險", [
+        "regression", "covariate", "proportional odds", "proportional hazards",
+    ]),
+    ("Binary outcomes", "二元結果；是否發病；二元反應", [
+        "binary", "occurred", "incidence", "prevalence",
+    ]),
+]
+
+
+def infer_topics(record):
+    corpus = " ".join(str(value) for value in record.values()).lower()
+    tags = []
+    for english, chinese, terms in TOPIC_RULES:
+        if any(term in corpus for term in terms):
+            tags.append({"english": english, "chinese": chinese})
+    return tags
+
+
+def clean_year(value):
+    match = re.search(r"(?:19|20)\d{2}", str(value))
+    return int(match.group(0)) if match else 9999
+
+
+def main():
+    if len(sys.argv) not in (2, 3):
+        raise SystemExit("Usage: python3 scripts/import_catalog.py INPUT.xlsx [OUTPUT.js]")
+    rows = read_sheet(Path(sys.argv[1]))
+    if not rows:
+        raise SystemExit("The workbook is empty.")
+    headers = rows[0]
+    required = ["Article title", "Authors", "Journal (year)", "Article link", "Brief summary", "Research area", "Year"]
+    missing = [name for name in required if name not in headers]
+    if missing:
+        raise SystemExit("Missing required column(s): " + ", ".join(missing))
+
+    catalog = []
+    for row in rows[1:]:
+        if not any(row):
+            continue
+        raw = {header: row[index] if index < len(row) else "" for index, header in enumerate(headers)}
+        paper = {
+            "id": raw.get("ID") or str(len(catalog) + 1),
+            "title": raw["Article title"],
+            "authors": raw["Authors"],
+            "journal": raw["Journal (year)"],
+            "url": raw["Article link"],
+            "summary": raw["Brief summary"],
+            "area": raw["Research area"] or "Uncategorized",
+            "year": clean_year(raw["Year"] or raw["Journal (year)"]),
+        }
+        paper["topics"] = infer_topics(paper)
+        catalog.append(paper)
+
+    payload = "window.PAPER_CATALOG = " + json.dumps(catalog, ensure_ascii=False, indent=2) + ";\n"
+    output = Path(sys.argv[2]) if len(sys.argv) == 3 else Path("data.js")
+    output.write_text(payload, encoding="utf-8")
+    print(f"Wrote {len(catalog)} papers to {output}")
+
+
+if __name__ == "__main__":
+    main()

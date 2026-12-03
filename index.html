@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A searchable, personal research-paper collection.">
+    <title>Paper Cabinet</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="hero">
+      <p class="eyebrow">PERSONAL RESEARCH LIBRARY</p>
+      <h1>Paper Cabinet</h1>
+      <p class="intro">Find a paper by its title, author, journal, or the research question you remember.</p>
+      <label class="search-wrap" for="search">
+        <span class="sr-only">Search the paper collection</span>
+        <input id="search" type="search" autocomplete="off" placeholder="Search by topic, author, title, or journal">
+        <span class="shortcut" aria-hidden="true">⌘ K</span>
+      </label>
+      <p class="hint">Try: <button class="suggestion" data-query="current status data">current status data</button><button class="suggestion" data-query="interval censoring">interval censoring</button><button class="suggestion" data-query="Rossini">Rossini</button></p>
+    </header>
+    <main>
+      <div class="catalog-bar">
+        <p id="result-count" aria-live="polite"></p>
+        <button id="clear" class="clear" hidden>Clear search</button>
+      </div>
+      <section id="catalog" aria-label="Paper collection"></section>
+      <template id="paper-template">
+        <article class="paper">
+          <p class="paper-year"></p>
+          <div class="paper-content">
+            <h3 class="paper-title"></h3>
+            <p class="authors"></p>
+            <p class="publication"></p>
+            <a class="paper-link" target="_blank" rel="noopener noreferrer">View publication<span class="sr-only"> (opens in a new tab)</span></a>
+            <p class="summary"></p>
+            <div class="topics" aria-label="Related topics"></div>
+          </div>
+        </article>
+      </template>
+    </main>
+    <footer>Built from a personal Excel catalog. Refresh the data with the included importer.</footer>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
