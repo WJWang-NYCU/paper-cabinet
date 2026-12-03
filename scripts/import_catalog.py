@@ -158,6 +158,11 @@ def main():
         }
         paper["topics"] = infer_topics(paper)
         paper["dataType"] = infer_data_type(paper)
+        # Keep C-index and concordance papers together as one methodological
+        # collection, regardless of their clinical or survival-analysis origin.
+        if any(topic["english"] == "C-index" for topic in paper["topics"]):
+            paper["area"] = "Prognostic model evaluation"
+            paper["dataType"] = "C-index and concordance"
         catalog.append(paper)
 
     payload = "window.PAPER_CATALOG = " + json.dumps(catalog, ensure_ascii=False, indent=2) + ";\n"

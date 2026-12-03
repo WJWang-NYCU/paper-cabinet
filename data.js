@@ -47,7 +47,7 @@ window.PAPER_CATALOG = [
     "journal": "Journal of Clinical Oncology — conference abstract (2023)",
     "url": "https://doi.org/10.1200/JCO.2023.41.6_suppl.623",
     "summary": "This conference abstract compares AI-generated and human-generated renal tumor centrality scores from preoperative CT scans. It evaluates agreement and prediction of tumor features and surgical approach.",
-    "area": "Clinical oncology",
+    "area": "Prognostic model evaluation",
     "year": 2023,
     "topics": [
       {
@@ -55,7 +55,7 @@ window.PAPER_CATALOG = [
         "chinese": "一致性指數；預後模型辨識力；concordance"
       }
     ],
-    "dataType": "Prognostic model evaluation"
+    "dataType": "C-index and concordance"
   },
   {
     "id": "24",
@@ -668,7 +668,7 @@ window.PAPER_CATALOG = [
     "journal": "Biostatistics (2014)",
     "url": "https://doi.org/10.1093/biostatistics/kxt059",
     "summary": "The authors define concordance for predictions of absolute event risk in the presence of competing events. They develop inverse probability of censoring weighted estimators and relate concordance to time-dependent AUC.",
-    "area": "Survival analysis",
+    "area": "Prognostic model evaluation",
     "year": 2014,
     "topics": [
       {
@@ -680,7 +680,7 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Prognostic model evaluation"
+    "dataType": "C-index and concordance"
   },
   {
     "id": "33",
