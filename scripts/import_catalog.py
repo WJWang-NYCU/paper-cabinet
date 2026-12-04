@@ -52,6 +52,15 @@ def read_sheet(path):
 
 
 TOPIC_RULES = [
+    ("Noninferiority and equivalence", "非劣性試驗；等效性試驗；非劣性界值", [
+        "noninferiority", "non-inferiority", "equivalence trial", "equivalence testing",
+    ]),
+    ("Fairness and causal graphs", "公平性；有向無環圖；因果圖", [
+        "fairness", "directed acyclic graph", "directed acyclic graphs", "dag",
+    ]),
+    ("Predictor selection", "預測因子；變數選擇；預測表現", [
+        "good predictors", "significant variables", "predictor selection",
+    ]),
     ("Competing risks", "競爭風險；次分布風險；多事件結局", [
         "competing risk", "competing risks", "intercurrent event",
     ]),
@@ -98,6 +107,9 @@ TOPIC_RULES = [
 # The first matching rule supplies the primary browsing folder. New rules can be
 # added as the catalog expands into other research areas and observation schemes.
 DATA_TYPE_RULES = [
+    ("Noninferiority and equivalence trials", ["noninferiority", "non-inferiority", "equivalence trial", "equivalence testing"]),
+    ("Causal fairness modeling", ["fairness", "directed acyclic graph", "directed acyclic graphs"]),
+    ("Predictor selection", ["good predictors", "significant variables", "predictor selection"]),
     ("Prognostic model evaluation", ["c-index", "c index", "concordance", "kendall's tau", "kendall tau", "prognostic models", "predictive accuracy"]),
     ("Competing risks", ["competing risk", "competing risks", "intercurrent event"]),
     ("Restricted mean survival time", ["restricted mean survival time", "restricted mean time lost"]),

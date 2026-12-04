@@ -118,6 +118,129 @@ window.PAPER_CATALOG = [
     "dataType": "Clinical review / outcome perspective"
   },
   {
+    "id": "52",
+    "title": "Sample Size Computation for Two-Sample Noninferiority Log-Rank Test",
+    "authors": "Sin-ho Jung, Sun J. Kang, Linda M. McCall, Brent Blumenstein",
+    "journal": "Journal of Biopharmaceutical Statistics (2005)",
+    "url": "https://doi.org/10.1080/10543400500265736",
+    "summary": "Modifies the log-rank test for noninferiority trials with survival outcomes and proposes a sample-size formula. The journal issue is dated 2005, although the publisher page lists a later online date.",
+    "area": "Clinical trial design",
+    "year": 2005,
+    "topics": [
+      {
+        "english": "Noninferiority and equivalence",
+        "chinese": "非劣性試驗；等效性試驗；非劣性界值"
+      }
+    ],
+    "dataType": "Noninferiority and equivalence trials"
+  },
+  {
+    "id": "53",
+    "title": "Methodology of superiority vs. equivalence trials and non-inferiority trials",
+    "authors": "Erik Christensen",
+    "journal": "Journal of Hepatology (2007)",
+    "url": "https://doi.org/10.1016/j.jhep.2007.02.015",
+    "summary": "Reviews how superiority, equivalence and noninferiority trials differ in objectives, planning, analysis and reporting. It explains why failure to detect a difference does not establish equivalence.",
+    "area": "Clinical trial design",
+    "year": 2007,
+    "topics": [
+      {
+        "english": "Noninferiority and equivalence",
+        "chinese": "非劣性試驗；等效性試驗；非劣性界值"
+      }
+    ],
+    "dataType": "Noninferiority and equivalence trials"
+  },
+  {
+    "id": "54",
+    "title": "Noninferiority and Equivalence Designs: Issues and Implications for Mental Health Research",
+    "authors": "Carolyn J. Greene, Leslie A. Morland, Valerie L. Durkalski, B. Christopher Frueh",
+    "journal": "Journal of Traumatic Stress (2008)",
+    "url": "https://doi.org/10.1002/jts.20367",
+    "summary": "Explains noninferiority and equivalence designs in mental health research. It discusses comparator selection, noninferiority margins, sample size and power.",
+    "area": "Clinical trial design",
+    "year": 2008,
+    "topics": [
+      {
+        "english": "Noninferiority and equivalence",
+        "chinese": "非劣性試驗；等效性試驗；非劣性界值"
+      }
+    ],
+    "dataType": "Noninferiority and equivalence trials"
+  },
+  {
+    "id": "55",
+    "title": "Methods for Equivalence and Noninferiority Testing",
+    "authors": "Gisela Tunes da Silva, Brent R. Logan, John P. Klein",
+    "journal": "Biology of Blood and Marrow Transplantation (2009)",
+    "url": "https://doi.org/10.1016/j.bbmt.2008.10.004",
+    "summary": "Reviews hypotheses, power and sample-size calculations for equivalence and noninferiority tests with binary and survival outcomes. Examples come from hematopoietic cell transplantation.",
+    "area": "Clinical trial design",
+    "year": 2009,
+    "topics": [
+      {
+        "english": "Noninferiority and equivalence",
+        "chinese": "非劣性試驗；等效性試驗；非劣性界值"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Noninferiority and equivalence trials"
+  },
+  {
+    "id": "56",
+    "title": "Understanding Equivalence and Noninferiority Testing",
+    "authors": "Esteban Walker, Amy S. Nowacki",
+    "journal": "Journal of General Internal Medicine (2011)",
+    "url": "https://doi.org/10.1007/s11606-010-1513-8",
+    "summary": "Introduces equivalence margins, confidence intervals and two one-sided tests. It explains how to interpret equivalence and noninferiority results and assess the credibility of the chosen margin.",
+    "area": "Clinical trial design",
+    "year": 2011,
+    "topics": [
+      {
+        "english": "Noninferiority and equivalence",
+        "chinese": "非劣性試驗；等效性試驗；非劣性界值"
+      }
+    ],
+    "dataType": "Noninferiority and equivalence trials"
+  },
+  {
+    "id": "57",
+    "title": "Defining the noninferiority margin and analysing noninferiority: An overview",
+    "authors": "Turki A. Althunian, Anthonius de Boer, Rolf H. H. Groenwold, Olaf H. Klungel",
+    "journal": "British Journal of Clinical Pharmacology (2017)",
+    "url": "https://doi.org/10.1111/bcp.13280",
+    "summary": "Reviews clinical and statistical considerations in choosing a noninferiority margin from historical comparator evidence. It explains the fixed-margin, point-estimate and synthesis approaches.",
+    "area": "Clinical trial design",
+    "year": 2017,
+    "topics": [
+      {
+        "english": "Noninferiority and equivalence",
+        "chinese": "非劣性試驗；等效性試驗；非劣性界值"
+      }
+    ],
+    "dataType": "Noninferiority and equivalence trials"
+  },
+  {
+    "id": "58",
+    "title": "Superiority and non-inferiority: two sides of the same coin?",
+    "authors": "David T. Dunn, Andrew J. Copas, Peter Brocklehurst",
+    "journal": "Trials (2018)",
+    "url": "https://doi.org/10.1186/s13063-018-2885-z",
+    "summary": "Questions a sharp distinction between superiority and noninferiority in non-regulatory trials with public-health objectives. It discusses margins, sample size, analysis populations and an emphasis on estimation.",
+    "area": "Clinical trial design",
+    "year": 2018,
+    "topics": [
+      {
+        "english": "Noninferiority and equivalence",
+        "chinese": "非劣性試驗；等效性試驗；非劣性界值"
+      }
+    ],
+    "dataType": "Noninferiority and equivalence trials"
+  },
+  {
     "id": "5",
     "title": "A Direct Nondimensional Clustering Method for Binary Data",
     "authors": "Mauro W. Buser, Cesare Baroni-Urbani",
@@ -162,6 +285,23 @@ window.PAPER_CATALOG = [
     "year": 2016,
     "topics": [],
     "dataType": "Other / not yet classified"
+  },
+  {
+    "id": "50",
+    "title": "Fairness Criteria through the Lens of Directed Acyclic Graphs: A Statistical Modeling Perspective",
+    "authors": "Benjamin R. Baer, Daniel E. Gilbert, Martin T. Wells",
+    "journal": "The Oxford Handbook of Ethics of AI — Oxford University Press, book chapter (2020)",
+    "url": "https://doi.org/10.1093/oxfordhb/9780190067397.013.31",
+    "summary": "This published chapter uses probabilistic directed acyclic graphical models to examine equalized odds, calibration by group and related algorithmic fairness criteria. It discusses the interpretation and limitations of fairness criteria in causal and noncausal settings.",
+    "area": "Machine learning",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Fairness and causal graphs",
+        "chinese": "公平性；有向無環圖；因果圖"
+      }
+    ],
+    "dataType": "Causal fairness modeling"
   },
   {
     "id": "3",
@@ -225,6 +365,23 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Binary response data"
+  },
+  {
+    "id": "51",
+    "title": "Why significant variables aren’t automatically good predictors",
+    "authors": "Adeline Lo, Herman Chernoff, Tian Zheng, Shaw-Hwa Lo",
+    "journal": "Proceedings of the National Academy of Sciences (2015)",
+    "url": "https://doi.org/10.1073/pnas.1518285112",
+    "summary": "Explains why statistical significance and predictive ability depend on different aspects of a distribution. Simulations and a breast cancer example illustrate why variable selection for prediction should consider predictive performance.",
+    "area": "Statistical prediction",
+    "year": 2015,
+    "topics": [
+      {
+        "english": "Predictor selection",
+        "chinese": "預測因子；變數選擇；預測表現"
+      }
+    ],
+    "dataType": "Predictor selection"
   },
   {
     "id": "4",
