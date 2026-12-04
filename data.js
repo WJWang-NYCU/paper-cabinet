@@ -127,6 +127,54 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Clinical oncology"
   },
   {
+    "id": "63",
+    "title": "Sample Size Determination for Some Common Nonparametric Tests",
+    "authors": "Gottfried E. Noether",
+    "journal": "Journal of the American Statistical Association (1987)",
+    "url": "https://doi.org/10.1080/01621459.1987.10478478",
+    "summary": "Presents approximate sample-size calculations for commonly used nonparametric tests. The approach supports planning studies to detect specified departures from the null hypothesis.",
+    "area": "Clinical trial design",
+    "year": 1987,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
+    "id": "64",
+    "title": "Sample Size Calculation for Complex Clinical Trials with Survival Endpoints",
+    "authors": "Joanna H. Shih",
+    "journal": "Controlled Clinical Trials (1995)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8720017/",
+    "summary": "Describes SIZE, a program for calculating sample size, power and study duration with time-dependent event, crossover and loss-to-follow-up rates. It accommodates nonproportional hazards, delayed treatment effects and uncertainty about treatment benefit.",
+    "area": "Clinical trial design",
+    "year": 1995,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
     "id": "59",
     "title": "Switching between superiority and non-inferiority",
     "authors": "Gordon D. Murray",
