@@ -468,6 +468,32 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Machine learning"
   },
   {
+    "id": "67",
+    "title": "Estimation of Regression Coefficients When Some Regressors Are Not Always Observed",
+    "authors": "James M. Robins, Andrea Rotnitzky, Lue Ping Zhao",
+    "journal": "Journal of the American Statistical Association (1994)",
+    "url": "https://doi.org/10.1080/01621459.1994.10476818",
+    "summary": "Develops inverse probability weighted estimating equations for regression with missing covariates under missing at random. The authors characterize efficient influence functions and an optimal estimator attaining the semiparametric variance bound.",
+    "area": "Missing data",
+    "year": 1994,
+    "topics": [
+      {
+        "english": "Missing data",
+        "chinese": "缺失資料；未觀測共變數；不完整觀測"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Missing covariates",
+    "primaryCategory": "Missing-data methods"
+  },
+  {
     "id": "3",
     "title": "An Empirical Distribution Function for Sampling with Incomplete Information",
     "authors": "Miriam Ayer, H. D. Brunk, G. M. Ewing, W. T. Reid, Edward Silverman",
@@ -534,6 +560,46 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Semiparametric methods"
   },
   {
+    "id": "65",
+    "title": "Semiparametric Estimation of Treatment Effect in a Pretest-Posttest Study",
+    "authors": "Selene Leon, Anastasios A. Tsiatis, Marie Davidian",
+    "journal": "Biometrics (2003)",
+    "url": "https://doi.org/10.1111/j.0006-341X.2003.00120.x",
+    "summary": "Develops semiparametric estimators of treatment effects in randomized studies with baseline and post-treatment measurements. Baseline information is used to improve efficiency while limiting distributional assumptions.",
+    "area": "Semiparametric inference",
+    "year": 2003,
+    "topics": [
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
+    "id": "66",
+    "title": "Covariate adjustment for two-sample treatment comparisons in randomized clinical trials: A principled yet flexible approach",
+    "authors": "Anastasios A. Tsiatis, Marie Davidian, Min Zhang, Xiaomin Lu",
+    "journal": "Statistics in Medicine (2008)",
+    "url": "https://doi.org/10.1002/sim.3113",
+    "summary": "Uses semiparametric theory to characterize treatment-effect estimators and construct flexible covariate adjustments that improve precision in randomized trials. Simulations and an HIV trial illustrate implementation.",
+    "area": "Semiparametric inference",
+    "year": 2008,
+    "topics": [
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Semiparametric methods"
+  },
+  {
     "id": "51",
     "title": "Why significant variables aren’t automatically good predictors",
     "authors": "Adeline Lo, Herman Chernoff, Tian Zheng, Shaw-Hwa Lo",
@@ -584,6 +650,10 @@ window.PAPER_CATALOG = [
     "year": 1986,
     "topics": [
       {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
         "english": "Interval censoring",
         "chinese": "區間設限；兩次回診之間發病；只知道事件發生的時間區間"
       },
@@ -596,7 +666,7 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Interval-censored data",
+    "dataType": "Cox proportional hazards",
     "primaryCategory": "Interval-censored data methods"
   },
   {
@@ -623,6 +693,32 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "68",
+    "title": "The Robust Inference for the Cox Proportional Hazards Model",
+    "authors": "D. Y. Lin, L. J. Wei",
+    "journal": "Journal of the American Statistical Association (1989)",
+    "url": "https://doi.org/10.1080/01621459.1989.10478874",
+    "summary": "Studies Cox partial-likelihood estimation when the proportional hazards model may be misspecified. A robust sandwich variance estimator supports inference for the limiting regression parameter.",
+    "area": "Statistical methodology",
+    "year": 1989,
+    "topics": [
+      {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Cox proportional hazards",
     "primaryCategory": "Regression models for survival data"
   },
   {
@@ -968,6 +1064,10 @@ window.PAPER_CATALOG = [
     "year": 1999,
     "topics": [
       {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
         "english": "Competing risks",
         "chinese": "競爭風險；次分布風險；多事件結局"
       },
@@ -984,7 +1084,7 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Competing risks",
+    "dataType": "Cox proportional hazards",
     "primaryCategory": "Competing risks"
   },
   {

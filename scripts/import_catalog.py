@@ -52,6 +52,12 @@ def read_sheet(path):
 
 
 TOPIC_RULES = [
+    ("Missing data", "缺失資料；未觀測共變數；不完整觀測", [
+        "missing data", "not always observed", "missing covariates", "missing regressors",
+    ]),
+    ("Cox proportional hazards", "Cox 比例風險模型；比例風險迴歸", [
+        "cox proportional hazards", "cox model", "proportional hazards model",
+    ]),
     ("Sample size and power", "樣本數；檢定力；試驗設計", [
         "sample size", "statistical power", "power for", "power calculation",
     ]),
@@ -110,6 +116,8 @@ TOPIC_RULES = [
 # The first matching rule supplies the primary browsing folder. New rules can be
 # added as the catalog expands into other research areas and observation schemes.
 DATA_TYPE_RULES = [
+    ("Missing covariates", ["missing data", "not always observed", "missing covariates", "missing regressors"]),
+    ("Cox proportional hazards", ["cox proportional hazards", "cox model", "proportional hazards model"]),
     ("Sample size and power", ["sample size", "statistical power", "power for", "power calculation"]),
     ("Noninferiority and equivalence trials", ["noninferiority", "non-inferiority", "equivalence trial", "equivalence testing"]),
     ("Causal fairness modeling", ["fairness", "directed acyclic graph", "directed acyclic graphs"]),
@@ -165,6 +173,8 @@ def infer_primary_category(paper):
     topics = {topic["english"] for topic in paper.get("topics", [])}
     if topics & {"C-index", "Concordance"}:
         return "Prognostic model evaluation"
+    if "Missing data" in topics:
+        return "Missing-data methods"
     if "Competing risks" in topics:
         return "Competing risks"
     if "Noninferiority and equivalence" in topics:
