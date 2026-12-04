@@ -8,6 +8,20 @@ const areaIndex = document.querySelector('#area-index');
 const areaFilter = document.querySelector('#area-filter');
 const typeFilter = document.querySelector('#type-filter');
 
+const collectionDescriptions = {
+  'Clinical infectious diseases': 'Therapeutic evidence, antiviral studies, and treatment trials.',
+  'Clinical oncology': 'Cancer treatment, outcomes, and clinical perspectives.',
+  'Clinical trial design': 'Design, estimation, and interpretation for comparative trials.',
+  'Cluster analysis': 'Methods for identifying structure in heterogeneous data.',
+  'Correlated data analysis': 'Methods for dependent and repeated observations.',
+  'Machine learning': 'Statistical learning, prediction, and fairness methods.',
+  'Nonparametric inference': 'Distribution-free estimation and association methods.',
+  'Prognostic model evaluation': 'Concordance, C-index, and model discrimination.',
+  'Semiparametric inference': 'Models that combine structured and flexible components.',
+  'Statistical methodology': 'Methods for event-time data, censoring, risks, and treatment effects.',
+  'Statistical prediction': 'Predictor choice and prediction performance.',
+};
+
 const conceptAliases = [
   { topic: 'Current status data', aliases: ['current status', '現況資料', '只檢查一次', '一次檢查', '單次檢查', '每人一次', '當時有沒有發病', '只知道當時', 'examined once', 'single examination'] },
   { topic: 'Interval censoring', aliases: ['interval censoring', 'interval-censored', '區間設限', '兩次回診之間發病', '兩次檢查之間', '兩次看診之間', 'between visits', 'between examinations'] },
@@ -148,7 +162,7 @@ function render() {
     const section = document.createElement('details'); section.className = 'area';
     section.open = Boolean(query.trim() || selectedArea || selectedType);
     const heading = document.createElement('summary'); heading.className = 'area-title';
-    heading.innerHTML = `<span>${area}</span><strong>${papers.length}</strong>`;
+    heading.innerHTML = `<span class="area-copy"><span class="area-name">${area}</span><small>${collectionDescriptions[area] || 'Papers collected under this research area.'}</small></span><span class="area-meta"><strong>${papers.length} papers</strong><em>Open</em></span>`;
     section.append(heading);
     const byDataType = new Map();
     papers.forEach(paper => {

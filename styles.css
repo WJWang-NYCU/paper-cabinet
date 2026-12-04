@@ -29,13 +29,18 @@ main { max-width:980px; margin:0 auto; padding:1.5rem 1.25rem 4rem; }
 .filters { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.85rem; }
 .filters label { display:grid; gap:.35rem; color:var(--muted); font:700 .76rem/1.2 Arial,sans-serif; letter-spacing:.04em; text-transform:uppercase; }
 .filters select { width:100%; min-height:2.7rem; padding:.55rem 2.2rem .55rem .7rem; border:1px solid #b7c4d2; border-radius:.2rem; color:var(--ink); background:#fffdf8; font:400 .92rem Arial,sans-serif; }
-.area { margin:2.25rem 0 3.25rem; }
-.area:first-child { margin-top:1.4rem; }
-.area-title { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; margin:0 0 1.25rem; padding:0 0 .7rem; border-bottom:2px solid var(--ink); font-size:clamp(2rem,3.3vw,3rem); font-weight:400; letter-spacing:-.025em; cursor:pointer; list-style:none; }
+.area { margin:.65rem 0; border-bottom:1px solid var(--line); }
+.area:first-child { margin-top:.75rem; }
+.area-title { display:flex; justify-content:space-between; align-items:center; gap:1.5rem; margin:0; padding:1.05rem .15rem; cursor:pointer; list-style:none; }
 .area-title::-webkit-details-marker { display:none; }
-.area-title strong { color:var(--accent); font:700 .8rem Arial,sans-serif; letter-spacing:0; }
-.area:not([open]) .area-title { margin-bottom:0; }
-.area:not([open]) .area-title::after { content:'Show collection'; color:var(--accent); font:700 .72rem Arial,sans-serif; letter-spacing:.06em; text-transform:uppercase; }
+.area-copy { display:grid; gap:.22rem; }
+.area-name { font-size:clamp(1.25rem,2vw,1.6rem); font-weight:400; letter-spacing:-.015em; }
+.area-copy small { max-width:42rem; color:var(--muted); font:400 .88rem/1.4 Arial,sans-serif; }
+.area-meta { display:flex; align-items:center; gap:.9rem; white-space:nowrap; }
+.area-title strong { color:var(--accent); font:700 .78rem Arial,sans-serif; letter-spacing:0; }
+.area-title em { color:#7d4639; font:700 .72rem Arial,sans-serif; letter-spacing:.06em; text-transform:uppercase; font-style:normal; }
+.area[open] .area-title em { display:none; }
+.area[open] .area-title { padding-bottom:.85rem; border-bottom:2px solid var(--ink); }
 .data-type { margin:1.5rem 0 .25rem; }
 .data-type-title { margin:0; color:var(--accent); font:700 clamp(.92rem,1.3vw,1.08rem)/1.3 Arial,sans-serif; letter-spacing:.08em; text-transform:uppercase; }
 .paper { display:grid; grid-template-columns:5.6rem 1fr; gap:1.1rem; padding:1.25rem 0; border-bottom:1px solid var(--line); }
@@ -52,4 +57,4 @@ main { max-width:980px; margin:0 auto; padding:1.5rem 1.25rem 4rem; }
 .empty { margin:4rem 0; color:var(--muted); font-size:1.1rem; }
 footer { padding:2rem 1.25rem; border-top:1px solid var(--line); color:var(--muted); text-align:center; font:.82rem Arial,sans-serif; }
 .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
-@media (max-width:720px) { .hero { min-height:0; padding-top:3.5rem; background-image:linear-gradient(rgba(255,253,248,.77),rgba(255,253,248,.77)),url('academic-desk-watercolor.png'); background-position:center bottom; } .hero-layout { grid-template-columns:1fr; gap:1.6rem; } .poem { max-width:32rem; margin-top:0; } .shortcut { display:none; } .browse { padding:1rem; } .area-index,.filters { grid-template-columns:1fr; } .area-title { font-size:1.75rem; } .area:not([open]) .area-title::after { display:none; } .paper { grid-template-columns:1fr; gap:.35rem; } .paper-year { margin:0; font-size:.82rem; } .paper h3 { font-size:1.14rem; } }
+@media (max-width:720px) { .hero { min-height:0; padding-top:3.5rem; background-image:linear-gradient(rgba(255,253,248,.77),rgba(255,253,248,.77)),url('academic-desk-watercolor.png'); background-position:center bottom; } .hero-layout { grid-template-columns:1fr; gap:1.6rem; } .poem { max-width:32rem; margin-top:0; } .shortcut { display:none; } .browse { padding:1rem; } .area-index,.filters { grid-template-columns:1fr; } .area-title { align-items:flex-start; gap:.8rem; } .area-name { font-size:1.22rem; } .area-copy small { font-size:.8rem; } .area-meta { flex-direction:column; align-items:flex-end; gap:.25rem; } .paper { grid-template-columns:1fr; gap:.35rem; } .paper-year { margin:0; font-size:.82rem; } .paper h3 { font-size:1.14rem; } }
