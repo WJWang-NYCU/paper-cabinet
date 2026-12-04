@@ -9,7 +9,8 @@ window.PAPER_CATALOG = [
     "area": "Clinical infectious diseases",
     "year": 2020,
     "topics": [],
-    "dataType": "Clinical trials"
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical infectious diseases"
   },
   {
     "id": "37",
@@ -21,7 +22,8 @@ window.PAPER_CATALOG = [
     "area": "Clinical infectious diseases",
     "year": 2021,
     "topics": [],
-    "dataType": "Clinical trials"
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical infectious diseases"
   },
   {
     "id": "47",
@@ -33,7 +35,8 @@ window.PAPER_CATALOG = [
     "area": "Clinical infectious diseases",
     "year": 2022,
     "topics": [],
-    "dataType": "Clinical trials"
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical infectious diseases"
   },
   {
     "id": "39",
@@ -45,7 +48,8 @@ window.PAPER_CATALOG = [
     "area": "Clinical infectious diseases",
     "year": 2023,
     "topics": [],
-    "dataType": "Clinical trials"
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical infectious diseases"
   },
   {
     "id": "29",
@@ -57,7 +61,8 @@ window.PAPER_CATALOG = [
     "area": "Clinical oncology",
     "year": 2020,
     "topics": [],
-    "dataType": "Clinical review / outcome perspective"
+    "dataType": "Clinical review / outcome perspective",
+    "primaryCategory": "Clinical oncology"
   },
   {
     "id": "23",
@@ -74,7 +79,8 @@ window.PAPER_CATALOG = [
         "chinese": "長期存活；持久療效；無治療存活；功能性治癒"
       }
     ],
-    "dataType": "Clinical review / outcome perspective"
+    "dataType": "Clinical review / outcome perspective",
+    "primaryCategory": "Clinical oncology"
   },
   {
     "id": "25",
@@ -86,7 +92,8 @@ window.PAPER_CATALOG = [
     "area": "Clinical oncology",
     "year": 2023,
     "topics": [],
-    "dataType": "Clinical review / outcome perspective"
+    "dataType": "Clinical review / outcome perspective",
+    "primaryCategory": "Clinical oncology"
   },
   {
     "id": "35",
@@ -103,7 +110,8 @@ window.PAPER_CATALOG = [
         "chinese": "一致性指數；預後模型辨識力；concordance"
       }
     ],
-    "dataType": "C-index and concordance"
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
   },
   {
     "id": "24",
@@ -115,7 +123,8 @@ window.PAPER_CATALOG = [
     "area": "Clinical oncology",
     "year": 2024,
     "topics": [],
-    "dataType": "Clinical review / outcome perspective"
+    "dataType": "Clinical review / outcome perspective",
+    "primaryCategory": "Clinical oncology"
   },
   {
     "id": "52",
@@ -132,7 +141,8 @@ window.PAPER_CATALOG = [
         "chinese": "非劣性試驗；等效性試驗；非劣性界值"
       }
     ],
-    "dataType": "Noninferiority and equivalence trials"
+    "dataType": "Noninferiority and equivalence trials",
+    "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
     "id": "53",
@@ -149,7 +159,8 @@ window.PAPER_CATALOG = [
         "chinese": "非劣性試驗；等效性試驗；非劣性界值"
       }
     ],
-    "dataType": "Noninferiority and equivalence trials"
+    "dataType": "Noninferiority and equivalence trials",
+    "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
     "id": "54",
@@ -166,7 +177,8 @@ window.PAPER_CATALOG = [
         "chinese": "非劣性試驗；等效性試驗；非劣性界值"
       }
     ],
-    "dataType": "Noninferiority and equivalence trials"
+    "dataType": "Noninferiority and equivalence trials",
+    "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
     "id": "55",
@@ -187,7 +199,8 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Noninferiority and equivalence trials"
+    "dataType": "Noninferiority and equivalence trials",
+    "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
     "id": "56",
@@ -204,7 +217,8 @@ window.PAPER_CATALOG = [
         "chinese": "非劣性試驗；等效性試驗；非劣性界值"
       }
     ],
-    "dataType": "Noninferiority and equivalence trials"
+    "dataType": "Noninferiority and equivalence trials",
+    "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
     "id": "57",
@@ -221,7 +235,8 @@ window.PAPER_CATALOG = [
         "chinese": "非劣性試驗；等效性試驗；非劣性界值"
       }
     ],
-    "dataType": "Noninferiority and equivalence trials"
+    "dataType": "Noninferiority and equivalence trials",
+    "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
     "id": "58",
@@ -238,7 +253,8 @@ window.PAPER_CATALOG = [
         "chinese": "非劣性試驗；等效性試驗；非劣性界值"
       }
     ],
-    "dataType": "Noninferiority and equivalence trials"
+    "dataType": "Noninferiority and equivalence trials",
+    "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
     "id": "5",
@@ -255,7 +271,8 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Binary characteristic data"
+    "dataType": "Binary characteristic data",
+    "primaryCategory": "Cluster analysis"
   },
   {
     "id": "2",
@@ -272,7 +289,8 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Correlated binary outcomes"
+    "dataType": "Correlated binary outcomes",
+    "primaryCategory": "Correlated data analysis"
   },
   {
     "id": "34",
@@ -284,7 +302,8 @@ window.PAPER_CATALOG = [
     "area": "Machine learning",
     "year": 2016,
     "topics": [],
-    "dataType": "Other / not yet classified"
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Machine learning"
   },
   {
     "id": "50",
@@ -301,7 +320,8 @@ window.PAPER_CATALOG = [
         "chinese": "公平性；有向無環圖；因果圖"
       }
     ],
-    "dataType": "Causal fairness modeling"
+    "dataType": "Causal fairness modeling",
+    "primaryCategory": "Machine learning"
   },
   {
     "id": "3",
@@ -318,7 +338,8 @@ window.PAPER_CATALOG = [
         "chinese": "無母數推論；NPMLE；單調估計"
       }
     ],
-    "dataType": "Threshold / incomplete-information data"
+    "dataType": "Threshold / incomplete-information data",
+    "primaryCategory": "Nonparametric methods"
   },
   {
     "id": "26",
@@ -343,7 +364,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "C-index and concordance"
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
   },
   {
     "id": "8",
@@ -364,7 +386,8 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Binary response data"
+    "dataType": "Binary response data",
+    "primaryCategory": "Semiparametric methods"
   },
   {
     "id": "51",
@@ -381,7 +404,8 @@ window.PAPER_CATALOG = [
         "chinese": "預測因子；變數選擇；預測表現"
       }
     ],
-    "dataType": "Predictor selection"
+    "dataType": "Predictor selection",
+    "primaryCategory": "Statistical prediction"
   },
   {
     "id": "4",
@@ -402,7 +426,8 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Tumor-incidence data"
+    "dataType": "Tumor-incidence data",
+    "primaryCategory": "Tumor-incidence data methods"
   },
   {
     "id": "1",
@@ -427,7 +452,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Interval-censored data"
+    "dataType": "Interval-censored data",
+    "primaryCategory": "Interval-censored data methods"
   },
   {
     "id": "28",
@@ -452,7 +478,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Censored event-time data"
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
   },
   {
     "id": "7",
@@ -477,7 +504,8 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "6",
@@ -498,7 +526,8 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "9",
@@ -527,7 +556,8 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "10",
@@ -552,7 +582,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Interval-censored data"
+    "dataType": "Interval-censored data",
+    "primaryCategory": "Interval-censored data methods"
   },
   {
     "id": "11",
@@ -581,7 +612,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "15",
@@ -610,7 +642,8 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "14",
@@ -631,7 +664,8 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "12",
@@ -656,7 +690,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Interval-censored data"
+    "dataType": "Interval-censored data",
+    "primaryCategory": "Interval-censored data methods"
   },
   {
     "id": "13",
@@ -685,7 +720,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Interval-censored data"
+    "dataType": "Interval-censored data",
+    "primaryCategory": "Interval-censored data methods"
   },
   {
     "id": "16",
@@ -714,7 +750,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "22",
@@ -739,7 +776,8 @@ window.PAPER_CATALOG = [
         "chinese": "無母數推論；NPMLE；單調估計"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "21",
@@ -772,7 +810,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "43",
@@ -801,7 +840,8 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Competing risks"
+    "dataType": "Competing risks",
+    "primaryCategory": "Competing risks"
   },
   {
     "id": "20",
@@ -826,7 +866,8 @@ window.PAPER_CATALOG = [
         "chinese": "無母數推論；NPMLE；單調估計"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "18",
@@ -847,7 +888,8 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "19",
@@ -872,7 +914,8 @@ window.PAPER_CATALOG = [
         "chinese": "無母數推論；NPMLE；單調估計"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "17",
@@ -897,7 +940,8 @@ window.PAPER_CATALOG = [
         "chinese": "二元結果；是否發病；二元反應"
       }
     ],
-    "dataType": "Current status data"
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "41",
@@ -926,7 +970,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Restricted mean survival time"
+    "dataType": "Restricted mean survival time",
+    "primaryCategory": "Treatment effects in survival studies"
   },
   {
     "id": "36",
@@ -943,7 +988,8 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Censored event-time data"
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
   },
   {
     "id": "49",
@@ -964,7 +1010,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Censored event-time data"
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
   },
   {
     "id": "30",
@@ -989,7 +1036,8 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "C-index and concordance"
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
   },
   {
     "id": "42",
@@ -1010,7 +1058,8 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Restricted mean survival time"
+    "dataType": "Restricted mean survival time",
+    "primaryCategory": "Treatment effects in survival studies"
   },
   {
     "id": "33",
@@ -1031,7 +1080,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Censored event-time data"
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
   },
   {
     "id": "44",
@@ -1048,7 +1098,8 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Treatment-effect estimation"
+    "dataType": "Treatment-effect estimation",
+    "primaryCategory": "Treatment effects in survival studies"
   },
   {
     "id": "27",
@@ -1069,7 +1120,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Clinical trials"
+    "dataType": "Clinical trials",
+    "primaryCategory": "Regression models for survival data"
   },
   {
     "id": "31",
@@ -1090,7 +1142,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Censored event-time data"
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
   },
   {
     "id": "32",
@@ -1111,7 +1164,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Censored event-time data"
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
   },
   {
     "id": "45",
@@ -1132,7 +1186,8 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Competing risks"
+    "dataType": "Competing risks",
+    "primaryCategory": "Competing risks"
   },
   {
     "id": "48",
@@ -1157,7 +1212,8 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Competing risks"
+    "dataType": "Competing risks",
+    "primaryCategory": "Competing risks"
   },
   {
     "id": "46",
@@ -1178,7 +1234,8 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Restricted mean survival time"
+    "dataType": "Restricted mean survival time",
+    "primaryCategory": "Treatment effects in survival studies"
   },
   {
     "id": "40",
@@ -1203,6 +1260,7 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Nonproportional hazards"
+    "dataType": "Nonproportional hazards",
+    "primaryCategory": "Nonproportional hazards"
   }
 ];

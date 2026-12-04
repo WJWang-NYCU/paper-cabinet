@@ -11,14 +11,21 @@ const typeFilter = document.querySelector('#type-filter');
 const collectionDescriptions = {
   'Clinical infectious diseases': 'Therapeutic evidence, antiviral studies, and treatment trials.',
   'Clinical oncology': 'Cancer treatment, outcomes, and clinical perspectives.',
-  'Clinical trial design': 'Design, estimation, and interpretation for comparative trials.',
+  'Clinical trial design and analysis': 'Design, estimation, and interpretation for comparative trials.',
   'Cluster analysis': 'Methods for identifying structure in heterogeneous data.',
   'Correlated data analysis': 'Methods for dependent and repeated observations.',
   'Machine learning': 'Statistical learning, prediction, and fairness methods.',
-  'Nonparametric inference': 'Distribution-free estimation and association methods.',
+  'Nonparametric methods': 'Distribution-free estimation and association methods.',
   'Prognostic model evaluation': 'Concordance, C-index, and model discrimination.',
-  'Semiparametric inference': 'Models that combine structured and flexible components.',
-  'Statistical methodology': 'Methods for event-time data, censoring, risks, and treatment effects.',
+  'Semiparametric methods': 'Models that combine structured and flexible components.',
+  'Current-status data methods': 'Methods for studies that observe disease status at one examination time.',
+  'Interval-censored data methods': 'Methods for event times known only to lie between observations.',
+  'Censoring and survival-data methods': 'Methods for censored observations and reconstruction of survival data.',
+  'Regression models for survival data': 'Regression approaches for covariate effects on event-time outcomes.',
+  'Competing risks': 'Methods for settings in which different events can preclude one another.',
+  'Treatment effects in survival studies': 'Ways to estimate and interpret treatment effects over time.',
+  'Nonproportional hazards': 'Methods for time-varying treatment effects when proportional hazards do not hold.',
+  'Tumor-incidence data methods': 'Methods for tumor occurrence and animal carcinogenesis experiments.',
   'Statistical prediction': 'Predictor choice and prediction performance.',
 };
 
@@ -48,10 +55,10 @@ function activeConcepts(query) {
   return conceptAliases.filter(({ aliases }) => aliases.some(alias => text.includes(alias))).map(({ topic }) => topic);
 }
 function paperText(paper) {
-  return normalized([paper.title, paper.authors, paper.journal, paper.summary, paper.area, ...paper.topics.map(topic => `${topic.english} ${topic.chinese}`)].join(' '));
+  return normalized([paper.title, paper.authors, paper.journal, paper.summary, paper.primaryCategory, paper.area, ...paper.topics.map(topic => `${topic.english} ${topic.chinese}`)].join(' '));
 }
 function paperWords(paper) {
-  return new Set(searchableWords([paper.title, paper.authors, paper.journal, paper.summary, paper.area, paper.dataType, ...paper.topics.map(topic => `${topic.english} ${topic.chinese}`)].join(' ')));
+  return new Set(searchableWords([paper.title, paper.authors, paper.journal, paper.summary, paper.primaryCategory, paper.area, paper.dataType, ...paper.topics.map(topic => `${topic.english} ${topic.chinese}`)].join(' ')));
 }
 function wordMatches(words, queryWord) {
   return [...words].some(word => word === queryWord || word.startsWith(queryWord) || queryWord.startsWith(word));
@@ -70,12 +77,16 @@ function makePaper(paper) {
   fragment.querySelector('.paper-title').textContent = paper.title;
   fragment.querySelector('.authors').textContent = paper.authors;
   fragment.querySelector('.publication').textContent = paper.journal;
-  fragment.querySelector('.classification').textContent = `Filed under: ${paper.area} → ${paper.dataType || 'Unclassified'}`;
+  fragment.querySelector('.classification').textContent = `Primary topic: ${paper.primaryCategory || paper.area}`;
   const link = fragment.querySelector('.paper-link');
   link.href = paper.url;
   const summary = fragment.querySelector('.summary');
   summary.textContent = paper.summary;
   const topics = fragment.querySelector('.topics');
+  const dataTag = document.createElement('span');
+  dataTag.className = 'topic data-tag';
+  dataTag.textContent = paper.dataType || 'Unclassified';
+  topics.append(dataTag);
   paper.topics.forEach(topic => {
     const tag = document.createElement('span');
     tag.className = 'topic';
@@ -95,7 +106,7 @@ function addOption(select, value, label) {
 function updateTypeOptions() {
   const selectedArea = areaFilter.value;
   const selectedType = typeFilter.value;
-  const source = selectedArea ? catalog.filter(paper => paper.area === selectedArea) : catalog;
+  const source = selectedArea ? catalog.filter(paper => (paper.primaryCategory || paper.area) === selectedArea) : catalog;
   const types = [...new Set(source.map(paper => paper.dataType || 'Unclassified'))].sort((a, b) => a.localeCompare(b));
   typeFilter.replaceChildren();
   addOption(typeFilter, '', 'All classifications');
@@ -106,7 +117,10 @@ function updateTypeOptions() {
 function renderAreaIndex() {
   const selectedArea = areaFilter.value;
   const counts = new Map();
-  catalog.forEach(paper => counts.set(paper.area, (counts.get(paper.area) || 0) + 1));
+  catalog.forEach(paper => {
+    const category = paper.primaryCategory || paper.area;
+    counts.set(category, (counts.get(category) || 0) + 1);
+  });
   areaIndex.replaceChildren();
   const entries = [['', 'All papers', catalog.length], ...[...counts.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([area, count]) => [area, area, count])];
   entries.forEach(([value, label, count]) => {
@@ -126,7 +140,7 @@ function renderAreaIndex() {
 }
 
 function buildBrowseControls() {
-  const areas = [...new Set(catalog.map(paper => paper.area))].sort((a, b) => a.localeCompare(b));
+  const areas = [...new Set(catalog.map(paper => paper.primaryCategory || paper.area))].sort((a, b) => a.localeCompare(b));
   areaFilter.replaceChildren();
   addOption(areaFilter, '', 'All collections');
   areas.forEach(area => addOption(areaFilter, area, area));
@@ -138,7 +152,7 @@ function render() {
   const selectedArea = areaFilter.value;
   const selectedType = typeFilter.value;
   const matchesFound = catalog.filter(paper => matches(paper, query)
-    && (!selectedArea || paper.area === selectedArea)
+    && (!selectedArea || (paper.primaryCategory || paper.area) === selectedArea)
     && (!selectedType || (paper.dataType || 'Unclassified') === selectedType));
   clearButton.hidden = !query && !selectedArea && !selectedType;
   countElement.textContent = query || selectedArea || selectedType
@@ -155,8 +169,9 @@ function render() {
   }
   const grouped = new Map();
   matchesFound.sort((a,b) => a.year - b.year || a.title.localeCompare(b.title)).forEach(paper => {
-    if (!grouped.has(paper.area)) grouped.set(paper.area, []);
-    grouped.get(paper.area).push(paper);
+    const category = paper.primaryCategory || paper.area;
+    if (!grouped.has(category)) grouped.set(category, []);
+    grouped.get(category).push(paper);
   });
   [...grouped.entries()].sort(([a], [b]) => a.localeCompare(b)).forEach(([area, papers]) => {
     const section = document.createElement('details'); section.className = 'area';

@@ -155,6 +155,41 @@ def infer_data_type(record):
     return "Other / not yet classified"
 
 
+def infer_primary_category(paper):
+    """Choose one reader-facing research topic; data types remain cross-search tags."""
+    corpus = " ".join(str(value) for value in paper.values()).lower()
+    topics = {topic["english"] for topic in paper.get("topics", [])}
+    if topics & {"C-index", "Concordance"}:
+        return "Prognostic model evaluation"
+    if "Competing risks" in topics:
+        return "Competing risks"
+    if "Noninferiority and equivalence" in topics:
+        return "Noninferiority and equivalence trials"
+    if "Restricted mean survival time" in topics or "treatment effect" in corpus:
+        return "Treatment effects in survival studies"
+    if "Nonproportional hazards" in topics:
+        return "Nonproportional hazards"
+    if "current status" in corpus:
+        return "Current-status data methods"
+    if "interval-censored" in corpus or "interval censored" in corpus:
+        return "Interval-censored data methods"
+    if "regression" in corpus and any(term in corpus for term in ["survival", "censored", "event-time", "failure time"]):
+        return "Regression models for survival data"
+    if any(term in corpus for term in ["censored", "kaplan-meier", "kaplan–meier", "survival time"]):
+        return "Censoring and survival-data methods"
+    if paper["dataType"] == "Tumor-incidence data":
+        return "Tumor-incidence data methods"
+    if paper["area"] == "Clinical trial design":
+        return "Clinical trial design and analysis"
+    if paper["area"] in {"Clinical oncology", "Clinical infectious diseases"}:
+        return paper["area"]
+    if paper["area"] == "Nonparametric inference":
+        return "Nonparametric methods"
+    if paper["area"] == "Semiparametric inference":
+        return "Semiparametric methods"
+    return paper["area"]
+
+
 def clean_year(value):
     match = re.search(r"(?:19|20)\d{2}", str(value))
     return int(match.group(0)) if match else 9999
@@ -199,6 +234,7 @@ def main():
         if any(topic["english"] in {"C-index", "Concordance"} for topic in paper["topics"]):
             paper["area"] = "Prognostic model evaluation"
             paper["dataType"] = "C-index and concordance"
+        paper["primaryCategory"] = infer_primary_category(paper)
         catalog.append(paper)
 
     payload = "window.PAPER_CATALOG = " + json.dumps(catalog, ensure_ascii=False, indent=2) + ";\n"
