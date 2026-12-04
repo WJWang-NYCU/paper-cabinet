@@ -162,8 +162,12 @@ function render() {
     const section = document.createElement('details'); section.className = 'area';
     section.open = Boolean(query.trim() || selectedArea || selectedType);
     const heading = document.createElement('summary'); heading.className = 'area-title';
-    heading.innerHTML = `<span class="area-copy"><span class="area-name">${area}</span><small>${collectionDescriptions[area] || 'Papers collected under this research area.'}</small></span><span class="area-meta"><strong>${papers.length} papers</strong><em>Open</em></span>`;
+    heading.innerHTML = `<span class="area-name">${area}</span><span class="area-meta"><strong>${papers.length} papers</strong><em>Open</em></span>`;
     section.append(heading);
+    const description = document.createElement('p');
+    description.className = 'area-description';
+    description.textContent = collectionDescriptions[area] || 'Papers collected under this research area.';
+    section.append(description);
     const byDataType = new Map();
     papers.forEach(paper => {
       const dataType = paper.dataType || 'Other / not yet classified';
