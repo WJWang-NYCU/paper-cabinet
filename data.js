@@ -1,5 +1,53 @@
 window.PAPER_CATALOG = [
   {
+    "id": "38",
+    "title": "Remdesivir for the Treatment of Covid-19 — Final Report",
+    "authors": "John H. Beigel, Kay M. Tomashek, Lori E. Dodd, Aneesh K. Mehta, Barry S. Zingman, Andre C. Kalil, Elizabeth Hohmann, Helen Y. Chu, Annie Luetkemeyer, Susan Kline, Diego Lopez de Castilla, Robert W. Finberg, Kerry Dierberg, Victor Tapson, Lanny Hsieh, Thomas F. Patterson, Roger Paredes, Daniel A. Sweeney, William R. Short, Giota Touloumi, David Chien Lye, Norio Ohmagari, Myoung-Don Oh, Guillermo M. Ruiz-Palacios, Thomas Benfield, Gerd Fätkenheuer, Mark G. Kortepeter, Robert L. Atmar, C Buddy Creech, Jens Lundgren, Abdel G. Babiker, Sarah Pett, James D. Neaton, Timothy H. Burgess, Tyler Bonnett, Michelle Green, Mat Makowski, Anu Osinusi, Seema Nayak, and H Clifford Lane",
+    "journal": "The New England Journal of Medicine (2020)",
+    "url": "https://doi.org/10.1056/NEJMoa2007764",
+    "summary": "Reports the ACTT-1 randomized placebo-controlled trial of remdesivir in hospitalized adults. Outcomes include recovery time and mortality.",
+    "area": "Clinical infectious diseases",
+    "year": 2020,
+    "topics": [],
+    "dataType": "Clinical trials"
+  },
+  {
+    "id": "37",
+    "title": "Clinical trials with antiviral drugs against COVID-19: some progress and many shattered hopes",
+    "authors": "Harald Brüssow",
+    "journal": "Environmental Microbiology (2021)",
+    "url": "https://doi.org/10.1111/1462-2920.15769",
+    "summary": "Reviews antiviral treatment trials for COVID-19 and discusses why many promising candidates failed in clinical evaluation.",
+    "area": "Clinical infectious diseases",
+    "year": 2021,
+    "topics": [],
+    "dataType": "Clinical trials"
+  },
+  {
+    "id": "47",
+    "title": "Tixagevimab–cilgavimab for treatment of patients hospitalised with COVID-19: a randomised, double-blind, phase 3 trial",
+    "authors": "ACTIV-3–Therapeutics for Inpatients with COVID-19 (TICO) Study Group",
+    "journal": "The Lancet Respiratory Medicine (2022)",
+    "url": "https://doi.org/10.1016/S2213-2600(22)00215-6",
+    "summary": "Reports a phase 3 randomized trial of tixagevimab–cilgavimab versus placebo in hospitalized patients, evaluating sustained recovery, mortality and safety.",
+    "area": "Clinical infectious diseases",
+    "year": 2022,
+    "topics": [],
+    "dataType": "Clinical trials"
+  },
+  {
+    "id": "39",
+    "title": "Everything you need to know about the COVID-19 therapy trials",
+    "authors": "Julia Robinson",
+    "journal": "The Pharmaceutical Journal (2023)",
+    "url": "https://pharmaceutical-journal.com/article/feature/everything-you-need-to-know-about-the-covid-19-therapy-trials",
+    "summary": "An online feature summarizing COVID-19 treatment candidates, major trials and supporting evidence. The cited page is dated 11 January 2023.",
+    "area": "Clinical infectious diseases",
+    "year": 2023,
+    "topics": [],
+    "dataType": "Clinical trials"
+  },
+  {
     "id": "29",
     "title": "Current challenges for assessing the long-term clinical benefit of cancer immunotherapy: a multi-stakeholder perspective",
     "authors": "Casey Quinn, Louis P. Garrison, Anja K. Pownell, Michael B. Atkins, Gérard de Pouvourville, Kevin Harrington, Paolo Antonio Ascierto, Phil McEwan, Samuel Wagner, John Borrill, Elise Wu",
@@ -566,6 +614,35 @@ window.PAPER_CATALOG = [
     "dataType": "Current status data"
   },
   {
+    "id": "43",
+    "title": "A Proportional Hazards Model for the Subdistribution of a Competing Risk",
+    "authors": "Jason P. Fine and Robert J. Gray",
+    "journal": "Journal of the American Statistical Association (1999)",
+    "url": "https://doi.org/10.1080/01621459.1999.10474144",
+    "summary": "Introduces subdistribution hazard regression to relate covariates directly to cumulative incidence in the presence of competing events.",
+    "area": "Statistical methodology",
+    "year": 1999,
+    "topics": [
+      {
+        "english": "Competing risks",
+        "chinese": "競爭風險；次分布風險；多事件結局"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Competing risks"
+  },
+  {
     "id": "20",
     "title": "A nonparametric test for current status data with unequal censoring",
     "authors": "Jianguo Sun",
@@ -662,6 +739,73 @@ window.PAPER_CATALOG = [
     "dataType": "Current status data"
   },
   {
+    "id": "41",
+    "title": "The use of restricted mean survival time to estimate the treatment effect in randomized clinical trials when the proportional hazards assumption is in doubt",
+    "authors": "Patrick Royston and Mahesh K B Parmar",
+    "journal": "Statistics in Medicine (2011)",
+    "url": "https://doi.org/10.1002/sim.4274",
+    "summary": "Uses restricted mean survival time to quantify treatment effects when proportional hazards is questionable. Estimation uses pseudo-observations and flexible parametric models.",
+    "area": "Statistical methodology",
+    "year": 2011,
+    "topics": [
+      {
+        "english": "Restricted mean survival time",
+        "chinese": "限制平均存活時間；限制平均失去時間"
+      },
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Restricted mean survival time"
+  },
+  {
+    "id": "36",
+    "title": "Enhanced secondary analysis of survival data: reconstructing the data from published Kaplan-Meier survival curves",
+    "authors": "Patricia Guyot, AE Ades, Mario JNM Ouwens, and Nicky J. Welton",
+    "journal": "BMC Medical Research Methodology (2012)",
+    "url": "https://doi.org/10.1186/1471-2288-12-9",
+    "summary": "Reconstructs approximate individual participant survival data from published Kaplan–Meier curves, using available numbers at risk and event totals.",
+    "area": "Statistical methodology",
+    "year": 2012,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data"
+  },
+  {
+    "id": "49",
+    "title": "Survival Analysis: A Self-Learning Text",
+    "authors": "David G. Kleinbaum and Mitchel Klein",
+    "journal": "Springer — book, third edition (2012)",
+    "url": "https://doi.org/10.1007/978-1-4419-6646-9",
+    "summary": "A textbook covering Kaplan–Meier estimation, Cox regression, assessment of proportional hazards and extensions of survival analysis.",
+    "area": "Statistical methodology",
+    "year": 2012,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Censored event-time data"
+  },
+  {
     "id": "30",
     "title": "Concordance for prognostic models with competing risks",
     "authors": "Marcel Wolbers, Paul Blanche, Michael T. Koller, Jacqueline C. M. Witteman, Thomas A. Gerds",
@@ -672,6 +816,10 @@ window.PAPER_CATALOG = [
     "year": 2014,
     "topics": [
       {
+        "english": "Competing risks",
+        "chinese": "競爭風險；次分布風險；多事件結局"
+      },
+      {
         "english": "C-index",
         "chinese": "一致性指數；預後模型辨識力；concordance"
       },
@@ -681,6 +829,27 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "C-index and concordance"
+  },
+  {
+    "id": "42",
+    "title": "Moving Beyond the Hazard Ratio in Quantifying the Between-Group Difference in Survival Analysis",
+    "authors": "Hajime Uno, Brian Claggett, Lu Tian, Eisuke Inoue, Paul Gallo, Toshio Miyata, Deborah Schrag, Masahiro Takeuchi, Yoshiaki Uyama, Lihui Zhao, et al.",
+    "journal": "Journal of Clinical Oncology (2014)",
+    "url": "https://doi.org/10.1200/JCO.2014.55.2208",
+    "summary": "Discusses limits of hazard ratios and describes alternatives, including restricted mean survival time, for clinically interpretable comparisons between survival distributions.",
+    "area": "Statistical methodology",
+    "year": 2014,
+    "topics": [
+      {
+        "english": "Restricted mean survival time",
+        "chinese": "限制平均存活時間；限制平均失去時間"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Restricted mean survival time"
   },
   {
     "id": "33",
@@ -704,6 +873,23 @@ window.PAPER_CATALOG = [
     "dataType": "Censored event-time data"
   },
   {
+    "id": "44",
+    "title": "How to Quantify and Interpret Treatment Effects in Comparative Clinical Studies of COVID-19",
+    "authors": "Zachary R McCaw, Lu Tian, Jason L Vassy, Christine Seel Ritchie, Chien-Chang Lee, Dae Hyun Kim, and Lee-Jen Wei",
+    "journal": "Annals of Internal Medicine (2020)",
+    "url": "https://doi.org/10.7326/M20-4044",
+    "summary": "Discusses interpretable treatment-effect summaries for COVID-19 trials, including recovery and death as competing outcomes.",
+    "area": "Statistical methodology",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Treatment-effect estimation"
+  },
+  {
     "id": "27",
     "title": "Treating non-responders: pitfalls and implications for cancer immunotherapy trial design",
     "authors": "Zhenzhen Xu, Yongseok Park, Ke Liu, Bin Zhu",
@@ -722,7 +908,7 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Clinical trial design"
+    "dataType": "Clinical trials"
   },
   {
     "id": "31",
@@ -765,5 +951,97 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data"
+  },
+  {
+    "id": "45",
+    "title": "Handling death as an intercurrent event in time to recovery analysis in COVID-19 treatment clinical trials",
+    "authors": "Hong Li, Kevin J Gleason, Yiran Hu, Sandra S Lovell, Saurabh Mukhopadhyay, Li Wang, and Bidan Huang",
+    "journal": "Contemporary Clinical Trials (2022)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35398251/",
+    "summary": "Examines strategies for handling death in analyses of recovery time and their implications for estimands and interpretation in COVID-19 treatment trials.",
+    "area": "Statistical methodology",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Competing risks",
+        "chinese": "競爭風險；次分布風險；多事件結局"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Competing risks"
+  },
+  {
+    "id": "48",
+    "title": "Implementation of an Alternative Method for Assessing Competing Risks: Restricted Mean Time Lost",
+    "authors": "Hongji Wu, Hao Yuan, Zijing Yang, Yawen Hou, and Zheng Chen",
+    "journal": "American Journal of Epidemiology (2022)",
+    "url": "https://doi.org/10.1093/aje/kwab235",
+    "summary": "Presents restricted mean time lost as an interpretable measure of competing-risk burden and describes estimation and group comparisons. First published online in 2021, with the journal issue dated 2022.",
+    "area": "Statistical methodology",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Competing risks",
+        "chinese": "競爭風險；次分布風險；多事件結局"
+      },
+      {
+        "english": "Restricted mean survival time",
+        "chinese": "限制平均存活時間；限制平均失去時間"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Competing risks"
+  },
+  {
+    "id": "46",
+    "title": "Quantifying Treatment Effects in Trials with Multiple Event-Time Outcomes",
+    "authors": "Brian Lee Claggett, Zachary R McCaw, Lu Tian, John J V McMurray, Pardeep S Jhund, Hajime Uno, Marc A Pfeffer, Scott D Solomon, and Lee-Jen Wei",
+    "journal": "NEJM Evidence (2022)",
+    "url": "https://doi.org/10.1056/EVIDoa2200047",
+    "summary": "Quantifies treatment effects using areas under curves describing multiple event-time outcomes. The approach extends restricted mean survival time and accounts for terminal events.",
+    "area": "Statistical methodology",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Restricted mean survival time",
+        "chinese": "限制平均存活時間；限制平均失去時間"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Restricted mean survival time"
+  },
+  {
+    "id": "40",
+    "title": "Two-sample inference procedures under nonproportional hazards",
+    "authors": "Yi-Cheng Tai, Weijing Wang, and Martin T Wells",
+    "journal": "Pharmaceutical Statistics (2023)",
+    "url": "https://doi.org/10.1002/pst.2324",
+    "summary": "Develops a model-free two-sample comparison using a tau process, with a diagnostic tau plot and confidence intervals and tests based on a U-statistic with martingale structure.",
+    "area": "Statistical methodology",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Nonproportional hazards"
   }
 ];

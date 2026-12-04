@@ -52,6 +52,15 @@ def read_sheet(path):
 
 
 TOPIC_RULES = [
+    ("Competing risks", "競爭風險；次分布風險；多事件結局", [
+        "competing risk", "competing risks", "intercurrent event",
+    ]),
+    ("Restricted mean survival time", "限制平均存活時間；限制平均失去時間", [
+        "restricted mean survival time", "restricted mean time lost",
+    ]),
+    ("Nonproportional hazards", "非比例風險；比例風險假設", [
+        "nonproportional hazards", "proportional hazards assumption",
+    ]),
     ("C-index", "一致性指數；預後模型辨識力；concordance", [
         "c-index", "c index", "concordance", "concordance index", "concordance for prognostic",
     ]),
@@ -87,6 +96,11 @@ TOPIC_RULES = [
 # added as the catalog expands into other research areas and observation schemes.
 DATA_TYPE_RULES = [
     ("Prognostic model evaluation", ["c-index", "c index", "concordance", "concordance index", "prognostic models", "predictive accuracy"]),
+    ("Competing risks", ["competing risk", "competing risks", "intercurrent event"]),
+    ("Restricted mean survival time", ["restricted mean survival time", "restricted mean time lost"]),
+    ("Nonproportional hazards", ["nonproportional hazards", "proportional hazards assumption"]),
+    ("Clinical trials", ["randomized", "randomised", "clinical trial", "treatment trial", "therapy trial", "phase 3 trial"]),
+    ("Treatment-effect estimation", ["treatment effect", "treatment effects"]),
     ("Clinical trial design", ["clinical trial", "trial design", "trial designs"]),
     ("Current status data", ["current status", "current-status", "examined once", "single monitoring", "at one examination", "single scheduled sacrifice"]),
     ("Interval-censored data", ["interval-censored", "interval censored", "between two events"]),
@@ -121,6 +135,8 @@ def infer_data_type(record):
     # Give them a reader-facing record type instead of the generic fallback.
     if record.get("area") == "Clinical oncology":
         return "Clinical review / outcome perspective"
+    if str(record.get("area", "")).startswith("Clinical "):
+        return "Clinical evidence / review"
     return "Other / not yet classified"
 
 
