@@ -8,25 +8,26 @@ const areaIndex = document.querySelector('#area-index');
 const areaFilter = document.querySelector('#area-filter');
 const typeFilter = document.querySelector('#type-filter');
 
-const collectionDescriptions = {
-  'Clinical infectious diseases': 'Therapeutic evidence, antiviral studies, and treatment trials.',
-  'Clinical oncology': 'Cancer treatment, outcomes, and clinical perspectives.',
-  'Clinical trial design and analysis': 'Design, estimation, and interpretation for comparative trials.',
-  'Cluster analysis': 'Methods for identifying structure in heterogeneous data.',
-  'Correlated data analysis': 'Methods for dependent and repeated observations.',
-  'Machine learning': 'Statistical learning, prediction, and fairness methods.',
-  'Nonparametric methods': 'Distribution-free estimation and association methods.',
-  'Prognostic model evaluation': 'Concordance, C-index, and model discrimination.',
-  'Semiparametric methods': 'Models that combine structured and flexible components.',
-  'Current-status data methods': 'Methods for studies that observe disease status at one examination time.',
-  'Interval-censored data methods': 'Methods for event times known only to lie between observations.',
-  'Censoring and survival-data methods': 'Methods for censored observations and reconstruction of survival data.',
-  'Regression models for survival data': 'Regression approaches for covariate effects on event-time outcomes.',
-  'Competing risks': 'Methods for settings in which different events can preclude one another.',
-  'Treatment effects in survival studies': 'Ways to estimate and interpret treatment effects over time.',
-  'Nonproportional hazards': 'Methods for time-varying treatment effects when proportional hazards do not hold.',
-  'Tumor-incidence data methods': 'Methods for tumor occurrence and animal carcinogenesis experiments.',
-  'Statistical prediction': 'Predictor choice and prediction performance.',
+const collectionKeywords = {
+  'Clinical infectious diseases': 'antiviral therapy · COVID-19 · clinical trials',
+  'Clinical oncology': 'immunotherapy · long-term survival · treatment outcomes',
+  'Clinical trial design and analysis': 'superiority · equivalence · noninferiority',
+  'Cluster analysis': 'unsupervised learning · heterogeneous populations',
+  'Competing risks': 'subdistribution hazards · multiple event types',
+  'Correlated data analysis': 'repeated measures · dependent outcomes',
+  'Censoring and survival-data methods': 'Kaplan–Meier · data reconstruction · censoring',
+  'Current-status data methods': 'single examination · current status · NPMLE',
+  'Interval-censored data methods': 'event-time intervals · visit schedules',
+  'Machine learning': 'kernel methods · statistical learning · fairness',
+  'Noninferiority and equivalence trials': 'noninferiority margin · equivalence testing',
+  'Nonparametric methods': 'distribution-free · association tests · Kendall’s tau',
+  'Nonproportional hazards': 'time-varying effects · hazard ratios',
+  'Prognostic model evaluation': 'C-index · concordance · discrimination',
+  'Regression models for survival data': 'covariates · censored survival time · regression',
+  'Semiparametric methods': 'efficiency · flexible baseline functions',
+  'Statistical prediction': 'predictor selection · prediction performance',
+  'Treatment effects in survival studies': 'restricted mean survival time · treatment effects',
+  'Tumor-incidence data methods': 'carcinogenesis · tumor occurrence · animal studies',
 };
 
 const conceptAliases = [
@@ -177,12 +178,8 @@ function render() {
     const section = document.createElement('details'); section.className = 'area';
     section.open = Boolean(query.trim() || selectedArea || selectedType);
     const heading = document.createElement('summary'); heading.className = 'area-title';
-    heading.innerHTML = `<span class="area-name">${area}</span><span class="area-meta"><strong>${papers.length} papers</strong><em>Open</em></span>`;
+    heading.innerHTML = `<span class="area-copy"><span class="area-name">${area}</span><small class="area-keywords">${collectionKeywords[area] || 'related research papers'}</small></span><span class="area-meta"><strong>${papers.length} papers</strong><em>Open</em></span>`;
     section.append(heading);
-    const description = document.createElement('p');
-    description.className = 'area-description';
-    description.textContent = collectionDescriptions[area] || 'Papers collected under this research area.';
-    section.append(description);
     const byDataType = new Map();
     papers.forEach(paper => {
       const dataType = paper.dataType || 'Other / not yet classified';
