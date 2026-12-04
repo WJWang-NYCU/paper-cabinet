@@ -24,6 +24,7 @@ const collectionKeywords = {
   'Nonproportional hazards': 'time-varying effects · hazard ratios',
   'Prognostic model evaluation': 'C-index · concordance · discrimination',
   'Regression models for survival data': 'covariates · censored survival time · regression',
+  'Sample size and power for survival trials': 'sample size · statistical power · time-to-event outcomes',
   'Semiparametric methods': 'efficiency · flexible baseline functions',
   'Statistical prediction': 'predictor selection · prediction performance',
   'Treatment effects in survival studies': 'restricted mean survival time · treatment effects',

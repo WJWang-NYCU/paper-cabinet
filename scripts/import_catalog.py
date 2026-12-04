@@ -52,6 +52,9 @@ def read_sheet(path):
 
 
 TOPIC_RULES = [
+    ("Sample size and power", "樣本數；檢定力；試驗設計", [
+        "sample size", "statistical power", "power for", "power calculation",
+    ]),
     ("Noninferiority and equivalence", "非劣性試驗；等效性試驗；非劣性界值", [
         "noninferiority", "non-inferiority", "equivalence trial", "equivalence testing",
     ]),
@@ -107,6 +110,7 @@ TOPIC_RULES = [
 # The first matching rule supplies the primary browsing folder. New rules can be
 # added as the catalog expands into other research areas and observation schemes.
 DATA_TYPE_RULES = [
+    ("Sample size and power", ["sample size", "statistical power", "power for", "power calculation"]),
     ("Noninferiority and equivalence trials", ["noninferiority", "non-inferiority", "equivalence trial", "equivalence testing"]),
     ("Causal fairness modeling", ["fairness", "directed acyclic graph", "directed acyclic graphs"]),
     ("Predictor selection", ["good predictors", "significant variables", "predictor selection"]),
@@ -165,6 +169,8 @@ def infer_primary_category(paper):
         return "Competing risks"
     if "Noninferiority and equivalence" in topics:
         return "Noninferiority and equivalence trials"
+    if "Sample size and power" in topics:
+        return "Sample size and power for survival trials"
     if "Restricted mean survival time" in topics or "treatment effect" in corpus:
         return "Treatment effects in survival studies"
     if "Nonproportional hazards" in topics:

@@ -127,6 +127,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Clinical oncology"
   },
   {
+    "id": "59",
+    "title": "Switching between superiority and non-inferiority",
+    "authors": "Gordon D. Murray",
+    "journal": "British Journal of Clinical Pharmacology (2001)",
+    "url": "https://doi.org/10.1046/j.0306-5251.2001.01397.x",
+    "summary": "An editorial introducing regulatory guidance on switching between superiority and noninferiority objectives. It encourages investigators to engage directly with published guidance and regulatory expertise.",
+    "area": "Clinical trial design",
+    "year": 2001,
+    "topics": [
+      {
+        "english": "Noninferiority and equivalence",
+        "chinese": "非劣性試驗；等效性試驗；非劣性界值"
+      }
+    ],
+    "dataType": "Noninferiority and equivalence trials",
+    "primaryCategory": "Noninferiority and equivalence trials"
+  },
+  {
     "id": "52",
     "title": "Sample Size Computation for Two-Sample Noninferiority Log-Rank Test",
     "authors": "Sin-ho Jung, Sun J. Kang, Linda M. McCall, Brent Blumenstein",
@@ -137,11 +155,15 @@ window.PAPER_CATALOG = [
     "year": 2005,
     "topics": [
       {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
         "english": "Noninferiority and equivalence",
         "chinese": "非劣性試驗；等效性試驗；非劣性界值"
       }
     ],
-    "dataType": "Noninferiority and equivalence trials",
+    "dataType": "Sample size and power",
     "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
@@ -173,11 +195,15 @@ window.PAPER_CATALOG = [
     "year": 2008,
     "topics": [
       {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
         "english": "Noninferiority and equivalence",
         "chinese": "非劣性試驗；等效性試驗；非劣性界值"
       }
     ],
-    "dataType": "Noninferiority and equivalence trials",
+    "dataType": "Sample size and power",
     "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
@@ -221,6 +247,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
+    "id": "61",
+    "title": "On Sample Size Calculation for Comparing Survival Curves under General Hypothesis Testing",
+    "authors": "Sin-Ho Jung, Shein-Chung Chow",
+    "journal": "Journal of Biopharmaceutical Statistics (2012)",
+    "url": "https://doi.org/10.1080/10543406.2010.550701",
+    "summary": "Extends a modified log-rank test to general null and alternative hypotheses. The sample-size method allows flexible survival distributions and accrual patterns, with illustrations from clinical trial design.",
+    "area": "Clinical trial design",
+    "year": 2012,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
     "id": "57",
     "title": "Defining the noninferiority margin and analysing noninferiority: An overview",
     "authors": "Turki A. Althunian, Anthonius de Boer, Rolf H. H. Groenwold, Olaf H. Klungel",
@@ -239,6 +283,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
+    "id": "62",
+    "title": "Sample size adjustment designs with time-to-event outcomes: A caution",
+    "authors": "Boris Freidlin, Edward L. Korn",
+    "journal": "Clinical Trials (2017)",
+    "url": "https://doi.org/10.1177/1740774517724746",
+    "summary": "Examines sample-size increases based on promising interim survival results when treatment effects vary over time. Simulations show how changing follow-up or enrollment can emphasize periods with stronger effects and distort interpretation.",
+    "area": "Clinical trial design",
+    "year": 2017,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
     "id": "58",
     "title": "Superiority and non-inferiority: two sides of the same coin?",
     "authors": "David T. Dunn, Andrew J. Copas, Peter Brocklehurst",
@@ -249,12 +311,46 @@ window.PAPER_CATALOG = [
     "year": 2018,
     "topics": [
       {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
         "english": "Noninferiority and equivalence",
         "chinese": "非劣性試驗；等效性試驗；非劣性界值"
       }
     ],
-    "dataType": "Noninferiority and equivalence trials",
+    "dataType": "Sample size and power",
     "primaryCategory": "Noninferiority and equivalence trials"
+  },
+  {
+    "id": "60",
+    "title": "Sample size and power for the weighted log-rank test and Kaplan-Meier based tests with allowance for nonproportional hazards",
+    "authors": "Godwin Yung, Yi Liu",
+    "journal": "Biometrics (2020)",
+    "url": "https://doi.org/10.1111/biom.13196",
+    "summary": "Derives power and sample-size equations for weighted log-rank tests and tests based on survival probabilities, survival quantiles and restricted mean survival time. The framework allows flexible accrual, survival and dropout distributions and examines allocation ratios and delayed treatment effects.",
+    "area": "Clinical trial design",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
+        "english": "Restricted mean survival time",
+        "chinese": "限制平均存活時間；限制平均失去時間"
+      },
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
   },
   {
     "id": "5",
