@@ -24,7 +24,7 @@
         <div class="hero-main">
           <p class="eyebrow">PERSONAL RESEARCH LIBRARY</p>
           <h1>Paper Cabinet</h1>
-          <p class="intro">Find a paper by its title, author, journal, or the research question you remember. Browse by research area and data type.</p>
+          <p class="intro">Find a paper by its title, author, journal, or the research question you remember. Browse by collection and classification.</p>
           <label class="search-wrap" for="search">
             <span class="sr-only">Search the paper collection</span>
             <input id="search" type="search" autocomplete="off" placeholder="Search by topic, author, title, or journal">
@@ -44,6 +44,21 @@
         <p id="result-count" aria-live="polite"></p>
         <button id="clear" class="clear" hidden>Clear search</button>
       </div>
+      <section class="browse" aria-labelledby="browse-title">
+        <div class="browse-heading">
+          <p class="eyebrow">Browse the collection</p>
+          <h2 id="browse-title">Find a path into the library</h2>
+        </div>
+        <div id="area-index" class="area-index" aria-label="Research collections"></div>
+        <div class="filters">
+          <label>Collection
+            <select id="area-filter" aria-label="Filter by collection"></select>
+          </label>
+          <label>Classification
+            <select id="type-filter" aria-label="Filter by classification"></select>
+          </label>
+        </div>
+      </section>
       <section id="catalog" aria-label="Paper collection"></section>
       <template id="paper-template">
         <article class="paper">
@@ -62,6 +77,6 @@
     </main>
     <footer>Built from a personal Excel catalog. Refresh the data with the included importer.</footer>
     <script src="data.js?v=20261204-3"></script>
-    <script src="app.js?v=20261203-3"></script>
+    <script src="app.js?v=20261204-4"></script>
   </body>
 </html>

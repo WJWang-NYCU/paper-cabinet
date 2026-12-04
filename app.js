@@ -4,6 +4,9 @@ const catalogElement = document.querySelector('#catalog');
 const countElement = document.querySelector('#result-count');
 const clearButton = document.querySelector('#clear');
 const template = document.querySelector('#paper-template');
+const areaIndex = document.querySelector('#area-index');
+const areaFilter = document.querySelector('#area-filter');
+const typeFilter = document.querySelector('#type-filter');
 
 const conceptAliases = [
   { topic: 'Current status data', aliases: ['current status', '現況資料', '只檢查一次', '一次檢查', '單次檢查', '每人一次', '當時有沒有發病', '只知道當時', 'examined once', 'single examination'] },
@@ -67,11 +70,67 @@ function makePaper(paper) {
   });
   return fragment;
 }
+
+function addOption(select, value, label) {
+  const option = document.createElement('option');
+  option.value = value;
+  option.textContent = label;
+  select.append(option);
+}
+
+function updateTypeOptions() {
+  const selectedArea = areaFilter.value;
+  const selectedType = typeFilter.value;
+  const source = selectedArea ? catalog.filter(paper => paper.area === selectedArea) : catalog;
+  const types = [...new Set(source.map(paper => paper.dataType || 'Unclassified'))].sort((a, b) => a.localeCompare(b));
+  typeFilter.replaceChildren();
+  addOption(typeFilter, '', 'All classifications');
+  types.forEach(type => addOption(typeFilter, type, type));
+  typeFilter.value = types.includes(selectedType) ? selectedType : '';
+}
+
+function renderAreaIndex() {
+  const selectedArea = areaFilter.value;
+  const counts = new Map();
+  catalog.forEach(paper => counts.set(paper.area, (counts.get(paper.area) || 0) + 1));
+  areaIndex.replaceChildren();
+  const entries = [['', 'All papers', catalog.length], ...[...counts.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([area, count]) => [area, area, count])];
+  entries.forEach(([value, label, count]) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'area-chip';
+    button.dataset.area = value;
+    button.setAttribute('aria-pressed', String(value === selectedArea));
+    button.innerHTML = `<span>${label}</span><strong>${count}</strong>`;
+    button.addEventListener('click', () => {
+      areaFilter.value = value;
+      updateTypeOptions();
+      render();
+    });
+    areaIndex.append(button);
+  });
+}
+
+function buildBrowseControls() {
+  const areas = [...new Set(catalog.map(paper => paper.area))].sort((a, b) => a.localeCompare(b));
+  areaFilter.replaceChildren();
+  addOption(areaFilter, '', 'All collections');
+  areas.forEach(area => addOption(areaFilter, area, area));
+  updateTypeOptions();
+}
+
 function render() {
   const query = search.value;
-  const matchesFound = catalog.filter(paper => matches(paper, query));
-  clearButton.hidden = !query;
-  countElement.textContent = query ? `${matchesFound.length} matching paper${matchesFound.length === 1 ? '' : 's'}` : `${catalog.length} papers`;
+  const selectedArea = areaFilter.value;
+  const selectedType = typeFilter.value;
+  const matchesFound = catalog.filter(paper => matches(paper, query)
+    && (!selectedArea || paper.area === selectedArea)
+    && (!selectedType || (paper.dataType || 'Unclassified') === selectedType));
+  clearButton.hidden = !query && !selectedArea && !selectedType;
+  countElement.textContent = query || selectedArea || selectedType
+    ? `${matchesFound.length} matching paper${matchesFound.length === 1 ? '' : 's'}`
+    : `${catalog.length} papers`;
+  renderAreaIndex();
   catalogElement.replaceChildren();
   if (!matchesFound.length) {
     const empty = document.createElement('p');
@@ -86,8 +145,10 @@ function render() {
     grouped.get(paper.area).push(paper);
   });
   [...grouped.entries()].sort(([a], [b]) => a.localeCompare(b)).forEach(([area, papers]) => {
-    const section = document.createElement('section'); section.className = 'area';
-    const heading = document.createElement('h2'); heading.className = 'area-title'; heading.textContent = area;
+    const section = document.createElement('details'); section.className = 'area';
+    section.open = Boolean(query.trim() || selectedArea || selectedType);
+    const heading = document.createElement('summary'); heading.className = 'area-title';
+    heading.innerHTML = `<span>${area}</span><strong>${papers.length}</strong>`;
     section.append(heading);
     const byDataType = new Map();
     papers.forEach(paper => {
@@ -105,8 +166,11 @@ function render() {
     catalogElement.append(section);
   });
 }
+buildBrowseControls();
 search.addEventListener('input', render);
-clearButton.addEventListener('click', () => { search.value = ''; render(); search.focus(); });
+areaFilter.addEventListener('change', () => { updateTypeOptions(); render(); });
+typeFilter.addEventListener('change', render);
+clearButton.addEventListener('click', () => { search.value = ''; areaFilter.value = ''; updateTypeOptions(); render(); search.focus(); });
 document.querySelectorAll('.suggestion').forEach(button => button.addEventListener('click', () => { search.value = button.dataset.query; render(); search.focus(); }));
 document.addEventListener('keydown', event => { if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); search.focus(); } });
 render();
