@@ -187,9 +187,13 @@ window.PAPER_CATALOG = [
     "journal": "Journal of the American Statistical Association (2012)",
     "url": "https://doi.org/10.1080/01621459.2011.643707",
     "summary": "The authors extend generalized Kendall's tau association tests to adjust for covariates when studying multiple traits and genetic markers. Simulations and a psychiatric genetics application illustrate power gains and robustness to model misspecification.",
-    "area": "Nonparametric inference",
+    "area": "Prognostic model evaluation",
     "year": 2012,
     "topics": [
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      },
       {
         "english": "Nonparametric inference",
         "chinese": "無母數推論；NPMLE；單調估計"
@@ -199,7 +203,7 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Other / not yet classified"
+    "dataType": "C-index and concordance"
   },
   {
     "id": "8",
@@ -820,8 +824,8 @@ window.PAPER_CATALOG = [
         "chinese": "競爭風險；次分布風險；多事件結局"
       },
       {
-        "english": "C-index",
-        "chinese": "一致性指數；預後模型辨識力；concordance"
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
       },
       {
         "english": "Survival analysis",

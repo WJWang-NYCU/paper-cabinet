@@ -62,7 +62,10 @@ TOPIC_RULES = [
         "nonproportional hazards", "proportional hazards assumption",
     ]),
     ("C-index", "一致性指數；預後模型辨識力；concordance", [
-        "c-index", "c index", "concordance", "concordance index", "concordance for prognostic",
+        "c-index", "c index", "concordance index",
+    ]),
+    ("Concordance", "一致性；Kendall's tau；排序關聯", [
+        "concordance", "kendall's tau", "kendall tau",
     ]),
     ("Long-term survival", "長期存活；持久療效；無治療存活；功能性治癒", [
         "long-term survival", "durable survival", "survival plateau", "survival plateaus",
@@ -95,7 +98,7 @@ TOPIC_RULES = [
 # The first matching rule supplies the primary browsing folder. New rules can be
 # added as the catalog expands into other research areas and observation schemes.
 DATA_TYPE_RULES = [
-    ("Prognostic model evaluation", ["c-index", "c index", "concordance", "concordance index", "prognostic models", "predictive accuracy"]),
+    ("Prognostic model evaluation", ["c-index", "c index", "concordance", "kendall's tau", "kendall tau", "prognostic models", "predictive accuracy"]),
     ("Competing risks", ["competing risk", "competing risks", "intercurrent event"]),
     ("Restricted mean survival time", ["restricted mean survival time", "restricted mean time lost"]),
     ("Nonproportional hazards", ["nonproportional hazards", "proportional hazards assumption"]),
@@ -181,7 +184,7 @@ def main():
             paper["area"] = "Statistical methodology"
         # Keep C-index and concordance papers together as one methodological
         # collection, regardless of their clinical or survival-analysis origin.
-        if any(topic["english"] == "C-index" for topic in paper["topics"]):
+        if any(topic["english"] in {"C-index", "Concordance"} for topic in paper["topics"]):
             paper["area"] = "Prognostic model evaluation"
             paper["dataType"] = "C-index and concordance"
         catalog.append(paper)
