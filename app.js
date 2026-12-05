@@ -18,6 +18,7 @@ const collectionKeywords = {
   'Censoring and survival-data methods': 'Kaplan–Meier · data reconstruction · censoring',
   'Current-status data methods': 'single examination · current status · NPMLE',
   'Interval-censored data methods': 'event-time intervals · visit schedules',
+  'Log-rank tests and weighting': 'log-rank test · weighting · covariate adjustment',
   'Machine learning': 'kernel methods · statistical learning · fairness',
   'Missing-data methods': 'missing covariates · incomplete observation · regression',
   'Noninferiority and equivalence trials': 'noninferiority margin · equivalence testing',

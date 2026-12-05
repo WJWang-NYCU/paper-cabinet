@@ -203,6 +203,10 @@ window.PAPER_CATALOG = [
     "year": 2005,
     "topics": [
       {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
         "english": "Sample size and power",
         "chinese": "樣本數；檢定力；試驗設計"
       },
@@ -211,7 +215,7 @@ window.PAPER_CATALOG = [
         "chinese": "非劣性試驗；等效性試驗；非劣性界值"
       }
     ],
-    "dataType": "Sample size and power",
+    "dataType": "Log-rank tests and weighting",
     "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
@@ -305,11 +309,15 @@ window.PAPER_CATALOG = [
     "year": 2012,
     "topics": [
       {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
         "english": "Sample size and power",
         "chinese": "樣本數；檢定力；試驗設計"
       }
     ],
-    "dataType": "Sample size and power",
+    "dataType": "Log-rank tests and weighting",
     "primaryCategory": "Sample size and power for survival trials"
   },
   {
@@ -371,6 +379,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
+    "id": "72",
+    "title": "Do Covariates Change the Estimand?",
+    "authors": "Thomas Permutt",
+    "journal": "Statistics in Biopharmaceutical Research (2020)",
+    "url": "https://doi.org/10.1080/19466315.2019.1647874",
+    "summary": "Examines whether covariate adjustment changes the target treatment effect or only its estimate. It addresses interpretation of adjusted analyses and concerns about their assumptions.",
+    "area": "Clinical trial design",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
     "id": "60",
     "title": "Sample size and power for the weighted log-rank test and Kaplan-Meier based tests with allowance for nonproportional hazards",
     "authors": "Godwin Yung, Yi Liu",
@@ -380,6 +406,10 @@ window.PAPER_CATALOG = [
     "area": "Clinical trial design",
     "year": 2020,
     "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
       {
         "english": "Sample size and power",
         "chinese": "樣本數；檢定力；試驗設計"
@@ -397,7 +427,7 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Sample size and power",
+    "dataType": "Log-rank tests and weighting",
     "primaryCategory": "Sample size and power for survival trials"
   },
   {
@@ -650,6 +680,10 @@ window.PAPER_CATALOG = [
     "year": 1986,
     "topics": [
       {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
         "english": "Cox proportional hazards",
         "chinese": "Cox 比例風險模型；比例風險迴歸"
       },
@@ -666,8 +700,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Cox proportional hazards",
-    "primaryCategory": "Interval-censored data methods"
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Log-rank tests and weighting"
   },
   {
     "id": "28",
@@ -934,6 +968,32 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Interval-censored data methods"
   },
   {
+    "id": "69",
+    "title": "Robust covariate-adjusted logrank tests",
+    "authors": "Fan Hui Kong, Eric Slud",
+    "journal": "Biometrika (1997)",
+    "url": "https://doi.org/10.1093/biomet/84.4.847",
+    "summary": "Develops covariate-adjusted score tests for two-sample censored survival comparisons using working models. The tests improve efficiency while retaining robustness to model misspecification.",
+    "area": "Statistical methodology",
+    "year": 1997,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Log-rank tests and weighting"
+  },
+  {
     "id": "13",
     "title": "Sieve Estimation for the Proportional-Odds Failure-Time Regression Model with Interval Censoring",
     "authors": "Jian Huang, A. J. Rossini",
@@ -1186,6 +1246,28 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Current status data",
     "primaryCategory": "Current-status data methods"
+  },
+  {
+    "id": "70",
+    "title": "Adjusted Kaplan–Meier estimator and log-rank test with inverse probability of treatment weighting for survival data",
+    "authors": "Jun Xie, Chaofeng Liu",
+    "journal": "Statistics in Medicine (2005)",
+    "url": "https://doi.org/10.1002/sim.2174",
+    "summary": "Uses inverse probability of treatment weighting to adjust survival curves for measured confounders. It derives a variance estimator and a weighted log-rank test for comparing groups.",
+    "area": "Statistical methodology",
+    "year": 2005,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Log-rank tests and weighting"
   },
   {
     "id": "41",
@@ -1506,5 +1588,31 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Nonproportional hazards",
     "primaryCategory": "Nonproportional hazards"
+  },
+  {
+    "id": "71",
+    "title": "Log-rank test with coarsened exact matching",
+    "authors": "Tomoya Baba, Nakahiro Yoshida",
+    "journal": "arXiv preprint (2024)",
+    "url": "https://arxiv.org/abs/2403.16121v3",
+    "summary": "Proposes a weighted log-rank statistic using coarsened exact matching to adjust covariate imbalance. The authors establish asymptotic normality and consistency. Updated to arXiv v3, dated 1 December 2024; no formal journal publication was verified.",
+    "area": "Statistical methodology",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Log-rank tests and weighting"
   }
 ];

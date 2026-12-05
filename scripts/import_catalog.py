@@ -52,6 +52,9 @@ def read_sheet(path):
 
 
 TOPIC_RULES = [
+    ("Log-rank tests and weighting", "log-rank 檢定；加權；傾向分數加權", [
+        "log-rank", "logrank", "inverse probability of treatment weighting", "coarsened exact matching",
+    ]),
     ("Missing data", "缺失資料；未觀測共變數；不完整觀測", [
         "missing data", "not always observed", "missing covariates", "missing regressors",
     ]),
@@ -116,6 +119,7 @@ TOPIC_RULES = [
 # The first matching rule supplies the primary browsing folder. New rules can be
 # added as the catalog expands into other research areas and observation schemes.
 DATA_TYPE_RULES = [
+    ("Log-rank tests and weighting", ["log-rank", "logrank", "inverse probability of treatment weighting", "coarsened exact matching"]),
     ("Missing covariates", ["missing data", "not always observed", "missing covariates", "missing regressors"]),
     ("Cox proportional hazards", ["cox proportional hazards", "cox model", "proportional hazards model"]),
     ("Sample size and power", ["sample size", "statistical power", "power for", "power calculation"]),
@@ -185,6 +189,8 @@ def infer_primary_category(paper):
         return "Treatment effects in survival studies"
     if "Nonproportional hazards" in topics:
         return "Nonproportional hazards"
+    if "Log-rank tests and weighting" in topics:
+        return "Log-rank tests and weighting"
     if "current status" in corpus:
         return "Current-status data methods"
     if "interval-censored" in corpus or "interval censored" in corpus:
