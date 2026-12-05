@@ -265,6 +265,23 @@ def main():
         paper["primaryCategory"] = infer_primary_category(paper)
         catalog.append(paper)
 
+    # Curated reference sets can supplement an Excel catalogue.  Keeping these
+    # records in their own file means later spreadsheet imports never erase them.
+    supplement_path = Path(__file__).with_name("supplemental_papers.json")
+    if supplement_path.exists():
+        supplemental = json.loads(supplement_path.read_text(encoding="utf-8"))
+        known_titles = {paper["title"].strip().lower() for paper in catalog}
+        known_ids = {str(paper["id"]) for paper in catalog}
+        for paper in supplemental:
+            if paper["title"].strip().lower() in known_titles or str(paper["id"]) in known_ids:
+                continue
+            paper["year"] = clean_year(paper.get("year") or paper.get("journal", ""))
+            paper.setdefault("area", paper.get("primaryCategory", "Uncategorized"))
+            paper.setdefault("topics", infer_topics(paper))
+            paper.setdefault("dataType", infer_data_type(paper))
+            paper.setdefault("primaryCategory", infer_primary_category(paper))
+            catalog.append(paper)
+
     payload = "window.PAPER_CATALOG = " + json.dumps(catalog, ensure_ascii=False, indent=2) + ";\n"
     output = Path(sys.argv[2]) if len(sys.argv) == 3 else Path("data.js")
     output.write_text(payload, encoding="utf-8")

@@ -26,6 +26,7 @@ const collectionKeywords = {
   'Nonproportional hazards': 'time-varying effects · hazard ratios',
   'Prognostic model evaluation': 'C-index · concordance · discrimination',
   'Regression models for survival data': 'covariates · censored survival time · regression',
+  'Recurrent events and HF-ACTION': 'recurrent hospitalizations · terminal events · causal estimands · heart failure',
   'Sample size and power for survival trials': 'sample size · statistical power · time-to-event outcomes',
   'Semiparametric methods': 'efficiency · flexible baseline functions',
   'Statistical prediction': 'predictor selection · prediction performance',
