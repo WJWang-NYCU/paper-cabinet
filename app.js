@@ -30,6 +30,7 @@ const collectionKeywords = {
   'Semiparametric methods': 'efficiency · flexible baseline functions',
   'Statistical prediction': 'predictor selection · prediction performance',
   'Treatment effects in survival studies': 'restricted mean survival time · treatment effects',
+  'Tsiatis and collaborators': 'semiparametric inference · covariate adjustment · event-time models',
   'Tumor-incidence data methods': 'carcinogenesis · tumor occurrence · animal studies',
 };
 

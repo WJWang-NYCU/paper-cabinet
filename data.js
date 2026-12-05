@@ -685,7 +685,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Clinical trials",
-    "primaryCategory": "Treatment effects in survival studies"
+    "primaryCategory": "Tsiatis and collaborators"
   },
   {
     "id": "66",
@@ -707,7 +707,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Clinical trials",
-    "primaryCategory": "Semiparametric methods"
+    "primaryCategory": "Tsiatis and collaborators"
   },
   {
     "id": "51",
@@ -937,7 +937,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Interval-censored data",
-    "primaryCategory": "Interval-censored data methods"
+    "primaryCategory": "Tsiatis and collaborators"
   },
   {
     "id": "11",
@@ -967,7 +967,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Current status data",
-    "primaryCategory": "Current-status data methods"
+    "primaryCategory": "Tsiatis and collaborators"
   },
   {
     "id": "15",
