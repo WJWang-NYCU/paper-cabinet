@@ -379,6 +379,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
+    "id": "76",
+    "title": "Baseline-adjusted proportional odds models for the quantification of treatment effects in trials with ordinal sum score outcomes",
+    "authors": "Muriel Buri, Armin Curt, John Steeves, Torsten Hothorn",
+    "journal": "BMC Medical Research Methodology (2020)",
+    "url": "https://doi.org/10.1186/s12874-020-00984-2",
+    "summary": "Models ordinal sum scores conditional on baseline scores using proportional odds regression. Simulations based on spinal cord injury data found higher power than conventional tests, with greater gains from adjustment for upper extremity motor scores.",
+    "area": "Clinical trial design",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
     "id": "72",
     "title": "Do Covariates Change the Estimand?",
     "authors": "Thomas Permutt",
@@ -429,24 +447,6 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Log-rank tests and weighting",
     "primaryCategory": "Sample size and power for survival trials"
-  },
-  {
-    "id": "76",
-    "title": "Baseline-adjusted proportional odds models for the quantification of treatment effects in trials with ordinal sum score outcomes",
-    "authors": "Muriel Buri, Armin Curt, John Steeves, Torsten Hothorn",
-    "journal": "BMC Medical Research Methodology (2020)",
-    "url": "https://doi.org/10.1186/s12874-020-00984-2",
-    "summary": "Models ordinal sum scores conditional on baseline scores using proportional odds regression. Simulations based on spinal cord injury data found higher power than conventional tests, with greater gains from adjustment for upper extremity motor scores.",
-    "area": "Clinical trial design",
-    "year": 2020,
-    "topics": [
-      {
-        "english": "Regression models",
-        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
-      }
-    ],
-    "dataType": "Clinical trials",
-    "primaryCategory": "Treatment effects in survival studies"
   },
   {
     "id": "75",
@@ -501,6 +501,45 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Correlated binary outcomes",
     "primaryCategory": "Correlated data analysis"
+  },
+  {
+    "id": "79",
+    "title": "Generating immunogenomic data-guided virtual patients using a QSP model to predict response of advanced NSCLC to PD-L1 inhibition",
+    "authors": "Hanwen Wang et al.",
+    "journal": "npj Precision Oncology (2023)",
+    "url": "https://doi.org/10.1038/s41698-023-00405-9",
+    "summary": "Uses immunogenomic and pharmacokinetic data to generate virtual patients within a mechanistic quantitative systems pharmacology model. It predicts response to PD-L1 inhibition in advanced NSCLC.",
+    "area": "In silico trials and systems pharmacology",
+    "year": 2023,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "In silico trials and systems pharmacology"
+  },
+  {
+    "id": "81",
+    "title": "In silico cancer immunotherapy trials uncover the consequences of therapy-specific response patterns for clinical trial design and outcome",
+    "authors": "J. H. A. Creemers et al.",
+    "journal": "Nature Communications (2023)",
+    "url": "https://doi.org/10.1038/s41467-023-37933-8",
+    "summary": "Uses mechanistic tumor–immune simulations to study how treatment-specific response patterns affect survival curves and immunotherapy trial design.",
+    "area": "In silico trials and systems pharmacology",
+    "year": 2023,
+    "topics": [],
+    "dataType": "Clinical trials",
+    "primaryCategory": "In silico trials and systems pharmacology"
+  },
+  {
+    "id": "80",
+    "title": "From virtual patients to digital twins in immuno-oncology: lessons learned from mechanistic quantitative systems pharmacology modeling",
+    "authors": "Hanwen Wang et al.",
+    "journal": "npj Digital Medicine (2024)",
+    "url": "https://doi.org/10.1038/s41746-024-01188-4",
+    "summary": "Discusses virtual patient generation and the additional data and updating requirements for patient-specific digital twins in immuno-oncology.",
+    "area": "In silico trials and systems pharmacology",
+    "year": 2024,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "In silico trials and systems pharmacology"
   },
   {
     "id": "34",
@@ -600,6 +639,28 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Nonparametric methods"
   },
   {
+    "id": "74",
+    "title": "An extension of the Wilcoxon rank sum test for complex sample survey data",
+    "authors": "Sundar Natarajan, Stuart R. Lipsitz, Garrett M. Fitzmaurice, Debajyoti Sinha, Joseph G. Ibrahim, Jennifer Haas, Walid Gellad",
+    "journal": "Journal of the Royal Statistical Society: Series C (Applied Statistics) (2012)",
+    "url": "https://www.jstor.org/stable/23251165",
+    "summary": "Extends the Wilcoxon rank sum test to two-group comparisons in complex sample surveys, taking the sampling design into account.",
+    "area": "Nonparametric inference",
+    "year": 2012,
+    "topics": [
+      {
+        "english": "Rank-sum tests",
+        "chinese": "秩和檢定；Wilcoxon 檢定；兩組比較"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Rank-sum tests",
+    "primaryCategory": "Nonparametric methods"
+  },
+  {
     "id": "26",
     "title": "Nonparametric Covariate-Adjusted Association Tests Based on the Generalized Kendall's Tau",
     "authors": "Wensheng Zhu, Yuan Jiang, Heping Zhang",
@@ -624,28 +685,6 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "C-index and concordance",
     "primaryCategory": "Prognostic model evaluation"
-  },
-  {
-    "id": "74",
-    "title": "An extension of the Wilcoxon rank sum test for complex sample survey data",
-    "authors": "Sundar Natarajan, Stuart R. Lipsitz, Garrett M. Fitzmaurice, Debajyoti Sinha, Joseph G. Ibrahim, Jennifer Haas, Walid Gellad",
-    "journal": "Journal of the Royal Statistical Society: Series C (Applied Statistics) (2012)",
-    "url": "https://www.jstor.org/stable/23251165",
-    "summary": "Extends the Wilcoxon rank sum test to two-group comparisons in complex sample surveys, taking the sampling design into account.",
-    "area": "Nonparametric inference",
-    "year": 2012,
-    "topics": [
-      {
-        "english": "Rank-sum tests",
-        "chinese": "秩和檢定；Wilcoxon 檢定；兩組比較"
-      },
-      {
-        "english": "Nonparametric inference",
-        "chinese": "無母數推論；NPMLE；單調估計"
-      }
-    ],
-    "dataType": "Rank-sum tests",
-    "primaryCategory": "Nonparametric methods"
   },
   {
     "id": "8",
@@ -710,6 +749,58 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Tsiatis and collaborators"
   },
   {
+    "id": "84",
+    "title": "Assessment and comparison of prognostic classification schemes for survival data",
+    "authors": "Erika Graf, Claudia Schmoor, Willi Sauerbrei, Martin Schumacher",
+    "journal": "Statistics in Medicine (1999)",
+    "url": "https://doi.org/10.1002/(SICI)1097-0258(19990915/30)18:17/18<2529::AID-SIM274>3.0.CO;2-5",
+    "summary": "Develops prediction-error measures for assessing and comparing prognostic classifications with censored survival data.",
+    "area": "Statistical prediction",
+    "year": 1999,
+    "topics": [],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "85",
+    "title": "Time-dependent ROC curves for censored survival data and a diagnostic marker",
+    "authors": "Patrick J. Heagerty, Thomas Lumley, Margaret S. Pepe",
+    "journal": "Biometrics (2000)",
+    "url": "https://doi.org/10.1111/j.0006-341X.2000.00337.x",
+    "summary": "Defines time-dependent sensitivity, specificity and ROC curves for a diagnostic marker with censored survival outcomes.",
+    "area": "Statistical prediction",
+    "year": 2000,
+    "topics": [],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "83",
+    "title": "Consistent estimation of the expected Brier score in general survival models with right-censored event times",
+    "authors": "Thomas A. Gerds, Martin Schumacher",
+    "journal": "Biometrical Journal (2006)",
+    "url": "https://doi.org/10.1002/bimj.200610301",
+    "summary": "Studies estimation of prediction error using the Brier score with right-censored outcomes. Inverse probability weighting accounts for incomplete observation of event status.",
+    "area": "Statistical prediction",
+    "year": 2006,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "86",
+    "title": "Random survival forests",
+    "authors": "Hemant Ishwaran, Udaya B. Kogalur, Eugene H. Blackstone, Michael S. Lauer",
+    "journal": "The Annals of Applied Statistics (2008)",
+    "url": "https://doi.org/10.1214/08-AOAS169",
+    "summary": "Extends random forests to right-censored survival data using ensembles of survival trees and methods for predicting survival and assessing variable importance.",
+    "area": "Statistical prediction",
+    "year": 2008,
+    "topics": [],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
     "id": "51",
     "title": "Why significant variables aren’t automatically good predictors",
     "authors": "Adeline Lo, Herman Chernoff, Tian Zheng, Shaw-Hwa Lo",
@@ -726,6 +817,214 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Predictor selection",
     "primaryCategory": "Statistical prediction"
+  },
+  {
+    "id": "88",
+    "title": "DeepHit: A Deep Learning Approach to Survival Analysis With Competing Risks",
+    "authors": "Changhee Lee, William R. Zame, Jinsung Yoon, Mihaela van der Schaar",
+    "journal": "Proceedings of the AAAI Conference on Artificial Intelligence — conference paper (2018)",
+    "url": "https://doi.org/10.1609/aaai.v32i1.11842",
+    "summary": "Learns event-time distributions directly with a neural network for competing risks, combining a likelihood component with ranking information.",
+    "area": "Statistical prediction",
+    "year": 2018,
+    "topics": [
+      {
+        "english": "Competing risks",
+        "chinese": "競爭風險；次分布風險；多事件結局"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Competing risks",
+    "primaryCategory": "Competing risks"
+  },
+  {
+    "id": "87",
+    "title": "DeepSurv: personalized treatment recommender system using a Cox proportional hazards deep neural network",
+    "authors": "Jared L. Katzman, Uri Shaham, Alexander Cloninger, Jonathan Bates, Tingting Jiang, Yuval Kluger",
+    "journal": "BMC Medical Research Methodology (2018)",
+    "url": "https://doi.org/10.1186/s12874-018-0482-1",
+    "summary": "Uses a neural network to model nonlinear covariate effects within a Cox framework and explores personalized treatment recommendations.",
+    "area": "Statistical prediction",
+    "year": 2018,
+    "topics": [
+      {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Cox proportional hazards",
+    "primaryCategory": "Statistical prediction"
+  },
+  {
+    "id": "78",
+    "title": "Clinical Prediction Models: A Practical Approach to Development, Validation, and Updating",
+    "authors": "Ewout W. Steyerberg",
+    "journal": "Springer — book, second edition (2019)",
+    "url": "https://doi.org/10.1007/978-3-030-16399-0",
+    "summary": "A practical guide to developing, validating and updating clinical prediction models, covering model specification, performance assessment and clinical usefulness.",
+    "area": "Statistical prediction",
+    "year": 2019,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical prediction"
+  },
+  {
+    "id": "77",
+    "title": "Minimum sample size for developing a multivariable prediction model: PART II - binary and time-to-event outcomes",
+    "authors": "Richard D. Riley, Kym I. E. Snell, Joie Ensor, Danielle L. Burke, Frank E. Harrell, Karel G. M. Moons, Gary S. Collins",
+    "journal": "Statistics in Medicine (2019)",
+    "url": "https://doi.org/10.1002/sim.7992",
+    "summary": "Develops minimum sample-size criteria for binary and survival prediction models, targeting limited overfitting and precise estimation of overall risk.",
+    "area": "Statistical prediction",
+    "year": 2019,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
+    "id": "90",
+    "title": "Calculating the sample size required for developing a clinical prediction model",
+    "authors": "Richard D. Riley, Joie Ensor, Kym I. E. Snell, Frank E. Harrell, Glen P. Martin, Johannes B. Reitsma, Karel G. M. Moons, Gary S. Collins, Maarten van Smeden",
+    "journal": "BMJ (2020)",
+    "url": "https://doi.org/10.1136/bmj.m441",
+    "summary": "Explains sample-size planning for clinical prediction model development using anticipated model performance and acceptable overfitting.",
+    "area": "Statistical prediction",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
+    "id": "89",
+    "title": "Minimum sample size calculations for external validation of a clinical prediction model with a time-to-event outcome",
+    "authors": "Richard D. Riley, Gary S. Collins, Joie Ensor, Luke Archer, Sarah Booth, Sharmin I. Mozumder, Mark J. Rutherford, Kym I. E. Snell",
+    "journal": "Statistics in Medicine (2022)",
+    "url": "https://doi.org/10.1002/sim.9275",
+    "summary": "Provides sample-size calculations for external validation of survival prediction models, targeting precision of calibration, discrimination and overall performance estimates.",
+    "area": "Statistical prediction",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
+    "id": "82",
+    "title": "Developing clinical prediction models: a step-by-step guide",
+    "authors": "Orestis Efthimiou, Michael Seo, Katerina Chalkou, Thomas P. A. Debray, Matthias Egger, Georgia Salanti",
+    "journal": "BMJ (2024)",
+    "url": "https://doi.org/10.1136/bmj-2023-078276",
+    "summary": "Provides a stepwise approach to developing clinical prediction models, including data preparation, model construction and performance assessment.",
+    "area": "Statistical prediction",
+    "year": 2024,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical prediction"
+  },
+  {
+    "id": "91",
+    "title": "Evaluation of clinical prediction models (part 3): calculating the sample size required for an external validation study",
+    "authors": "Richard D. Riley, Kym I. E. Snell, Luke Archer, Joie Ensor, Thomas P. A. Debray, Ben van Calster, Gary S. Collins",
+    "journal": "BMJ (2024)",
+    "url": "https://doi.org/10.1136/bmj-2023-074821",
+    "summary": "Guides sample-size planning for external validation so that model performance can be estimated with adequate precision.",
+    "area": "Statistical prediction",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
+    "id": "96",
+    "title": "On the regression analysis of multivariate failure time data",
+    "authors": "Ross L. Prentice, Barbara J. Williams, Arthur V. Peterson",
+    "journal": "Biometrika (1981)",
+    "url": "https://academic.oup.com/biomet/article-abstract/68/2/373/260402",
+    "summary": "Introduces conditional regression models for ordered failure times, using either total time or time since the preceding event.",
+    "area": "Statistical methodology",
+    "year": 1981,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "98",
+    "title": "Cox’s Regression Model for Counting Processes: A Large Sample Study",
+    "authors": "Per K. Andersen, Richard D. Gill",
+    "journal": "The Annals of Statistics (1982)",
+    "url": "https://doi.org/10.1214/aos/1176345976",
+    "summary": "Extends Cox regression to counting processes and establishes large-sample properties using martingale methods, supporting analysis of recurrent events and time-dependent covariates.",
+    "area": "Statistical methodology",
+    "year": 1982,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "93",
+    "title": "The use of mixture models for the analysis of survival data with long-term survivors",
+    "authors": "Vernon T. Farewell",
+    "journal": "Biometrics (1982)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7168793/",
+    "summary": "Uses mixture models to distinguish long-term survivors from susceptible individuals in survival data.",
+    "area": "Statistical methodology",
+    "year": 1982,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical methodology"
   },
   {
     "id": "4",
@@ -800,6 +1099,32 @@ window.PAPER_CATALOG = [
       {
         "english": "Nonparametric inference",
         "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "97",
+    "title": "Regression Analysis of Multivariate Incomplete Failure Time Data by Modeling Marginal Distributions",
+    "authors": "L. J. Wei, D. Y. Lin, L. Weissfeld",
+    "journal": "Journal of the American Statistical Association (1989)",
+    "url": "https://doi.org/10.1080/01621459.1989.10478873",
+    "summary": "Models marginal failure-time distributions with Cox-type regressions and uses a robust covariance estimator to account for dependence within individuals.",
+    "area": "Statistical methodology",
+    "year": 1989,
+    "topics": [
+      {
+        "english": "Interval censoring",
+        "chinese": "區間設限；兩次回診之間發病；只知道事件發生的時間區間"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
       },
       {
         "english": "Regression models",
@@ -1048,6 +1373,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Interval-censored data methods"
   },
   {
+    "id": "92",
+    "title": "Marginal analysis of recurrent events and a terminating event",
+    "authors": "Richard J. Cook, Jerald F. Lawless",
+    "journal": "Statistics in Medicine (1997)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9160488/",
+    "summary": "Studies marginal recurrent-event summaries when a related terminal event prevents further recurrences, addressing interpretation and dependent censoring.",
+    "area": "Statistical methodology",
+    "year": 1997,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
     "id": "69",
     "title": "Robust covariate-adjusted logrank tests",
     "authors": "Fan Hui Kong, Eric Slud",
@@ -1276,6 +1619,32 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Current-status data methods"
   },
   {
+    "id": "95",
+    "title": "Semiparametric regression for the mean and rate functions of recurrent events",
+    "authors": "D. Y. Lin, L. J. Wei, I. Yang, Z. Ying",
+    "journal": "Journal of the Royal Statistical Society: Series B (Statistical Methodology) (2000)",
+    "url": "https://doi.org/10.1111/1467-9868.00259",
+    "summary": "Models covariate effects on recurrent-event mean and rate functions using semiparametric regression with robust inference.",
+    "area": "Statistical methodology",
+    "year": 2000,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
     "id": "19",
     "title": "The nonparametric maximum likelihood estimator in a class of doubly censored current status data models with application to partner studies",
     "authors": "Mark J. van der Laan, Chris Andrews",
@@ -1326,6 +1695,28 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Current status data",
     "primaryCategory": "Current-status data methods"
+  },
+  {
+    "id": "94",
+    "title": "Marginal regression models for recurrent and terminal events",
+    "authors": "Debashis Ghosh, D. Y. Lin",
+    "journal": "Statistica Sinica (2002)",
+    "url": "https://www3.stat.sinica.edu.tw/statistica/j12n3/j12n31/j12n31.htm",
+    "summary": "Develops marginal regression for recurrent events in the presence of death, with estimators for regression effects and the baseline mean function.",
+    "area": "Statistical methodology",
+    "year": 2002,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
   },
   {
     "id": "70",
