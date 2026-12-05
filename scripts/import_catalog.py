@@ -52,6 +52,9 @@ def read_sheet(path):
 
 
 TOPIC_RULES = [
+    ("Rank-sum tests", "秩和檢定；Wilcoxon 檢定；兩組比較", [
+        "rank sum test", "rank-sum test", "wilcoxon rank sum",
+    ]),
     ("Log-rank tests and weighting", "log-rank 檢定；加權；傾向分數加權", [
         "log-rank", "logrank", "inverse probability of treatment weighting", "coarsened exact matching",
     ]),
@@ -119,6 +122,7 @@ TOPIC_RULES = [
 # The first matching rule supplies the primary browsing folder. New rules can be
 # added as the catalog expands into other research areas and observation schemes.
 DATA_TYPE_RULES = [
+    ("Rank-sum tests", ["rank sum test", "rank-sum test", "wilcoxon rank sum"]),
     ("Log-rank tests and weighting", ["log-rank", "logrank", "inverse probability of treatment weighting", "coarsened exact matching"]),
     ("Missing covariates", ["missing data", "not always observed", "missing covariates", "missing regressors"]),
     ("Cox proportional hazards", ["cox proportional hazards", "cox model", "proportional hazards model"]),

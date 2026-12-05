@@ -431,6 +431,42 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Sample size and power for survival trials"
   },
   {
+    "id": "76",
+    "title": "Baseline-adjusted proportional odds models for the quantification of treatment effects in trials with ordinal sum score outcomes",
+    "authors": "Muriel Buri, Armin Curt, John Steeves, Torsten Hothorn",
+    "journal": "BMC Medical Research Methodology (2020)",
+    "url": "https://doi.org/10.1186/s12874-020-00984-2",
+    "summary": "Models ordinal sum scores conditional on baseline scores using proportional odds regression. Simulations based on spinal cord injury data found higher power than conventional tests, with greater gains from adjustment for upper extremity motor scores.",
+    "area": "Clinical trial design",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
+    "id": "75",
+    "title": "A comparison of covariate adjustment approaches under model misspecification in individually randomized trials",
+    "authors": "Mia S. Tackney, Tim Morris, Ian White, Clemence Leyrat, Karla Diaz-Ordaz, Elizabeth Williamson",
+    "journal": "Trials (2023)",
+    "url": "https://doi.org/10.1186/s13063-022-06967-6",
+    "summary": "Compares ANCOVA, G-computation, IPTW, AIPTW and TMLE under model misspecification. Simulations examine small-sample bias and standard error estimation when treatment interacts with baseline covariates.",
+    "area": "Clinical trial design",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical trial design and analysis"
+  },
+  {
     "id": "5",
     "title": "A Direct Nondimensional Clustering Method for Binary Data",
     "authors": "Mauro W. Buser, Cesare Baroni-Urbani",
@@ -542,6 +578,28 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Nonparametric methods"
   },
   {
+    "id": "73",
+    "title": "Extension of the Rank Sum Test for Clustered Data: Two-Group Comparisons with Group Membership Defined at the Subunit Level",
+    "authors": "Bernard Rosner, Robert J. Glynn, Mei-Ling T. Lee",
+    "journal": "Biometrics (2006)",
+    "url": "https://doi.org/10.1111/j.1541-0420.2006.00582.x",
+    "summary": "Corrects the variance of the Wilcoxon rank sum statistic when treatment groups are defined within clusters. An ophthalmology trial illustrates how to compare treatments while accounting for correlation between fellow eyes.",
+    "area": "Nonparametric inference",
+    "year": 2006,
+    "topics": [
+      {
+        "english": "Rank-sum tests",
+        "chinese": "秩和檢定；Wilcoxon 檢定；兩組比較"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Rank-sum tests",
+    "primaryCategory": "Nonparametric methods"
+  },
+  {
     "id": "26",
     "title": "Nonparametric Covariate-Adjusted Association Tests Based on the Generalized Kendall's Tau",
     "authors": "Wensheng Zhu, Yuan Jiang, Heping Zhang",
@@ -566,6 +624,28 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "C-index and concordance",
     "primaryCategory": "Prognostic model evaluation"
+  },
+  {
+    "id": "74",
+    "title": "An extension of the Wilcoxon rank sum test for complex sample survey data",
+    "authors": "Sundar Natarajan, Stuart R. Lipsitz, Garrett M. Fitzmaurice, Debajyoti Sinha, Joseph G. Ibrahim, Jennifer Haas, Walid Gellad",
+    "journal": "Journal of the Royal Statistical Society: Series C (Applied Statistics) (2012)",
+    "url": "https://www.jstor.org/stable/23251165",
+    "summary": "Extends the Wilcoxon rank sum test to two-group comparisons in complex sample surveys, taking the sampling design into account.",
+    "area": "Nonparametric inference",
+    "year": 2012,
+    "topics": [
+      {
+        "english": "Rank-sum tests",
+        "chinese": "秩和檢定；Wilcoxon 檢定；兩組比較"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Rank-sum tests",
+    "primaryCategory": "Nonparametric methods"
   },
   {
     "id": "8",
