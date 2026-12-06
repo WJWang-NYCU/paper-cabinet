@@ -321,6 +321,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Sample size and power for survival trials"
   },
   {
+    "id": "105",
+    "title": "A tutorial on sensitivity analyses in clinical trials: the what, why, when and how",
+    "authors": "Lehana Thabane, Lawrence Mbuagbaw, Shiyuan Zhang, Zainab Samaan, Maura Marcucci, Chenglin Ye, Marroon Thabane, Lora Giangregorio, Brittany Dennis, Daisy Kosa, Victoria Borg Debono, Rejane Dillenburg, Vincent Fruci, Monica Bawor, Juneyoung Lee, George Wells, Charles H. Goldsmith",
+    "journal": "BMC Medical Research Methodology (2013)",
+    "url": "https://doi.org/10.1186/1471-2288-13-92",
+    "summary": "Explains why and how to assess the robustness of clinical-trial conclusions to assumptions and analytical choices. Covers missing data, outcome definitions, protocol deviations and outliers, and recommends reporting the rationale, results and implications of sensitivity analyses.",
+    "area": "Clinical trial design",
+    "year": 2013,
+    "topics": [
+      {
+        "english": "Missing data",
+        "chinese": "缺失資料；未觀測共變數；不完整觀測"
+      }
+    ],
+    "dataType": "Missing covariates",
+    "primaryCategory": "Missing-data methods"
+  },
+  {
     "id": "57",
     "title": "Defining the noninferiority margin and analysing noninferiority: An overview",
     "authors": "Turki A. Althunian, Anthonius de Boer, Rolf H. H. Groenwold, Olaf H. Klungel",
@@ -503,6 +521,19 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Correlated data analysis"
   },
   {
+    "id": "103",
+    "title": "QoLR: An R Package for the Longitudinal Analysis of Health-Related Quality of Life in Oncology",
+    "authors": "Amélie Anota, Marion Savina, Caroline Bascoul-Mollevi, Franck Bonnetain",
+    "journal": "Journal of Statistical Software (2017)",
+    "url": "https://doi.org/10.18637/jss.v077.i12",
+    "summary": "Introduces an R package for scoring EORTC quality-of-life questionnaires and analyzing longitudinal health-related quality of life in oncology. Includes time-to-deterioration methods, examples, replication code and supplementary data.",
+    "area": "Correlated data analysis",
+    "year": 2017,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Correlated data analysis"
+  },
+  {
     "id": "79",
     "title": "Generating immunogenomic data-guided virtual patients using a QSP model to predict response of advanced NSCLC to PD-L1 inhibition",
     "authors": "Hanwen Wang et al.",
@@ -573,6 +604,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Machine learning"
   },
   {
+    "id": "106",
+    "title": "Dynamic Survival Transformers for Causal Inference with Electronic Health Records",
+    "authors": "Prayag Chatha, Yixin Wang, Zhenke Wu, Jeffrey Regier",
+    "journal": "NeurIPS Workshop on Learning from Time Series for Health — workshop paper (2022)",
+    "url": "https://arxiv.org/abs/2210.15417",
+    "summary": "Proposes DynST, a transformer using static and time-varying electronic health records to predict evolving survival probabilities and estimate treatment effects on restricted mean survival time. Evaluates prediction and causal estimation on semi-synthetic MIMIC-III data. No journal version was located when checked on 2026-12-06.",
+    "area": "Machine learning",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Restricted mean survival time",
+        "chinese": "限制平均存活時間；限制平均失去時間"
+      }
+    ],
+    "dataType": "Restricted mean survival time",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
     "id": "67",
     "title": "Estimation of Regression Coefficients When Some Regressors Are Not Always Observed",
     "authors": "James M. Robins, Andrea Rotnitzky, Lue Ping Zhao",
@@ -593,6 +642,42 @@ window.PAPER_CATALOG = [
       {
         "english": "Regression models",
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Missing covariates",
+    "primaryCategory": "Missing-data methods"
+  },
+  {
+    "id": "104",
+    "title": "Dealing with indeterminate outcomes in antimalarial drug efficacy trials: a comparison between complete case analysis, multiple imputation and inverse probability weighting",
+    "authors": "Prabin Dahal, Kasia Stepniewska, Philippe J. Guerin, Umberto D’Alessandro, Ric N. Price, Julie A. Simpson",
+    "journal": "BMC Medical Research Methodology (2019)",
+    "url": "https://doi.org/10.1186/s12874-019-0856-z",
+    "summary": "Compares complete-case analysis, multiple imputation and inverse probability weighting when parasite genotyping leaves recurrence outcomes indeterminate. Simulations based on the 4ABC trial show that imputation and weighting can reduce bias and improve precision and coverage relative to complete-case analysis.",
+    "area": "Missing data",
+    "year": 2019,
+    "topics": [
+      {
+        "english": "Missing data",
+        "chinese": "缺失資料；未觀測共變數；不完整觀測"
+      }
+    ],
+    "dataType": "Missing covariates",
+    "primaryCategory": "Missing-data methods"
+  },
+  {
+    "id": "102",
+    "title": "Sensitivity analysis for clinical trials with missing continuous outcome data using controlled multiple imputation: A practical guide",
+    "authors": "Suzie Cro, Tim P. Morris, Michael G. Kenward, James R. Carpenter",
+    "journal": "Statistics in Medicine (2020)",
+    "url": "https://doi.org/10.1002/sim.8569",
+    "summary": "A practical tutorial on delta-based and reference-based controlled multiple imputation for sensitivity analysis of missing continuous trial outcomes. Discusses the choice of sensitivity parameters, Rubin's variance estimator and information-anchored inference, with trial examples and Stata code.",
+    "area": "Missing data",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Missing data",
+        "chinese": "缺失資料；未觀測共變數；不完整觀測"
       }
     ],
     "dataType": "Missing covariates",
@@ -1586,6 +1671,32 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Current-status data methods"
   },
   {
+    "id": "20",
+    "title": "A nonparametric test for current status data with unequal censoring",
+    "authors": "Jianguo Sun",
+    "journal": "Journal of the Royal Statistical Society: Series B (Statistical Methodology) (1999)",
+    "url": "https://doi.org/10.1111/1467-9868.00174",
+    "summary": "Sun compares treatment groups when each subject is examined once and the distribution of examination times differs between groups. He derives the asymptotic distribution of the test and illustrates it with tumorigenicity data.",
+    "area": "Statistical methodology",
+    "year": 1999,
+    "topics": [
+      {
+        "english": "Current status data",
+        "chinese": "現況資料；每人只檢查一次；只知道檢查時是否已發病"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
+  },
+  {
     "id": "43",
     "title": "A Proportional Hazards Model for the Subdistribution of a Competing Risk",
     "authors": "Jason P. Fine and Robert J. Gray",
@@ -1618,32 +1729,6 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Cox proportional hazards",
     "primaryCategory": "Competing risks"
-  },
-  {
-    "id": "20",
-    "title": "A nonparametric test for current status data with unequal censoring",
-    "authors": "Jianguo Sun",
-    "journal": "Journal of the Royal Statistical Society: Series B (Statistical Methodology) (1999)",
-    "url": "https://doi.org/10.1111/1467-9868.00174",
-    "summary": "Sun compares treatment groups when each subject is examined once and the distribution of examination times differs between groups. He derives the asymptotic distribution of the test and illustrates it with tumorigenicity data.",
-    "area": "Statistical methodology",
-    "year": 1999,
-    "topics": [
-      {
-        "english": "Current status data",
-        "chinese": "現況資料；每人只檢查一次；只知道檢查時是否已發病"
-      },
-      {
-        "english": "Survival analysis",
-        "chinese": "存活分析；事件時間；發病時間；設限資料"
-      },
-      {
-        "english": "Nonparametric inference",
-        "chinese": "無母數推論；NPMLE；單調估計"
-      }
-    ],
-    "dataType": "Current status data",
-    "primaryCategory": "Current-status data methods"
   },
   {
     "id": "18",
@@ -2134,6 +2219,32 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Log-rank tests and weighting",
     "primaryCategory": "Log-rank tests and weighting"
+  },
+  {
+    "id": "107",
+    "title": "Using Quadratic Programming to Reconstruct Data From Published Survival and Competing Risks Analyses",
+    "authors": "Andrew C. Titman",
+    "journal": "Statistics in Medicine (2026)",
+    "url": "https://doi.org/10.1002/sim.70474",
+    "summary": "Formulates pseudo-individual patient data reconstruction as quadratic programming with linear constraints. Incorporates auxiliary information such as marked censoring times and risk tables, and extends reconstruction from Kaplan–Meier curves to competing-risk cumulative incidence functions.",
+    "area": "Statistical methodology",
+    "year": 2026,
+    "topics": [
+      {
+        "english": "Competing risks",
+        "chinese": "競爭風險；次分布風險；多事件結局"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Competing risks",
+    "primaryCategory": "Competing risks"
   },
   {
     "id": "hf-action-01",
