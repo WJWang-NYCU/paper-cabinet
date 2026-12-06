@@ -1078,7 +1078,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Strawderman's papers"
   },
   {
     "id": "99",
