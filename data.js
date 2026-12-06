@@ -965,6 +965,55 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Sample size and power for survival trials"
   },
   {
+    "id": "100",
+    "title": "Causal inference for the expected number of recurrent events in the presence of a terminal event",
+    "authors": "Benjamin R. Baer, Trang Bui, Daniel Mork, Robert L. Strawderman, Ashkan Ertefaie",
+    "journal": "arXiv preprint (2023)",
+    "url": "https://arxiv.org/abs/2306.16571v3",
+    "summary": "Develops multiply robust estimation of counterfactual recurrent-event counts and survival probabilities at landmark times. An application studies PM2.5 exposure and recurrent cardiovascular hospitalizations in Medicare data. Updated to arXiv v3 dated 28 September 2025; formal journal publication was not verified.",
+    "area": "Strawderman's papers",
+    "year": 2023,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Strawderman's papers"
+  },
+  {
+    "id": "101",
+    "title": "On a theory of martingales for censoring",
+    "authors": "Benjamin R. Baer, Robert L. Strawderman",
+    "journal": "arXiv preprint (2024)",
+    "url": "https://arxiv.org/abs/2403.02840v1",
+    "summary": "Develops a censoring martingale with a non-predictable centering term and associated transforms and variation processes using half-predictability. The theory is applied to the Kaplan–Meier estimator. arXiv v1 dated 5 March 2024; formal journal publication was not verified.",
+    "area": "Strawderman's papers",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "99",
+    "title": "On Causal Inference for the Survivor Function",
+    "authors": "Benjamin R. Baer, Ashkan Ertefaie, Robert L. Strawderman",
+    "journal": "arXiv preprint (2025)",
+    "url": "https://arxiv.org/abs/2507.16691v3",
+    "summary": "Characterizes coarsening at random and sequential coarsening at random for counterfactual survival probabilities. It derives influence functions and the nonparametric efficient influence function without continuity assumptions. Updated to arXiv v3 dated 1 October 2025; formal journal publication was not verified.",
+    "area": "Strawderman's papers",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Strawderman's papers"
+  },
+  {
     "id": "96",
     "title": "On the regression analysis of multivariate failure time data",
     "authors": "Ross L. Prentice, Barbara J. Williams, Arthur V. Peterson",
