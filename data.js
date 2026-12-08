@@ -1,5 +1,137 @@
 window.PAPER_CATALOG = [
   {
+    "id": "113",
+    "title": "A new approach to causal inference in mortality studies with a sustained exposure period—application to control of the healthy worker survivor effect",
+    "authors": "James M. Robins",
+    "journal": "Mathematical Modelling (1986)",
+    "url": "https://doi.org/10.1016/0270-0255(86)90088-6",
+    "summary": "Introduces a causal approach for sustained exposures when mortality risk factors also determine subsequent exposure. Develops the g-formula framework to address treatment-confounder feedback and illustrates control of the healthy worker survivor effect in occupational arsenic exposure.",
+    "area": "Causal inference",
+    "year": 1986,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference"
+  },
+  {
+    "id": "114",
+    "title": "Marginal structural models and causal inference in epidemiology",
+    "authors": "James M. Robins, Miguel A. Hernán, Babette Brumback",
+    "journal": "Epidemiology (2000)",
+    "url": "https://doi.org/10.1097/00001648-200009000-00011",
+    "summary": "Introduces marginal structural models for effects of time-varying treatments in the presence of confounders affected by prior treatment. Describes inverse-probability-of-treatment weighting to estimate causal model parameters when conventional covariate adjustment can be biased.",
+    "area": "Causal inference",
+    "year": 2000,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference"
+  },
+  {
+    "id": "115",
+    "title": "Marginal structural models to estimate the causal effect of zidovudine on the survival of HIV-positive men",
+    "authors": "Miguel A. Hernán, Babette Brumback, James M. Robins",
+    "journal": "Epidemiology (2000)",
+    "url": "https://doi.org/10.1097/00001648-200009000-00012",
+    "summary": "Applies a marginal structural Cox model to estimate the survival effect of zidovudine in HIV-positive men. Weighting addresses time-dependent confounding by CD4 count and other covariates and illustrates why crude and baseline-adjusted associations can differ from causal estimates.",
+    "area": "Causal inference",
+    "year": 2000,
+    "topics": [
+      {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Cox proportional hazards",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "117",
+    "title": "Targeted Maximum Likelihood Estimation for Dynamic and Static Longitudinal Marginal Structural Working Models",
+    "authors": "Maya Petersen, Joshua Schwab, Susan Gruber, Nello Blaser, Michael Schomaker, Mark van der Laan",
+    "journal": "Journal of Causal Inference (2014)",
+    "url": "https://doi.org/10.1515/jci-2013-0007",
+    "summary": "Develops a doubly robust targeted maximum likelihood estimator for parameters of longitudinal marginal structural working models under static and dynamic interventions. Combines sequential outcome regression and treatment mechanisms to support causal inference for longitudinal regimes.",
+    "area": "Causal inference",
+    "year": 2014,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference"
+  },
+  {
+    "id": "116",
+    "title": "Causal Inference: What If",
+    "authors": "Miguel A. Hernán, James M. Robins",
+    "journal": "Chapman & Hall/CRC — online book (2020)",
+    "url": "https://miguelhernan.org/whatifbook",
+    "summary": "A textbook covering causal identification, estimation and longitudinal data. Requested reading: Chapter 13 (Standardization and the parametric g-formula) and Chapter 17 (Causal survival analysis). Replaces the supplied 2018 draft citation with the authors' recommended 2020 citation and links to the latest online version.",
+    "area": "Causal inference",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference"
+  },
+  {
+    "id": "118",
+    "title": "Parametric g-formula implementations for causal survival analyses",
+    "authors": "Lan Wen, Jessica G. Young, James M. Robins, Miguel A. Hernán",
+    "journal": "Biometrics (2021)",
+    "url": "https://doi.org/10.1111/biom.13321",
+    "summary": "Compares noniterative and iterative conditional expectation implementations of the parametric g-formula for survival under sustained treatment strategies. Proposes an iterative estimator for deterministic and random strategies and applies the methods to treatment-initiation questions in HIV-CAUSAL data.",
+    "area": "Causal inference",
+    "year": 2021,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference"
+  },
+  {
+    "id": "119",
+    "title": "A comparison of different methods to adjust survival curves for confounders",
+    "authors": "Robin Denz, Renate Klaaßen-Mielke, Nina Timmesfeld",
+    "journal": "Statistics in Medicine (2023)",
+    "url": "https://doi.org/10.1002/sim.9681",
+    "summary": "Compares weighting, g-formula, matching, empirical likelihood and augmented methods for survival curves adjusted for baseline confounding. Evaluates bias and fit across the whole curve. A 2025 correction updates two simulation data-generation equations: https://doi.org/10.1002/sim.70087.",
+    "area": "Causal inference",
+    "year": 2023,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference"
+  },
+  {
+    "id": "120",
+    "title": "Estimating the Causal Effect of Realistic Treatment Strategies Using Longitudinal Observational Data",
+    "authors": "Yingying Zhang, Alastair Bennett, Andrea Manca, Moshe Mittelman, Marlijn Hoeks, Alex Smith, Adele Taylor, Reinhard Stauder, Theo de Witte, Luca Malcovati, Corine van Marrewijk, Noemi Kreif",
+    "journal": "Medical Decision Making (2026)",
+    "url": "https://doi.org/10.1177/0272989X251379819",
+    "summary": "Applies longitudinal targeted minimum loss-based estimation to static and dynamic erythropoiesis-stimulating-agent strategies in myelodysplastic syndromes. Evaluates EQ-5D quality of life and mortality with time-varying confounding, illustrating the method in a small-sample, long-follow-up registry setting.",
+    "area": "Causal inference",
+    "year": 2026,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference"
+  },
+  {
     "id": "38",
     "title": "Remdesivir for the Treatment of Covid-19 — Final Report",
     "authors": "John H. Beigel, Kay M. Tomashek, Lori E. Dodd, Aneesh K. Mehta, Barry S. Zingman, Andre C. Kalil, Elizabeth Hohmann, Helen Y. Chu, Annie Luetkemeyer, Susan Kline, Diego Lopez de Castilla, Robert W. Finberg, Kerry Dierberg, Victor Tapson, Lanny Hsieh, Thomas F. Patterson, Roger Paredes, Daniel A. Sweeney, William R. Short, Giota Touloumi, David Chien Lye, Norio Ohmagari, Myoung-Don Oh, Guillermo M. Ruiz-Palacios, Thomas Benfield, Gerd Fätkenheuer, Mark G. Kortepeter, Robert L. Atmar, C Buddy Creech, Jens Lundgren, Abdel G. Babiker, Sarah Pett, James D. Neaton, Timothy H. Burgess, Tyler Bonnett, Michelle Green, Mat Makowski, Anu Osinusi, Seema Nayak, and H Clifford Lane",
@@ -832,6 +964,32 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Clinical trials",
     "primaryCategory": "Tsiatis and collaborators"
+  },
+  {
+    "id": "112",
+    "title": "Debiased learning of the causal net benefit with censored event time data",
+    "authors": "Torben Martinussen, Stijn Vansteelandt",
+    "journal": "Biometrika (2025)",
+    "url": "https://doi.org/10.1093/biomet/asaf051",
+    "summary": "Develops a counterfactual causal net-benefit estimand and an efficient-influence-function-based debiased estimator. Flexible nuisance estimation supports covariate adjustment for efficiency, confounding and censoring. Includes simulation and breast-cancer applications. The supplied online supplement contains influence-function derivations and remainder-term proofs.",
+    "area": "Semiparametric inference",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
   },
   {
     "id": "84",
@@ -1853,6 +2011,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Regression models for survival data"
   },
   {
+    "id": "111",
+    "title": "Survival plots of time-to-event outcomes in clinical trials: good practice and pitfalls",
+    "authors": "Stuart J. Pocock, Tim C. Clayton, Douglas G. Altman",
+    "journal": "The Lancet (2002)",
+    "url": "https://doi.org/10.1016/S0140-6736(02)08594-X",
+    "summary": "Discusses misleading displays and interpretations of survival plots using trial examples and a survey of clinical reports. Recommends careful choice of plotting direction and axes, follow-up extent, uncertainty displays and interpretation of changing treatment differences.",
+    "area": "Statistical methodology",
+    "year": 2002,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Statistical methodology"
+  },
+  {
     "id": "70",
     "title": "Adjusted Kaplan–Meier estimator and log-rank test with inverse probability of treatment weighting for survival data",
     "authors": "Jun Xie, Chaofeng Liu",
@@ -2221,6 +2397,68 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Log-rank tests and weighting"
   },
   {
+    "id": "110",
+    "title": "Methods for non-proportional hazards in clinical trials: A systematic review",
+    "authors": "Maximilian Bardo, Cynthia Huber, Norbert Benda, Jonas Brugger, Tobias Fellinger, Vaidotas Galaune, Judith Heinz, Harald Heinzl, Andrew C. Hooker, Florian Klinglmüller, Franz König, Tim Mathes, Martina Mittlböck, Martin Posch, Robin Ristl, Tim Friede",
+    "journal": "Statistical Methods in Medical Research (2024)",
+    "url": "https://doi.org/10.1177/09622802241242325",
+    "summary": "Systematically reviews methods and software for non-proportional hazards, including 211 articles from 907 screened abstracts. Organizes effect measures, estimation and regression, hypothesis tests and sample-size methods using unified notation and provides guidance for analysis.",
+    "area": "Statistical methodology",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "108",
+    "title": "Progression-Free Survival Analysis With a Graphical Estimand Approach in the Phase 2 SAMCO-PRODIGE 54 Trial",
+    "authors": "Yi-Cheng Tai, Weijing Wang, Martin T. Wells",
+    "journal": "JAMA Oncology (2024)",
+    "url": "https://doi.org/10.1001/jamaoncol.2024.0002",
+    "summary": "Applies the tau process to reconstructed progression-free survival data from SAMCO-PRODIGE 54. The graphical estimand distinguishes early harm from later improvement under crossing hazards and motivates investigation of heterogeneous treatment response.",
+    "area": "Statistical methodology",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical methodology"
+  },
+  {
+    "id": "109",
+    "title": "A Comparison of Statistical Methods for Time-To-Event Analyses in Randomized Controlled Trials Under Non-Proportional Hazards",
+    "authors": "Florian Klinglmüller, Tobias Fellinger, Franz König, Tim Friede, Andrew C. Hooker, Harald Heinzl, Martina Mittlböck, Jonas Brugger, Maximilian Bardo, Cynthia Huber, Norbert Benda, Martin Posch, Robin Ristl",
+    "journal": "Statistics in Medicine (2025)",
+    "url": "https://doi.org/10.1002/sim.70019",
+    "summary": "Compares tests and estimators under delayed effects, crossing hazards, heterogeneous subgroups and changing post-progression hazards. Simulations assess error rates, power and confidence-interval coverage, illustrating the trade-off between testing power and interpretable treatment-effect estimation.",
+    "area": "Statistical methodology",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
     "id": "107",
     "title": "Using Quadratic Programming to Reconstruct Data From Published Survival and Competing Risks Analyses",
     "authors": "Andrew C. Titman",
@@ -2460,24 +2698,6 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Recurrent event and terminal-event data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-21",
-    "title": "Marginal Structural Models and Causal Inference in Epidemiology",
-    "authors": "James M. Robins, Miguel A. Hernán, Babette Brumback",
-    "journal": "Epidemiology (2000)",
-    "url": "https://doi.org/10.1097/00001648-200009000-00011",
-    "summary": "Introduces marginal structural models and inverse-probability weighting for time-varying treatment and confounding.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2000,
-    "topics": [
-      {
-        "english": "Causal inference",
-        "chinese": "因果推論；邊際結構模型"
-      }
-    ],
-    "dataType": "Longitudinal treatment data",
     "primaryCategory": "Recurrent events and HF-ACTION"
   },
   {
