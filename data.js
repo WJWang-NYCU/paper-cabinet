@@ -1032,54 +1032,6 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Tsiatis and collaborators"
   },
   {
-    "id": "112",
-    "title": "Debiased learning of the causal net benefit with censored event time data",
-    "authors": "Torben Martinussen, Stijn Vansteelandt",
-    "journal": "Biometrika (2025)",
-    "url": "https://doi.org/10.1093/biomet/asaf051",
-    "summary": "Develops a counterfactual causal net-benefit estimand and an efficient-influence-function-based debiased estimator. Flexible nuisance estimation supports covariate adjustment for efficiency, confounding and censoring. Includes simulation and breast-cancer applications. The supplied online supplement contains influence-function derivations and remainder-term proofs.",
-    "area": "Semiparametric inference",
-    "year": 2025,
-    "topics": [
-      {
-        "english": "Survival analysis",
-        "chinese": "存活分析；事件時間；發病時間；設限資料"
-      },
-      {
-        "english": "Semiparametric inference",
-        "chinese": "半參數推論；未知基線函數；效率界"
-      },
-      {
-        "english": "Regression models",
-        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
-      }
-    ],
-    "dataType": "Censored event-time data",
-    "primaryCategory": "Regression models for survival data"
-  },
-  {
-    "id": "124",
-    "title": "Automated, Efficient, and Model-Free Inference for Randomized Clinical Trials via Data-Driven Covariate Adjustment",
-    "authors": "Kelly Van Lancker, Iván Díaz, Stijn Vansteelandt",
-    "journal": "The American Statistician — published online (2026)",
-    "url": "https://doi.org/10.1080/00031305.2026.2700237",
-    "summary": "Studies automated covariate adjustment using variable selection and machine learning for marginal treatment effects in randomized trials. Provides valid inference under misspecified outcome models using cross-fitting or suitable ultra-sparsity conditions. Journal version published online on 17 September 2026; supersedes the photographed 2024 preprint.",
-    "area": "Semiparametric inference",
-    "year": 2026,
-    "topics": [
-      {
-        "english": "Semiparametric inference",
-        "chinese": "半參數推論；未知基線函數；效率界"
-      },
-      {
-        "english": "Regression models",
-        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
-      }
-    ],
-    "dataType": "Clinical trials",
-    "primaryCategory": "Treatment effects in survival studies"
-  },
-  {
     "id": "84",
     "title": "Assessment and comparison of prognostic classification schemes for survival data",
     "authors": "Erika Graf, Claudia Schmoor, Willi Sauerbrei, Martin Schumacher",
@@ -2601,6 +2553,72 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Competing risks",
     "primaryCategory": "Competing risks"
+  },
+  {
+    "id": "127",
+    "title": "Doubly robust tests of exposure effects under high-dimensional confounding",
+    "authors": "Oliver Dukes, Vahe Avagyan, Stijn Vansteelandt",
+    "journal": "Biometrics (2020)",
+    "url": "https://doi.org/10.1111/biom.13231",
+    "summary": "Develops tests of exposure effects after high-dimensional variable selection. Tailors nuisance-parameter estimation to retain validity when either the exposure or outcome working model is misspecified, under the stated sparsity conditions, without requiring sample splitting.",
+    "area": "Vansteelandt and collaborators",
+    "year": 2020,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Vansteelandt and collaborators"
+  },
+  {
+    "id": "126",
+    "title": "Demystifying Statistical Learning Based on Efficient Influence Functions",
+    "authors": "Oliver Hines, Oliver Dukes, Karla Diaz-Ordaz, Stijn Vansteelandt",
+    "journal": "The American Statistician (2022)",
+    "url": "https://doi.org/10.1080/00031305.2021.2021984",
+    "summary": "A tutorial explaining how efficient influence functions support targeted learning and debiased machine-learning inference. Presents practical derivations using pathwise derivatives and shows how influence functions yield estimators and uncertainty quantification for statistical and causal estimands.",
+    "area": "Vansteelandt and collaborators",
+    "year": 2022,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Vansteelandt and collaborators"
+  },
+  {
+    "id": "112",
+    "title": "Debiased learning of the causal net benefit with censored event time data",
+    "authors": "Torben Martinussen, Stijn Vansteelandt",
+    "journal": "Biometrika (2025)",
+    "url": "https://doi.org/10.1093/biomet/asaf051",
+    "summary": "Develops a counterfactual causal net-benefit estimand and an efficient-influence-function-based debiased estimator. Flexible nuisance estimation supports covariate adjustment for efficiency, confounding and censoring. Includes simulation and breast-cancer applications. The supplied online supplement contains influence-function derivations and remainder-term proofs.",
+    "area": "Vansteelandt and collaborators",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "124",
+    "title": "Automated, Efficient, and Model-Free Inference for Randomized Clinical Trials via Data-Driven Covariate Adjustment",
+    "authors": "Kelly Van Lancker, Iván Díaz, Stijn Vansteelandt",
+    "journal": "The American Statistician — published online (2026)",
+    "url": "https://doi.org/10.1080/00031305.2026.2700237",
+    "summary": "Studies automated covariate adjustment using variable selection and machine learning for marginal treatment effects in randomized trials. Provides valid inference under misspecified outcome models using cross-fitting or suitable ultra-sparsity conditions. Journal version published online on 17 September 2026; supersedes the photographed 2024 preprint.",
+    "area": "Vansteelandt and collaborators",
+    "year": 2026,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Treatment effects in survival studies"
   },
   {
     "id": "hf-action-01",
