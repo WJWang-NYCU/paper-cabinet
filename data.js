@@ -904,6 +904,262 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Prognostic model evaluation"
   },
   {
+    "id": "128",
+    "title": "Nonparametric Estimation of Successive Duration Times under Dependent Censoring",
+    "authors": "Weijing Wang, Martin T. Wells",
+    "journal": "Biometrika (1998)",
+    "url": "https://doi.org/10.1093/biomet/85.3.561",
+    "summary": "Proposes product-limit and joint-survival estimators for successive event durations when censoring depends on the earlier duration.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 1998,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "139",
+    "title": "Doubly Robust Estimation in Missing Data and Causal Inference Models",
+    "authors": "Heejung Bang, James M. Robins",
+    "journal": "Biometrics (2005)",
+    "url": "https://doi.org/10.1111/j.1541-0420.2005.00377.x",
+    "summary": "Establishes doubly robust estimators that remain consistent when either the treatment or outcome model is correctly specified.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2005,
+    "topics": [
+      {
+        "english": "Missing data",
+        "chinese": "缺失資料；未觀測共變數；不完整觀測"
+      }
+    ],
+    "dataType": "Missing covariates",
+    "primaryCategory": "Missing-data methods"
+  },
+  {
+    "id": "142",
+    "title": "Efficacy and Safety of Exercise Training in Patients With Chronic Heart Failure: HF-ACTION Randomized Controlled Trial",
+    "authors": "Christopher M. O’Connor, David J. Whellan, Kerry L. Lee, et al.; HF-ACTION Investigators",
+    "journal": "JAMA (2009)",
+    "url": "https://doi.org/10.1001/jama.2009.454",
+    "summary": "Reports the primary efficacy and safety results of exercise training versus usual care in chronic heart failure.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2009,
+    "topics": [],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "137",
+    "title": "Observation Plans in Longitudinal Studies with Time-Varying Treatments",
+    "authors": "Miguel A. Hernán, James M. Robins",
+    "journal": "Statistical Methods in Medical Research (2009)",
+    "url": "https://doi.org/10.1177/0962280208092345",
+    "summary": "Explains how observation plans affect causal questions and analyses in longitudinal studies with time-varying treatments.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2009,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "143",
+    "title": "Economic Evaluation of the HF-ACTION Randomized Controlled Trial: An Exercise Training Study of Patients With Chronic Heart Failure",
+    "authors": "Shelby D. Reed, David J. Whellan, Yanhong Li, et al.; HF-ACTION Investigators",
+    "journal": "Circulation: Cardiovascular Quality and Outcomes (2010)",
+    "url": "https://doi.org/10.1161/CIRCOUTCOMES.109.907287",
+    "summary": "Evaluates medical-resource use and the economic consequences of exercise training in the HF-ACTION randomized trial.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2010,
+    "topics": [],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "138",
+    "title": "Emulating a Trial of Joint Dynamic Strategies: An Application to Monitoring and Treatment of HIV-Positive Individuals",
+    "authors": "Ellen C. Caniglia, James M. Robins, Lauren E. Cain, Caroline Sabin, Roger Logan, Sophie Abgrall, Michael J. Mugavero, Sonia Hernández‐Díaz, Laurence Meyer, Remonie Seng, Daniel R. Drozd, George R. Seage III, Fabrice Bonnet, Fabien Le Marec, Richard D. Moore, Peter Reiss, Ard van Sighem, William C. Mathews, Inma Jarrín, Belén Alejos, Steven G. Deeks, Roberto Muga, Stephen L. Boswell, Elena Ferrer, Joseph J. Eron, John Gill, Antonio Pacheco, Beatriz Grinsztejn, Sonia Napravnik, Sophie Jose, Andrew Phillips, Amy Justice, Janet Tate, Heiner C. Bucher, Matthias Egger, Hansjakob Furrer, Jose M. Miro, Jordi Casabona, Kholoud Porter, Giota Touloumi, Heidi Crane, Dominique Costagliola, Michael Saag, Miguel A. Hernán",
+    "journal": "Statistics in Medicine (2019)",
+    "url": "https://doi.org/10.1002/sim.8120",
+    "summary": "Emulates a target trial to compare joint dynamic monitoring and treatment strategies using observational HIV data.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2019,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "134",
+    "title": "Separable Effects for Causal Inference in the Presence of Competing Events",
+    "authors": "Mats J. Stensrud, Jessica G. Young, Vanessa Didelez, James M. Robins, Miguel A. Hernán",
+    "journal": "Journal of the American Statistical Association (2022)",
+    "url": "https://doi.org/10.1080/01621459.2020.1765783",
+    "summary": "Defines separable direct and indirect causal effects when a competing event makes the outcome impossible to observe. Published online in 2020; journal issue appeared in 2022.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2022,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "140",
+    "title": "Nonparametric Causal Effects Based on Longitudinal Modified Treatment Policies",
+    "authors": "Iván Díaz, Nicholas Williams, Katherine L. Hoffman, Edward J. Schenck",
+    "journal": "Journal of the American Statistical Association (2023)",
+    "url": "https://doi.org/10.1080/01621459.2021.1955691",
+    "summary": "Defines nonparametric causal effects for longitudinal modified treatment policies with continuous or multivalued exposures.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "129",
+    "title": "Nonparametric Inference of General While-Alive Estimands for Recurrent Events",
+    "authors": "Lu Mao",
+    "journal": "Biometrics (2023)",
+    "url": "https://doi.org/10.1111/biom.13709",
+    "summary": "Develops nonparametric inference for while-alive estimands that combine recurrent events with survival time without conditioning on survivors.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "133",
+    "title": "Causal Inference with Recurrent and Competing Events",
+    "authors": "Matias Janvin, Jessica G. Young, Pål C. Ryalen, Mats J. Stensrud",
+    "journal": "Lifetime Data Analysis (2024)",
+    "url": "https://doi.org/10.1007/s10985-023-09594-8",
+    "summary": "Formalizes causal estimands and identification assumptions for recurrent events in the presence of competing events such as death.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2024,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "131",
+    "title": "Improve the Precision of Area Under the Curve Estimation for Recurrent Events Through Covariate Adjustment",
+    "authors": "Jiren Sun, Tuo Wang, Yanyao Yi, Ting Ye, Jun Shao, Yu Du",
+    "journal": "Statistics in Medicine (2025)",
+    "url": "https://doi.org/10.1002/sim.70187",
+    "summary": "Uses nonparametric covariate adjustment to improve precision for the area under a recurrent-event mean cumulative function in randomized trials.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "132",
+    "title": "Re-Evaluating Recurrent Events in Heart Failure Trials: Patterns, Prognostic Implications, and Analytical Improvements",
+    "authors": "Audinga-Dea Hazewinkel, John Gregson, Stuart J. Pocock, John McMurray, Scott D. Solomon, Brian Claggett, Milton Packer, Stefan D. Anker, João P. Ferreira, Kieran Docherty, Alasdair Henderson, Pardeep Jhund, Ulrica Wilderäng, David Wright",
+    "journal": "Journal of the American College of Cardiology (2025)",
+    "url": "https://doi.org/10.1016/j.jacc.2025.03.543",
+    "summary": "Reviews recurrent-event patterns in heart-failure trials and discusses their prognostic meaning and improved analytic approaches.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2025,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "130",
+    "title": "Efficient Estimation of Regression Models for Recurrent Events in Presence of Terminal Events",
+    "authors": "Giuliana Cortese, Thomas H. Scheike",
+    "journal": "arXiv preprint (2026)",
+    "url": "https://arxiv.org/abs/2611.06431",
+    "summary": "Derives efficient augmented estimators for marginal-mean regression of recurrent events when death is a terminal event. No journal publication was verified as of 9 December 2026.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2026,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "141",
+    "title": "Nonparametric Efficient Causal Estimation of the Intervention-Specific Expected Number of Recurrent Events with Continuous-Time Targeted Maximum Likelihood and Highly Adaptive Lasso Estimation",
+    "authors": "Helene C. W. Rytgaard, Mark J. van der Laan",
+    "journal": "Journal of the American Statistical Association — accepted author version online (2026)",
+    "url": "https://doi.org/10.1080/01621459.2026.2758421",
+    "summary": "Develops continuous-time targeted maximum likelihood estimation for the expected number of recurrent events under an intervention. JASA accepted author version posted online on 20 November 2026; replaces the preprint citation.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2026,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "135",
+    "title": "Principal Stratification with Recurrent Events Truncated by a Terminal Event: A Nested Bayesian Nonparametric Approach",
+    "authors": "Yuki Ohnishi, Michael O. Harhay, Guangyu Tong, Fan Li",
+    "journal": "arXiv preprint (2026)",
+    "url": "https://arxiv.org/abs/2506.19015",
+    "summary": "Uses Bayesian nonparametric principal stratification to estimate causal effects on recurrent events truncated by death. No journal publication was verified as of 9 December 2026. Latest arXiv version: v3, 17 March 2026.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2026,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "136",
+    "title": "Quantifying Direct and Indirect Effects Through Joint Modeling of Terminal Events and Gap Times Between Recurrent Events",
+    "authors": "Fang Niu, Cheng Zheng, Lei Liu",
+    "journal": "Journal of Data Science (2026)",
+    "url": "https://doi.org/10.6339/26-JDS1227",
+    "summary": "Uses joint models of terminal events and recurrent-event gap times to estimate direct and indirect effects.",
+    "area": "Recurrent events and HF-ACTION",
+    "year": 2026,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
     "id": "8",
     "title": "An Efficient Semiparametric Estimator for Binary Response Models",
     "authors": "Roger W. Klein, Richard H. Spady",
@@ -2639,94 +2895,6 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Recurrent events and HF-ACTION"
   },
   {
-    "id": "hf-action-04",
-    "title": "Nonparametric Estimation of Successive Duration Times under Dependent Censoring",
-    "authors": "Weijing Wang, Martin T. Wells",
-    "journal": "Biometrika (1998)",
-    "url": "https://doi.org/10.1093/biomet/85.3.561",
-    "summary": "Proposes product-limit and joint-survival estimators for successive event durations when censoring depends on the earlier duration.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 1998,
-    "topics": [
-      {
-        "english": "Recurrent events",
-        "chinese": "重複事件；連續事件時間"
-      },
-      {
-        "english": "Dependent censoring",
-        "chinese": "相依設限；訊息性設限"
-      }
-    ],
-    "dataType": "Successive duration data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-08",
-    "title": "Nonparametric Inference of General While-Alive Estimands for Recurrent Events",
-    "authors": "Lu Mao",
-    "journal": "Biometrics (2023)",
-    "url": "https://doi.org/10.1111/biom.13709",
-    "summary": "Develops nonparametric inference for while-alive estimands that combine recurrent events with survival time without conditioning on survivors.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2023,
-    "topics": [
-      {
-        "english": "Recurrent events",
-        "chinese": "重複事件；在世事件率"
-      },
-      {
-        "english": "Restricted mean survival time",
-        "chinese": "限制平均存活時間"
-      }
-    ],
-    "dataType": "Recurrent event and terminal-event data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-11",
-    "title": "Efficient Estimation of Regression Models for Recurrent Events in Presence of Terminal Events",
-    "authors": "Giuliana Cortese, Thomas H. Scheike",
-    "journal": "arXiv preprint (2026)",
-    "url": "https://arxiv.org/abs/2611.06431",
-    "summary": "Derives efficient augmented estimators for marginal-mean regression of recurrent events when death is a terminal event.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2026,
-    "topics": [
-      {
-        "english": "Recurrent events",
-        "chinese": "重複事件"
-      },
-      {
-        "english": "Semiparametric inference",
-        "chinese": "半參數推論；效率"
-      }
-    ],
-    "dataType": "Recurrent event and terminal-event data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-12",
-    "title": "Improve the Precision of Area Under the Curve Estimation for Recurrent Events Through Covariate Adjustment",
-    "authors": "Jiren Sun, Tuo Wang, Yanyao Yi, Ting Ye, Jun Shao, Yu Du",
-    "journal": "arXiv preprint (2025)",
-    "url": "https://arxiv.org/abs/2410.24163",
-    "summary": "Uses nonparametric covariate adjustment to improve precision for the area under a recurrent-event mean cumulative function in randomized trials.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2025,
-    "topics": [
-      {
-        "english": "Recurrent events",
-        "chinese": "重複事件；平均累積函數"
-      },
-      {
-        "english": "Clinical trials",
-        "chinese": "隨機臨床試驗"
-      }
-    ],
-    "dataType": "Recurrent event trial data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
     "id": "hf-action-13",
     "title": "Reevaluating Recurrent Events in Heart Failure Trials: Patterns, Prognostic Implications, and Analytical Improvements",
     "authors": "Audinga-Dea Hazewinkel, John Gregson, Stuart J. Pocock, John McMurray, Scott D. Solomon, Brian Claggett, Milton Packer, Stefan D. Anker, João P. Ferreira, Kieran Docherty, Alasdair Henderson, Pardeep Jhund, Ulrica Wilderäng, David Wright",
@@ -2746,240 +2914,6 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Heart-failure trial data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-14",
-    "title": "Causal Inference with Recurrent and Competing Events",
-    "authors": "Matias Janvin, Jessica G. Young, Pål C. Ryalen, Mats J. Stensrud",
-    "journal": "Lifetime Data Analysis (2024)",
-    "url": "https://doi.org/10.1007/s10985-023-09594-8",
-    "summary": "Formalizes causal estimands and identification assumptions for recurrent events in the presence of competing events such as death.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2024,
-    "topics": [
-      {
-        "english": "Recurrent events",
-        "chinese": "重複事件"
-      },
-      {
-        "english": "Competing risks",
-        "chinese": "競爭風險"
-      }
-    ],
-    "dataType": "Recurrent event and competing-risk data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-15",
-    "title": "Separable Effects for Causal Inference in the Presence of Competing Events",
-    "authors": "Mats J. Stensrud, Jessica G. Young, Vanessa Didelez, James M. Robins, Miguel A. Hernán",
-    "journal": "Journal of the American Statistical Association (2020)",
-    "url": "https://arxiv.org/abs/1901.09472",
-    "summary": "Defines separable direct and indirect causal effects when a competing event makes the outcome impossible to observe.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2020,
-    "topics": [
-      {
-        "english": "Competing risks",
-        "chinese": "競爭風險"
-      },
-      {
-        "english": "Causal inference",
-        "chinese": "因果推論"
-      }
-    ],
-    "dataType": "Competing-event time-to-event data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-17",
-    "title": "Principal Stratification with Recurrent Events Truncated by a Terminal Event: A Nested Bayesian Nonparametric Approach",
-    "authors": "Yuki Ohnishi, Michael O. Harhay, Guangyu Tong, Fan Li",
-    "journal": "arXiv preprint (2026)",
-    "url": "https://arxiv.org/abs/2506.19015",
-    "summary": "Uses Bayesian nonparametric principal stratification to estimate causal effects on recurrent events truncated by death.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2026,
-    "topics": [
-      {
-        "english": "Recurrent events",
-        "chinese": "重複事件"
-      },
-      {
-        "english": "Causal inference",
-        "chinese": "因果推論"
-      }
-    ],
-    "dataType": "Recurrent event and terminal-event data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-18",
-    "title": "Quantifying Direct and Indirect Effects Through Joint Modeling of Terminal Events and Gap Times Between Recurrent Events",
-    "authors": "Fang Niu, Cheng Zheng, Lei Liu",
-    "journal": "Journal of Data Science (2026)",
-    "url": "https://doi.org/10.6339/26-JDS1227",
-    "summary": "Uses joint models of terminal events and recurrent-event gap times to estimate direct and indirect effects.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2026,
-    "topics": [
-      {
-        "english": "Recurrent events",
-        "chinese": "重複事件；間隔時間"
-      },
-      {
-        "english": "Causal inference",
-        "chinese": "因果推論；中介效果"
-      }
-    ],
-    "dataType": "Recurrent event and terminal-event data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-23",
-    "title": "Observation Plans in Longitudinal Studies with Time-Varying Treatments",
-    "authors": "Miguel A. Hernán, James M. Robins",
-    "journal": "Statistics in Medicine (2009)",
-    "url": "",
-    "summary": "Explains how observation plans affect causal questions and analyses in longitudinal studies with time-varying treatments.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2009,
-    "topics": [
-      {
-        "english": "Causal inference",
-        "chinese": "因果推論；縱貫資料"
-      }
-    ],
-    "dataType": "Longitudinal observational data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-24",
-    "title": "Emulating a Trial of Joint Dynamic Strategies: An Application to Monitoring and Treatment of HIV-Positive Individuals",
-    "authors": "Ellen C. Caniglia et al.",
-    "journal": "Statistics in Medicine (2019)",
-    "url": "",
-    "summary": "Emulates a target trial to compare joint dynamic monitoring and treatment strategies using observational HIV data.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2019,
-    "topics": [
-      {
-        "english": "Causal inference",
-        "chinese": "因果推論；目標試驗模擬"
-      }
-    ],
-    "dataType": "Longitudinal treatment data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-26",
-    "title": "Doubly Robust Estimation in Missing Data and Causal Inference Models",
-    "authors": "Heejung Bang, James M. Robins",
-    "journal": "Biometrics (2005)",
-    "url": "https://doi.org/10.1111/j.1541-0420.2005.00377.x",
-    "summary": "Establishes doubly robust estimators that remain consistent when either the treatment or outcome model is correctly specified.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2005,
-    "topics": [
-      {
-        "english": "Missing data",
-        "chinese": "缺失資料"
-      },
-      {
-        "english": "Causal inference",
-        "chinese": "因果推論；雙重穩健"
-      }
-    ],
-    "dataType": "Missing and longitudinal data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-27",
-    "title": "Nonparametric Causal Effects Based on Longitudinal Modified Treatment Policies",
-    "authors": "Iván Díaz, Nicholas Williams, Katherine L. Hoffman, Edward J. Schenck",
-    "journal": "Journal of the American Statistical Association (2023)",
-    "url": "https://doi.org/10.1080/01621459.2021.1955691",
-    "summary": "Defines nonparametric causal effects for longitudinal modified treatment policies with continuous or multivalued exposures.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2023,
-    "topics": [
-      {
-        "english": "Causal inference",
-        "chinese": "因果推論；縱貫處置政策"
-      },
-      {
-        "english": "Nonparametric inference",
-        "chinese": "無母數推論"
-      }
-    ],
-    "dataType": "Longitudinal treatment data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-28",
-    "title": "Nonparametric Efficient Causal Estimation of the Intervention-Specific Expected Number of Recurrent Events with Continuous-Time Targeted Maximum Likelihood and Highly Adaptive Lasso Estimation",
-    "authors": "Helene C. W. Rytgaard, Mark J. van der Laan",
-    "journal": "arXiv preprint (2025)",
-    "url": "https://arxiv.org/abs/2404.01736",
-    "summary": "Develops continuous-time targeted maximum likelihood estimation for the expected number of recurrent events under an intervention.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2025,
-    "topics": [
-      {
-        "english": "Recurrent events",
-        "chinese": "重複事件"
-      },
-      {
-        "english": "Causal inference",
-        "chinese": "因果推論；TMLE"
-      }
-    ],
-    "dataType": "Continuous-time recurrent event data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-29",
-    "title": "Efficacy and Safety of Exercise Training in Patients With Chronic Heart Failure: HF-ACTION Randomized Controlled Trial",
-    "authors": "Christopher M. O’Connor, David J. Whellan, Kerry L. Lee, et al.; HF-ACTION Investigators",
-    "journal": "JAMA (2009)",
-    "url": "https://doi.org/10.1001/jama.2009.454",
-    "summary": "Reports the primary efficacy and safety results of exercise training versus usual care in chronic heart failure.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2009,
-    "topics": [
-      {
-        "english": "Clinical trials",
-        "chinese": "隨機臨床試驗"
-      },
-      {
-        "english": "Heart failure",
-        "chinese": "心衰竭；HF-ACTION"
-      }
-    ],
-    "dataType": "Heart-failure randomized trial data",
-    "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "hf-action-30",
-    "title": "Economic Evaluation of the HF-ACTION Randomized Controlled Trial: An Exercise Training Study of Patients With Chronic Heart Failure",
-    "authors": "Shelby D. Reed, David J. Whellan, Yanhong Li, et al.; HF-ACTION Investigators",
-    "journal": "Circulation: Cardiovascular Quality and Outcomes (2010)",
-    "url": "https://doi.org/10.1161/CIRCOUTCOMES.109.907287",
-    "summary": "Evaluates medical-resource use and the economic consequences of exercise training in the HF-ACTION randomized trial.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2010,
-    "topics": [
-      {
-        "english": "Clinical trials",
-        "chinese": "隨機臨床試驗"
-      },
-      {
-        "english": "Health economics",
-        "chinese": "健康經濟；成本效益"
-      }
-    ],
-    "dataType": "Heart-failure randomized trial data",
     "primaryCategory": "Recurrent events and HF-ACTION"
   }
 ];
