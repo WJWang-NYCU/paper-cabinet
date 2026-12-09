@@ -926,6 +926,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Semiparametric methods"
   },
   {
+    "id": "121",
+    "title": "Efficiency Study of Estimators for a Treatment Effect in a Pretest-Posttest Trial",
+    "authors": "Li Yang, Anastasios A. Tsiatis",
+    "journal": "The American Statistician (2001)",
+    "url": "https://doi.org/10.1198/000313001753272466",
+    "summary": "Compares two-sample and paired t tests, ANCOVA variants and generalized estimating equations for randomized pretest-posttest trials. Studies consistency and asymptotic efficiency under general baseline and follow-up distributions, clarifying when baseline adjustment improves precision.",
+    "area": "Semiparametric inference",
+    "year": 2001,
+    "topics": [
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Tsiatis and collaborators"
+  },
+  {
     "id": "65",
     "title": "Semiparametric Estimation of Treatment Effect in a Pretest-Posttest Study",
     "authors": "Selene Leon, Anastasios A. Tsiatis, Marie Davidian",
@@ -944,12 +962,60 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Tsiatis and collaborators"
   },
   {
+    "id": "122",
+    "title": "Semiparametric Estimation of Treatment Effect in a Pretest-Posttest Study with Missing Data",
+    "authors": "Marie Davidian, Anastasios A. Tsiatis, Selene Leon",
+    "journal": "Statistical Science (2005)",
+    "url": "https://doi.org/10.1214/088342305000000151",
+    "summary": "Presents a semiparametric framework for randomized pretest-posttest studies with missing follow-up responses. Uses the theory of Robins, Rotnitzky and Zhao to characterize consistent estimators and identify efficient estimation, linking inverse probability weighting, influence functions and baseline covariate adjustment.",
+    "area": "Semiparametric inference",
+    "year": 2005,
+    "topics": [
+      {
+        "english": "Missing data",
+        "chinese": "缺失資料；未觀測共變數；不完整觀測"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Missing covariates",
+    "primaryCategory": "Tsiatis and collaborators"
+  },
+  {
     "id": "66",
     "title": "Covariate adjustment for two-sample treatment comparisons in randomized clinical trials: A principled yet flexible approach",
     "authors": "Anastasios A. Tsiatis, Marie Davidian, Min Zhang, Xiaomin Lu",
     "journal": "Statistics in Medicine (2008)",
     "url": "https://doi.org/10.1002/sim.3113",
     "summary": "Uses semiparametric theory to characterize treatment-effect estimators and construct flexible covariate adjustments that improve precision in randomized trials. Simulations and an HIV trial illustrate implementation.",
+    "area": "Semiparametric inference",
+    "year": 2008,
+    "topics": [
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Tsiatis and collaborators"
+  },
+  {
+    "id": "123",
+    "title": "Improving Efficiency of Inferences in Randomized Clinical Trials Using Auxiliary Covariates",
+    "authors": "Min Zhang, Anastasios A. Tsiatis, Marie Davidian",
+    "journal": "Biometrics (2008)",
+    "url": "https://doi.org/10.1111/j.1541-0420.2007.00976.x",
+    "summary": "Develops a broadly applicable semiparametric approach to improving treatment-effect estimation and testing with auxiliary baseline covariates. Covers general outcome summaries and multiple treatment arms, with simulations and clinical-trial applications illustrating efficiency gains.",
     "area": "Semiparametric inference",
     "year": 2008,
     "topics": [
@@ -990,6 +1056,28 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Censored event-time data",
     "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "124",
+    "title": "Automated, Efficient, and Model-Free Inference for Randomized Clinical Trials via Data-Driven Covariate Adjustment",
+    "authors": "Kelly Van Lancker, Iván Díaz, Stijn Vansteelandt",
+    "journal": "The American Statistician — published online (2026)",
+    "url": "https://doi.org/10.1080/00031305.2026.2700237",
+    "summary": "Studies automated covariate adjustment using variable selection and machine learning for marginal treatment effects in randomized trials. Provides valid inference under misspecified outcome models using cross-fitting or suitable ultra-sparsity conditions. Journal version published online on 17 September 2026; supersedes the photographed 2024 preprint.",
+    "area": "Semiparametric inference",
+    "year": 2026,
+    "topics": [
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Treatment effects in survival studies"
   },
   {
     "id": "84",
@@ -2272,6 +2360,36 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "125",
+    "title": "Deep learning for the partially linear Cox model",
+    "authors": "Qixian Zhong, Jonas Mueller, Jane-Ling Wang",
+    "journal": "The Annals of Statistics (2022)",
+    "url": "https://doi.org/10.1214/21-AOS2153",
+    "summary": "Combines an interpretable linear covariate effect with a deep neural network for the nonlinear component of a partially linear Cox model. Establishes convergence rates for the nonlinear estimator and root-n consistency, asymptotic normality and semiparametric efficiency for the finite-dimensional effects.",
+    "area": "Statistical methodology",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Cox proportional hazards",
     "primaryCategory": "Regression models for survival data"
   },
   {
