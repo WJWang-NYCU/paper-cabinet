@@ -2030,7 +2030,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Two-sample inference with censored data"
   },
   {
     "id": "96",
@@ -2368,7 +2368,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Two-sample inference with censored data"
   },
   {
     "id": "6",
@@ -3872,7 +3872,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Two-sample inference with censored data"
   },
   {
     "id": "71",

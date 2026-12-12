@@ -33,6 +33,7 @@ const collectionKeywords = {
   "Strawderman's papers": 'causal inference · censoring martingales · survivor functions',
   'Treatment effects in survival studies': 'restricted mean survival time · treatment effects',
   'Tsiatis and collaborators': 'semiparametric inference · covariate adjustment · event-time models',
+  'Two-sample inference with censored data': 'two-sample comparisons · censored data · survival distributions',
   'Tumor-incidence data methods': 'carcinogenesis · tumor occurrence · animal studies',
 };
 

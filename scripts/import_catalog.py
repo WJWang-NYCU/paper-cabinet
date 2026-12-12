@@ -183,6 +183,12 @@ def infer_primary_category(paper):
         return "Strawderman's papers"
     if "tsiatis" in paper["authors"].lower():
         return "Tsiatis and collaborators"
+    if (
+        re.search(r"(?:two|2)[ -]sample", corpus)
+        and paper["dataType"] == "Censored event-time data"
+        and paper["area"] == "Statistical methodology"
+    ):
+        return "Two-sample inference with censored data"
     if topics & {"C-index", "Concordance"}:
         return "Prognostic model evaluation"
     if "Missing data" in topics:
