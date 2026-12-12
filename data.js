@@ -1,5 +1,23 @@
 window.PAPER_CATALOG = [
   {
+    "id": "201",
+    "title": "The central role of the propensity score in observational studies for causal effects",
+    "authors": "Paul R. Rosenbaum, Donald B. Rubin",
+    "journal": "Biometrika (1983)",
+    "url": "https://doi.org/10.1093/biomet/70.1.41",
+    "summary": "Introduces the propensity score as the conditional probability of treatment given observed covariates and establishes its balancing role. Shows how propensity-score adjustment can support causal comparisons under appropriate treatment-assignment assumptions, with applications to matching, subclassification, and covariate adjustment.",
+    "area": "Causal inference",
+    "year": 1983,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference"
+  },
+  {
     "id": "113",
     "title": "A new approach to causal inference in mortality studies with a sustained exposure period—application to control of the healthy worker survivor effect",
     "authors": "James M. Robins",
@@ -93,6 +111,28 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Causal inference"
   },
   {
+    "id": "202",
+    "title": "Inference of heterogeneous treatment effects using observational data with high-dimensional covariates",
+    "authors": "Yumou Qiu, Jing Tao, Xiao-Hua Zhou",
+    "journal": "Journal of the Royal Statistical Society: Series B (Statistical Methodology) (2021)",
+    "url": "https://doi.org/10.1111/rssb.12469",
+    "summary": "Develops estimation and inference for heterogeneous local treatment effects using a binary instrumental variable and high-dimensional covariates. Uses two-stage generalized linear models with nonconvex Lasso estimation and debiasing to construct confidence intervals for complier treatment effects. Illustrated with the Oregon Health Insurance Experiment.",
+    "area": "Causal inference",
+    "year": 2021,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Treatment-effect estimation",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
     "id": "118",
     "title": "Parametric g-formula implementations for causal survival analyses",
     "authors": "Lan Wen, Jessica G. Young, James M. Robins, Miguel A. Hernán",
@@ -106,6 +146,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Causal inference"
   },
   {
+    "id": "176",
+    "title": "Causality and the Cox Regression Model",
+    "authors": "Torben Martinussen",
+    "journal": "Annual Review of Statistics and Its Application (2022)",
+    "url": "https://doi.org/10.1146/annurev-statistics-040320-114441",
+    "summary": "Reviews causal interpretation of the Cox hazard ratio in randomized survival studies. Explains selection among survivors, examines hazard ratios approaching unity, and discusses a causally interpretable hazard ratio and its relationship to the conventional Cox estimand.",
+    "area": "Causal inference",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
     "id": "119",
     "title": "A comparison of different methods to adjust survival curves for confounders",
     "authors": "Robin Denz, Renate Klaaßen-Mielke, Nina Timmesfeld",
@@ -117,6 +175,37 @@ window.PAPER_CATALOG = [
     "topics": [],
     "dataType": "Other / not yet classified",
     "primaryCategory": "Causal inference"
+  },
+  {
+    "id": "150",
+    "title": "Optimal Covariate Balancing Conditions in Propensity Score Estimation",
+    "authors": "Jianqing Fan, Kosuke Imai, Inbeom Lee, Han Liu, Yang Ning, Xiaolin Yang",
+    "journal": "Journal of Business & Economic Statistics (2023)",
+    "url": "https://doi.org/10.1080/07350015.2021.2002159",
+    "summary": "Characterizes bias and efficiency of covariate-balancing propensity-score weighting under local misspecification. Derives optimal balancing functions and a doubly robust, locally efficient IPTW estimator, then extends the approach using sieve estimation for greater flexibility.",
+    "area": "Causal inference",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference"
+  },
+  {
+    "id": "200",
+    "title": "Causal inference for time-to-event data with a cured subpopulation",
+    "authors": "Yi Wang, Yuhao Deng, Xiao-Hua Zhou",
+    "journal": "Biometrics (2024)",
+    "url": "https://doi.org/10.1093/biomtc/ujae028",
+    "summary": "Defines time-specific risk differences and mean survival time differences in the always-uncured principal stratum, complementing effects on cure rates. Establishes identification using a substitutional variable under ignorable treatment assignment and develops mixture-cure estimation. Applied to leukemia-free survival after different transplantation types.",
+    "area": "Causal inference",
+    "year": 2024,
+    "topics": [],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
   },
   {
     "id": "120",
@@ -259,6 +348,19 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Clinical oncology"
   },
   {
+    "id": "159",
+    "title": "Sequential treatment assignment with balancing for prognostic factors in the controlled clinical trial",
+    "authors": "Stuart J. Pocock, Richard Simon",
+    "journal": "Biometrics (1975)",
+    "url": "https://doi.org/10.2307/2529712",
+    "summary": "Introduces the Pocock–Simon minimization procedure for sequential treatment allocation, balancing treatment numbers across levels of individual prognostic factors when many joint strata make stratified blocking impractical. Uses simulation to assess balance and discusses selection bias, predictability and implementation.",
+    "area": "Clinical trial design",
+    "year": 1975,
+    "topics": [],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical trial design and analysis"
+  },
+  {
     "id": "63",
     "title": "Sample Size Determination for Some Common Nonparametric Tests",
     "authors": "Gottfried E. Noether",
@@ -369,6 +471,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
+    "id": "149",
+    "title": "Blinded Independent Central Review of Progression-Free Survival in Phase III Clinical Trials: Important Design Element or Unnecessary Expense?",
+    "authors": "Lori E. Dodd, Edward L. Korn, Boris Freidlin, C. Carl Jaffe, Lawrence V. Rubinstein, Janet Dancey, Margaret M. Mooney",
+    "journal": "Journal of Clinical Oncology (2008)",
+    "url": "https://doi.org/10.1200/JCO.2008.16.1711",
+    "summary": "Examines the role and limitations of blinded independent central review for progression-free survival. Shows how censoring unconfirmed locally determined progression can introduce informative censoring and discusses blinded assessment, consistent measurement criteria and central review as an auditing tool.",
+    "area": "Clinical trial design",
+    "year": 2008,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical trial design and analysis"
+  },
+  {
     "id": "54",
     "title": "Noninferiority and Equivalence Designs: Issues and Implications for Mental Health Research",
     "authors": "Carolyn J. Greene, Leslie A. Morland, Valerie L. Durkalski, B. Christopher Frueh",
@@ -431,6 +551,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
+    "id": "146",
+    "title": "Asymptotic properties of covariate-adaptive randomization",
+    "authors": "Yanqing Hu, Feifang Hu",
+    "journal": "The Annals of Statistics (2012)",
+    "url": "https://doi.org/10.1214/12-AOS983",
+    "summary": "Develops a covariate-adaptive randomization scheme that jointly controls multiple forms of imbalance. Establishes positive recurrence of the within-stratum imbalance Markov chain under stated conditions and evaluates allocation balance through simulations.",
+    "area": "Clinical trial design",
+    "year": 2012,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical trial design and analysis"
+  },
+  {
     "id": "61",
     "title": "On Sample Size Calculation for Comparing Survival Curves under General Hypothesis Testing",
     "authors": "Sin-Ho Jung, Shein-Chung Chow",
@@ -471,6 +609,37 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Missing-data methods"
   },
   {
+    "id": "144",
+    "title": "Statistical controversies in clinical research: scientific and ethical problems with adaptive randomization in comparative clinical trials",
+    "authors": "P. Thall, P. Fox, J. Wathen",
+    "journal": "Annals of Oncology (2015)",
+    "url": "https://doi.org/10.1093/annonc/mdv238",
+    "summary": "Uses simulations to compare Bayesian outcome-adaptive randomization with equal randomization in group-sequential trials. Examines allocation to inferior treatment, estimation bias, power and sensitivity to secular changes in patient prognosis, questioning the claimed ethical advantage of outcome-adaptive allocation.",
+    "area": "Clinical trial design",
+    "year": 2015,
+    "topics": [],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical trial design and analysis"
+  },
+  {
+    "id": "155",
+    "title": "The pursuit of balance: An overview of covariate-adaptive randomization techniques in clinical trials",
+    "authors": "Yunzhi Lin, Ming Zhu, Zheng Su",
+    "journal": "Contemporary Clinical Trials (2015)",
+    "url": "https://doi.org/10.1016/j.cct.2015.07.011",
+    "summary": "Reviews block randomization, stratified randomization, minimization and dynamic hierarchical randomization for balancing prognostic baseline covariates. Discusses practical implementation and the use of these methods in recent clinical trials.",
+    "area": "Clinical trial design",
+    "year": 2015,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical trial design and analysis"
+  },
+  {
     "id": "57",
     "title": "Defining the noninferiority margin and analysing noninferiority: An overview",
     "authors": "Turki A. Althunian, Anthonius de Boer, Rolf H. H. Groenwold, Olaf H. Klungel",
@@ -489,6 +658,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Noninferiority and equivalence trials"
   },
   {
+    "id": "197",
+    "title": "Designing therapeutic cancer vaccine trials with delayed treatment effect",
+    "authors": "Zhenzhen Xu, Boguang Zhen, Yongsoek Park, Bin Zhu",
+    "journal": "Statistics in Medicine (2017)",
+    "url": "https://doi.org/10.1002/sim.7157",
+    "summary": "Develops two sample-size and power approaches based on piecewise weighted log-rank tests for delayed effects in therapeutic cancer vaccine trials. Incorporates delayed survival-curve separation into design and evaluates sample-size savings through theory and empirical studies.",
+    "area": "Clinical trial design",
+    "year": 2017,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
     "id": "62",
     "title": "Sample size adjustment designs with time-to-event outcomes: A caution",
     "authors": "Boris Freidlin, Edward L. Korn",
@@ -505,6 +692,24 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Sample size and power",
     "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
+    "id": "145",
+    "title": "Kernel-Based Adaptive Randomization Toward Balance in Continuous and Discrete Covariates",
+    "authors": "Fei Jiang, Yanyuan Ma, Guosheng Yin",
+    "journal": "Statistica Sinica (2018)",
+    "url": "https://doi.org/10.5705/ss.202016.0538",
+    "summary": "Proposes a similarity-weighted, covariate-adaptive biased-coin design to balance prognostic factors across treatment arms. Kernel methods handle continuous and discrete covariates without categorizing continuous variables; theoretical properties, simulations and a data example evaluate performance.",
+    "area": "Clinical trial design",
+    "year": 2018,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical trial design and analysis"
   },
   {
     "id": "58",
@@ -599,12 +804,136 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Sample size and power for survival trials"
   },
   {
+    "id": "193",
+    "title": "Delayed treatment effects, treatment switching and heterogeneous patient populations: How to design and analyze RCTs in oncology",
+    "authors": "Robin Ristl, Nicolás M. Ballarini, Heiko Götte, Armin Schüler, Martin Posch, Franz König",
+    "journal": "Pharmaceutical Statistics (2021)",
+    "url": "https://doi.org/10.1002/pst.2062",
+    "summary": "Models delayed effects, treatment switching, and heterogeneous subgroups using mixtures of piecewise exponential survival distributions. Compares log-rank, weighted log-rank, and maximum tests under nonproportional hazards and provides software for simulation-based trial planning.",
+    "area": "Clinical trial design",
+    "year": 2021,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
+    "id": "148",
+    "title": "Improving precision and power in randomized trials for COVID-19 treatments using covariate adjustment, for binary, ordinal, and time-to-event outcomes",
+    "authors": "David Benkeser, Iván Díaz, Alex Luedtke, Jodi Segal, Daniel Scharfstein, Michael Rosenblum",
+    "journal": "Biometrics (2021)",
+    "url": "https://doi.org/10.1111/biom.13377",
+    "summary": "Evaluates baseline covariate adjustment for binary, ordinal and survival endpoints in simulated COVID-19 treatment trials based on clinical data. Reports precision gains corresponding to 4–18% sample-size reductions in the studied settings and provides software and practical recommendations. Published online in 2020; assigned to a 2021 journal issue.",
+    "area": "Clinical trial design",
+    "year": 2021,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "151",
+    "title": "Propensity score weighting for covariate adjustment in randomized clinical trials",
+    "authors": "Shuxi Zeng, Fan Li, Rui Wang, Fan Li",
+    "journal": "Statistics in Medicine (2021)",
+    "url": "https://doi.org/10.1002/sim.8805",
+    "summary": "Advocates overlap weighting to adjust for chance baseline imbalance in randomized trials. Logistic propensity-score estimation yields exact balance in included covariate means; theory, simulations and the BestAIR trial assess precision and finite-sample performance. Implemented in PSweight. A 2024 correction is available at https://doi.org/10.1002/sim.10080.",
+    "area": "Clinical trial design",
+    "year": 2021,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical trial design and analysis"
+  },
+  {
+    "id": "158",
+    "title": "Testing for treatment effect in covariate-adaptive randomized trials with generalized linear models and omitted covariates",
+    "authors": "Yang Li, Wei Ma, Yichen Qin, Feifang Hu",
+    "journal": "Statistical Methods in Medical Research (2021)",
+    "url": "https://doi.org/10.1177/09622802211008206",
+    "summary": "Studies unadjusted treatment-effect tests in generalized linear models when covariate-adaptive randomization uses covariates omitted from analysis. Characterizes conservative, valid and anti-conservative behavior and proposes an adjustment to achieve the nominal type I error rate.",
+    "area": "Clinical trial design",
+    "year": 2021,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
+    "id": "157",
+    "title": "Planning a method for covariate adjustment in individually randomised trials: a practical guide",
+    "authors": "Tim P. Morris, A. Sarah Walker, Elizabeth J. Williamson, Ian R. White",
+    "journal": "Trials (2022)",
+    "url": "https://doi.org/10.1186/s13063-022-06097-z",
+    "summary": "Compares direct adjustment, standardisation and inverse-probability-of-treatment weighting when planning trial analyses. Discusses estimand choice, model misspecification, convergence, small-sample standard errors and missing data, illustrated through the GetTested trial.",
+    "area": "Clinical trial design",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Missing data",
+        "chinese": "缺失資料；未觀測共變數；不完整觀測"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Missing covariates",
+    "primaryCategory": "Missing-data methods"
+  },
+  {
     "id": "75",
     "title": "A comparison of covariate adjustment approaches under model misspecification in individually randomized trials",
     "authors": "Mia S. Tackney, Tim Morris, Ian White, Clemence Leyrat, Karla Diaz-Ordaz, Elizabeth Williamson",
     "journal": "Trials (2023)",
     "url": "https://doi.org/10.1186/s13063-022-06967-6",
     "summary": "Compares ANCOVA, G-computation, IPTW, AIPTW and TMLE under model misspecification. Simulations examine small-sample bias and standard error estimation when treatment interacts with baseline covariates.",
+    "area": "Clinical trial design",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Clinical trial design and analysis"
+  },
+  {
+    "id": "147",
+    "title": "Model-Robust Inference for Clinical Trials that Improve Precision by Stratified Randomization and Covariate Adjustment",
+    "authors": "Bingkai Wang, Ryoko Susukida, Ramin Mojtabai, Masoumeh Amin-Esmaeili, Michael Rosenblum",
+    "journal": "Journal of the American Statistical Association (2023)",
+    "url": "https://doi.org/10.1080/01621459.2021.1981338",
+    "summary": "Studies inference that combines stratified randomization with baseline covariate adjustment to improve precision. Develops model-robust methods and variance estimation to support valid treatment-effect inference while exploiting information from trial design and prognostic covariates. Published online in 2021; assigned to a 2023 journal issue.",
     "area": "Clinical trial design",
     "year": 2023,
     "topics": [
@@ -705,6 +1034,46 @@ window.PAPER_CATALOG = [
     "primaryCategory": "In silico trials and systems pharmacology"
   },
   {
+    "id": "160",
+    "title": "Nonparametric incidence estimation and bootstrap bandwidth selection in mixture cure models",
+    "authors": "Ana López-Cheda, Ricardo Cao, M. Amalia Jácome, Ingrid Van Keilegom",
+    "journal": "Computational Statistics & Data Analysis (2017)",
+    "url": "https://doi.org/10.1016/j.csda.2016.08.002",
+    "summary": "Develops fully nonparametric incidence and latency estimators based on the Beran conditional survival estimator. Establishes local maximum likelihood properties and an i.i.d. representation, and proposes bootstrap bandwidth selection. Illustrated with colorectal cancer data.",
+    "area": "Ingrid Van Keilegom and collaborators",
+    "year": 2017,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Ingrid Van Keilegom and collaborators"
+  },
+  {
+    "id": "163",
+    "title": "Nonparametric estimation of conditional cure models for heavy-tailed distributions and under insufficient follow-up",
+    "authors": "Mikael Escobar-Bach, Ingrid Van Keilegom",
+    "journal": "Computational Statistics & Data Analysis (2023)",
+    "url": "https://doi.org/10.1016/j.csda.2023.107728",
+    "summary": "Proposes nonparametric estimators of conditional cure rates and survival functions under insufficient follow-up. Uses extreme value extrapolation for heavy-tailed distributions and establishes asymptotic normality, with simulation and real-data illustrations.",
+    "area": "Ingrid Van Keilegom and collaborators",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Ingrid Van Keilegom and collaborators"
+  },
+  {
     "id": "34",
     "title": "Deep Kernel Learning",
     "authors": "Andrew Gordon Wilson, Zhiting Hu, Ruslan Salakhutdinov, Eric P. Xing",
@@ -752,6 +1121,19 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Restricted mean survival time",
     "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
+    "id": "175",
+    "title": "Surrogate Assisted Semi-supervised Inference for High Dimensional Risk Prediction",
+    "authors": "Jue Hou, Zijian Guo, Tianxi Cai",
+    "journal": "Journal of Machine Learning Research (2023)",
+    "url": "https://jmlr.org/papers/v24/21-1075.html",
+    "summary": "Combines a small labeled sample with extensive unlabeled EHR data using outcome surrogates and high-dimensional predictors. Sparse outcome imputation and one-step bias correction enable risk prediction intervals under misspecified imputation and prediction models. Applied to genetic risk prediction for type 2 diabetes.",
+    "area": "Machine learning",
+    "year": 2023,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Machine learning"
   },
   {
     "id": "67",
@@ -1160,6 +1542,68 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Recurrent events and HF-ACTION"
   },
   {
+    "id": "165",
+    "title": "Influence Functions for Censored Data",
+    "authors": "Nancy Reid",
+    "journal": "The Annals of Statistics (1981)",
+    "url": "https://doi.org/10.1214/aos/1176345334",
+    "summary": "Derives the influence function of the Kaplan–Meier estimator and a chain rule for functionals of the survival distribution. Uses influence functions to obtain asymptotic variances and assess robustness, extending M- and L-estimation to censored data.",
+    "area": "Semiparametric inference",
+    "year": 1981,
+    "topics": [
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "184",
+    "title": "Asymptotic Optimality of the Product Limit Estimator",
+    "authors": "Jon A. Wellner",
+    "journal": "The Annals of Statistics (1982)",
+    "url": "https://doi.org/10.1214/aos/1176345800",
+    "summary": "Establishes asymptotic optimality of the Kaplan–Meier product-limit estimator under random censoring. Proves a Hájek–Beran representation theorem for regular estimators and an asymptotic minimax result for a broad class of loss functions.",
+    "area": "Semiparametric inference",
+    "year": 1982,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "178",
+    "title": "Non- and Semi-Parametric Maximum Likelihood Estimators and the von Mises Method (Part 1) [with Discussion and Reply]",
+    "authors": "Richard D. Gill; discussion by Jon A. Wellner and Jens Præstgaard",
+    "journal": "Scandinavian Journal of Statistics (1989)",
+    "url": "https://www.jstor.org/stable/4616127",
+    "summary": "Develops the von Mises approach to nonparametric and semiparametric maximum likelihood estimation using compact differentiation and infinite-dimensional score equations. Provides a framework for studying differentiability and large-sample behavior of estimators; includes discussion and reply.",
+    "area": "Semiparametric inference",
+    "year": 1989,
+    "topics": [
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Semiparametric methods"
+  },
+  {
     "id": "8",
     "title": "An Efficient Semiparametric Estimator for Binary Response Models",
     "authors": "Roger W. Klein, Richard H. Spady",
@@ -1535,6 +1979,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Strawderman's papers"
   },
   {
+    "id": "177",
+    "title": "On the role of Volterra integral equations in self-consistent, product-limit, inverse probability of censoring weighted, and redistribution-to-the-right estimators for the survival function",
+    "authors": "Robert L. Strawderman, Benjamin R. Baer",
+    "journal": "Lifetime Data Analysis (2024)",
+    "url": "https://doi.org/10.1007/s10985-024-09623-0",
+    "summary": "Uses Volterra integral equations to connect self-consistency, product-limit, IPCW, and redistribution-to-the-right representations of survival estimators, allowing tied observations. Published revision of the 2023 preprint entitled On the solutions to Efron’s self-consistency equation.",
+    "area": "Strawderman's papers",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Strawderman's papers"
+  },
+  {
     "id": "99",
     "title": "On Causal Inference for the Survivor Function",
     "authors": "Benjamin R. Baer, Ashkan Ertefaie, Robert L. Strawderman",
@@ -1551,6 +2013,24 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Other / not yet classified",
     "primaryCategory": "Strawderman's papers"
+  },
+  {
+    "id": "181",
+    "title": "The Two Sample Problem with Censored Data",
+    "authors": "Bradley Efron",
+    "journal": "Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability (1967)",
+    "url": "https://digicoll.lib.berkeley.edu/record/113167",
+    "summary": "Studies comparison of two survival distributions under censoring and develops a censored-data two-sample test. Introduces foundational redistribution-to-the-right and self-consistency arguments connected with product-limit survival estimation.",
+    "area": "Statistical methodology",
+    "year": 1967,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
   },
   {
     "id": "96",
@@ -1605,6 +2085,24 @@ window.PAPER_CATALOG = [
     "summary": "Uses mixture models to distinguish long-term survivors from susceptible individuals in survival data.",
     "area": "Statistical methodology",
     "year": 1982,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical methodology"
+  },
+  {
+    "id": "172",
+    "title": "Large Sample Behaviour of the Product-Limit Estimator on the Whole Line",
+    "authors": "Richard Gill",
+    "journal": "The Annals of Statistics (1983)",
+    "url": "https://doi.org/10.1214/aos/1176346055",
+    "summary": "Establishes weak convergence results for the product-limit estimator over the whole time axis using stochastic calculus and empirical-process bounds. Applies the results to confidence bands, mean lifetime estimation, and q-function theory.",
+    "area": "Statistical methodology",
+    "year": 1983,
     "topics": [
       {
         "english": "Survival analysis",
@@ -1671,6 +2169,42 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Log-rank tests and weighting"
   },
   {
+    "id": "173",
+    "title": "Mixture Models in Survival Analysis: Are They Worth the Risk?",
+    "authors": "Vernon T. Farewell",
+    "journal": "The Canadian Journal of Statistics (1986)",
+    "url": "https://doi.org/10.2307/3314804",
+    "summary": "Examines the use of survival mixture models that distinguish susceptible individuals from those at much lower risk, including cured fractions in clinical trials. Advocates the likelihood function as an informative tool for inference.",
+    "area": "Statistical methodology",
+    "year": 1986,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Statistical methodology"
+  },
+  {
+    "id": "179",
+    "title": "The product-limit estimator and the bootstrap: Some asymptotic representations",
+    "authors": "Shaw-Hwa Lo, Kesar Singh",
+    "journal": "Probability Theory and Related Fields (1986)",
+    "url": "https://doi.org/10.1007/BF01000216",
+    "summary": "Represents the product-limit estimator and its quantile process as i.i.d. mean processes with an almost-sure remainder bound. Establishes corresponding bootstrap representations to clarify bootstrap behavior for right-censored data.",
+    "area": "Statistical methodology",
+    "year": 1986,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
     "id": "28",
     "title": "Non-Parametric Regression with Censored Survival Time Data",
     "authors": "Dorota M. Dabrowska",
@@ -1695,6 +2229,24 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Censored event-time data",
     "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "174",
+    "title": "A note on the asymptotic properties of the product-limit estimator on the whole line",
+    "authors": "Zhiliang Ying",
+    "journal": "Statistics & Probability Letters (1989)",
+    "url": "https://doi.org/10.1016/0167-7152(89)90113-2",
+    "summary": "Extends Gill (1983) by showing that a Donsker-type weak convergence theorem for the Kaplan–Meier estimator holds over the entire interval, without restricting the process to the last observed time. Provides a full extension of the empirical-distribution result to censored models.",
+    "area": "Statistical methodology",
+    "year": 1989,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
   },
   {
     "id": "97",
@@ -1775,6 +2327,50 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Current-status data methods"
   },
   {
+    "id": "169",
+    "title": "Estimating the proportion of immunes in a censored sample",
+    "authors": "R. A. Maller, S. Zhou",
+    "journal": "Biometrika (1992)",
+    "url": "https://doi.org/10.1093/biomet/79.4.731",
+    "summary": "Estimates the immune or cured proportion from the terminal level of the Kaplan–Meier survival estimator. Establishes consistency and asymptotic normality under censoring conditions, examines finite-sample performance, and proposes a nonparametric diagnostic for the assumptions.",
+    "area": "Statistical methodology",
+    "year": 1992,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "170",
+    "title": "Nonparametric Estimation and Testing in a Cure Model",
+    "authors": "Eugene M. Laska, Morris J. Meisner",
+    "journal": "Biometrics (1992)",
+    "url": "https://doi.org/10.2307/2532714",
+    "summary": "Develops nonparametric generalized maximum likelihood product-limit estimates and confidence intervals for a cure model under random censoring. Proposes one-, two-, and K-sample likelihood ratio tests for cure rates and compares two-sample power with alternative tests.",
+    "area": "Statistical methodology",
+    "year": 1992,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
     "id": "6",
     "title": "The Analysis of Current Status Data on Point Processes",
     "authors": "Jianguo Sun, John D. Kalbfleisch",
@@ -1795,6 +2391,24 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Current status data",
     "primaryCategory": "Current-status data methods"
+  },
+  {
+    "id": "182",
+    "title": "A modification of the redistribution to the right algorithm using disease markers",
+    "authors": "Hina Mehta Malani",
+    "journal": "Biometrika (1995)",
+    "url": "https://doi.org/10.1093/biomet/82.3.515",
+    "summary": "Modifies the redistribution-to-the-right algorithm using time-dependent disease markers to recover information from censored observations. Examines potential bias reduction under informative censoring and efficiency gains under noninformative censoring.",
+    "area": "Statistical methodology",
+    "year": 1995,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
   },
   {
     "id": "9",
@@ -2125,6 +2739,28 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Current-status data methods"
   },
   {
+    "id": "171",
+    "title": "A New Bayesian Model for Survival Data with a Surviving Fraction",
+    "authors": "Ming-Hui Chen, Joseph G. Ibrahim, Debajyoti Sinha",
+    "journal": "Journal of the American Statistical Association (1999)",
+    "url": "https://doi.org/10.1080/01621459.1999.10474196",
+    "summary": "Proposes a Bayesian non-mixture cure model for right-censored survival data with a proportional hazards structure. Studies its relationship to mixture cure models, prior elicitation, and posterior properties; illustrated with melanoma clinical trial data.",
+    "area": "Statistical methodology",
+    "year": 1999,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
     "id": "20",
     "title": "A nonparametric test for current status data with unequal censoring",
     "authors": "Jianguo Sun",
@@ -2285,6 +2921,80 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Current-status data methods"
   },
   {
+    "id": "167",
+    "title": "Identifiability of cure models",
+    "authors": "Chin-Shang Li, Jeremy M. G. Taylor, Judy P. Sy",
+    "journal": "Statistics & Probability Letters (2001)",
+    "url": "https://doi.org/10.1016/S0167-7152(01)00105-5",
+    "summary": "Studies identifiability of standard mixture cure models and non-mixture proportional hazards models with long-term survivors. Establishes identifiability results under specified assumptions and identifies an exceptional mixture setting involving covariate-independent latency and unrestricted incidence.",
+    "area": "Statistical methodology",
+    "year": 2001,
+    "topics": [
+      {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Cox proportional hazards",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "180",
+    "title": "The Kaplan–Meier Estimator as an Inverse-Probability-of-Censoring Weighted Average",
+    "authors": "Glen A. Satten, Somnath Datta",
+    "journal": "The American Statistician (2001)",
+    "url": "https://doi.org/10.1198/000313001317098185",
+    "summary": "Gives two demonstrations that the Kaplan–Meier estimator has an inverse-probability-of-censoring weighted representation. One uses the censoring Kaplan–Meier estimator; the other jointly estimates failure and censoring distributions through coupled weighted sums.",
+    "area": "Statistical methodology",
+    "year": 2001,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "168",
+    "title": "Locally Efficient Estimation of a Multivariate Survival Function in Longitudinal Studies",
+    "authors": "Mark J. van der Laan, Alan E. Hubbard, James M. Robins",
+    "journal": "Journal of the American Statistical Association (2002)",
+    "url": "https://doi.org/10.1198/016214502760047023",
+    "summary": "Develops IPCW and locally efficient one-step estimators of multivariate survival functions and gap-time distributions under common right censoring. Incorporates time-dependent covariates under coarsening at random; the one-step estimator is doubly robust and locally efficient. Includes simulations and a burn-patient application.",
+    "area": "Statistical methodology",
+    "year": 2002,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
     "id": "94",
     "title": "Marginal regression models for recurrent and terminal events",
     "authors": "Debashis Ghosh, D. Y. Lin",
@@ -2325,6 +3035,36 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Statistical methodology"
   },
   {
+    "id": "166",
+    "title": "On semiparametric transformation cure models",
+    "authors": "Wenbin Lu, Zhiliang Ying",
+    "journal": "Biometrika (2004)",
+    "url": "https://doi.org/10.1093/biomet/91.2.331",
+    "summary": "Combines logistic incidence regression with semiparametric transformation models for uncured event times, including proportional hazards and proportional odds cure models. Develops generalized estimating equations, asymptotic normality, and plug-in variance estimation; illustrated with breast cancer data.",
+    "area": "Statistical methodology",
+    "year": 2004,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
     "id": "70",
     "title": "Adjusted Kaplan–Meier estimator and log-rank test with inverse probability of treatment weighting for survival data",
     "authors": "Jun Xie, Chaofeng Liu",
@@ -2345,6 +3085,28 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Log-rank tests and weighting",
     "primaryCategory": "Log-rank tests and weighting"
+  },
+  {
+    "id": "183",
+    "title": "A Mass Redistribution Algorithm for Right Censored and Left Truncated Time to Event Data",
+    "authors": "Xu Zhang, Mei-Jie Zhang, Jason Fine",
+    "journal": "Journal of Statistical Planning and Inference (2009)",
+    "url": "https://doi.org/10.1016/j.jspi.2009.03.007",
+    "summary": "Develops mass redistribution for right-censored and left-truncated event times, yielding product-limit survival estimation. Applies the construction to competing-risk subdistribution hazards and proves equivalence of the resulting cumulative incidence estimator to the left-truncated Aalen–Johansen estimator.",
+    "area": "Statistical methodology",
+    "year": 2009,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
   },
   {
     "id": "41",
@@ -2414,6 +3176,32 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "154",
+    "title": "Assessing the prediction accuracy of cure in the Cox proportional hazards cure model: an application to breast cancer data",
+    "authors": "Junichi Asano, Akihiro Hirakawa, Chikuma Hamada",
+    "journal": "Pharmaceutical Statistics (2014)",
+    "url": "https://doi.org/10.1002/pst.1630",
+    "summary": "Assesses discrimination of predicted cure probabilities using imputation-based ROC area measures when censoring prevents direct evaluation of cure status. Develops bias correction, studies finite-sample properties through simulations and applies the methods to breast cancer data.",
+    "area": "Statistical methodology",
+    "year": 2014,
+    "topics": [
+      {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Cox proportional hazards",
     "primaryCategory": "Regression models for survival data"
   },
   {
@@ -2487,6 +3275,50 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Regression models for survival data"
   },
   {
+    "id": "188",
+    "title": "Long-term overall survival and prognostic score predicting survival: the IMPACT study in precision medicine",
+    "authors": "Apostolia-Maria Tsimberidou, David S. Hong, Jennifer J. Wheler, Gerald S. Falchook, Filip Janku, Aung Naing, Siqing Fu, Sarina Piha-Paul, Carrie Cartwright, Russell R. Broaddus, Graciela M. Nogueras Gonzalez, Patrick Hwu, Razelle Kurzrock",
+    "journal": "Journal of Hematology & Oncology (2019)",
+    "url": "https://doi.org/10.1186/s13045-019-0835-1",
+    "summary": "Reports long-term outcomes from the IMPACT precision oncology program in advanced cancer. Compares genomically matched and unmatched therapy in 1,307 treated patients; matched therapy was associated with longer overall survival. Develops a five-factor prognostic score using clinical and molecular features.",
+    "area": "Statistical methodology",
+    "year": 2019,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical methodology"
+  },
+  {
+    "id": "196",
+    "title": "Using the Restricted Mean Survival Time Difference as an Alternative to the Hazard Ratio for Analyzing Clinical Cardiovascular Studies",
+    "authors": "Zachary R. McCaw, Guosheng Yin, Lee-Jen Wei",
+    "journal": "Circulation (2019)",
+    "url": "https://doi.org/10.1161/CIRCULATIONAHA.119.040680",
+    "summary": "Uses cardiovascular trial examples to explain RMST differences as absolute, clinically interpretable alternatives to hazard ratios. Discusses proportional hazards limitations, statistical efficiency, and the need to choose a clinically meaningful restriction time.",
+    "area": "Statistical methodology",
+    "year": 2019,
+    "topics": [
+      {
+        "english": "Restricted mean survival time",
+        "chinese": "限制平均存活時間；限制平均失去時間"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Restricted mean survival time",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
     "id": "44",
     "title": "How to Quantify and Interpret Treatment Effects in Comparative Clinical Studies of COVID-19",
     "authors": "Zachary R McCaw, Lu Tian, Jason L Vassy, Christine Seel Ritchie, Chien-Chang Lee, Dae Hyun Kim, and Lee-Jen Wei",
@@ -2503,6 +3335,84 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Treatment-effect estimation",
     "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
+    "id": "186",
+    "title": "Longer-term (≥ 2 years) survival in patients with glioblastoma in population-based studies pre- and post-2005: a systematic review and meta-analysis",
+    "authors": "Michael T. C. Poon, Cathie L. M. Sudlow, Jonine D. Figueroa, Paul M. Brennan",
+    "journal": "Scientific Reports (2020)",
+    "url": "https://doi.org/10.1038/s41598-020-68011-4",
+    "summary": "Systematic review and random-effects meta-analysis of population-based glioblastoma survival before and after 2005. Pooled 2-year survival rose from 9% to 18% and 3-year survival from 4% to 11%; 5-year survival showed no apparent improvement.",
+    "area": "Statistical methodology",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical methodology"
+  },
+  {
+    "id": "156",
+    "title": "Robust tests for treatment effect in survival analysis under covariate-adaptive randomization",
+    "authors": "Ting Ye, Jun Shao",
+    "journal": "Journal of the Royal Statistical Society: Series B (Statistical Methodology) (2020)",
+    "url": "https://doi.org/10.1111/rssb.12392",
+    "summary": "Derives asymptotic distributions of partial-likelihood score tests under covariate-adaptive randomization and model misspecification. Shows why conventional robust score and unstratified log-rank tests can be conservative, and proposes modified variance estimation for valid, model-robust inference.",
+    "area": "Statistical methodology",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
+    "id": "185",
+    "title": "Semiparametric transformation model for competing risks data with cure fraction",
+    "authors": "Sudheesh K. Kattumannil, Sreedevi E. P., Sankaran P. G.",
+    "journal": "arXiv preprint (2020; revised 2022)",
+    "url": "https://arxiv.org/abs/2007.02305v3",
+    "summary": "Models covariate effects on cause-specific cumulative incidence through linear transformation models, jointly estimating overall survival and cure fraction. Develops counting-process estimating equations and martingale-based asymptotic theory. Version 3 revised 27 April 2022; formal journal publication was not verified.",
+    "area": "Statistical methodology",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Competing risks",
+        "chinese": "競爭風險；次分布風險；多事件結局"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Competing risks",
+    "primaryCategory": "Competing risks"
   },
   {
     "id": "27",
@@ -2525,6 +3435,58 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Clinical trials",
     "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "199",
+    "title": "A weighted log-rank test and associated effect estimator for cancer trials with delayed treatment effect",
+    "authors": "Chang Yu, Xiang Huang, Hui Nian, Philip He",
+    "journal": "Pharmaceutical Statistics (2021)",
+    "url": "https://doi.org/10.1002/pst.2092",
+    "summary": "Proposes weighted log-rank tests motivated by time-varying hazard ratios for delayed treatment effects. Uses numerical evaluation of the Schoenfeld approximation for power and sample-size calculations and links the test to weighted Cox estimation of an average hazard ratio. Includes simulations and two immunotherapy trial applications.",
+    "area": "Statistical methodology",
+    "year": 2021,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
+    "id": "198",
+    "title": "Non-proportional hazards in immuno-oncology: Is an old perspective needed?",
+    "authors": "Dominic Magirr",
+    "journal": "Pharmaceutical Statistics (2021)",
+    "url": "https://doi.org/10.1002/pst.2091",
+    "summary": "Revisits nonparametric survival comparisons from a permutation-test perspective rather than relying solely on observed-minus-expected counting-process arguments. Discusses interpretation and false-positive control under nonproportional hazards, and efficiency gains when delayed immunotherapy effects are anticipated.",
+    "area": "Statistical methodology",
+    "year": 2021,
+    "topics": [
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Nonproportional hazards",
+    "primaryCategory": "Nonproportional hazards"
   },
   {
     "id": "31",
@@ -2649,6 +3611,40 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Competing risks"
   },
   {
+    "id": "187",
+    "title": "Nonproportional hazards model with a frailty term for modeling subgroups with evidence of long-term survivors: Application to a lung cancer dataset",
+    "authors": "Amanda B. Gazon, Eder A. Milani, Alex L. Mota, Francisco Louzada, Vera L. D. Tomazella, Vinicius F. Calsavara",
+    "journal": "Biometrical Journal (2022)",
+    "url": "https://doi.org/10.1002/bimj.202000292",
+    "summary": "Combines a generalized time-dependent logistic survival model with weighted Lindley frailty to accommodate nonproportional hazards, unobserved heterogeneity, and long-term survivors in subgroups. Uses maximum likelihood estimation, simulation, and a lung cancer application in São Paulo, Brazil.",
+    "area": "Statistical methodology",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Cox proportional hazards",
+    "primaryCategory": "Nonproportional hazards"
+  },
+  {
     "id": "46",
     "title": "Quantifying Treatment Effects in Trials with Multiple Event-Time Outcomes",
     "authors": "Brian Lee Claggett, Zachary R McCaw, Lu Tian, John J V McMurray, Pardeep S Jhund, Hajime Uno, Marc A Pfeffer, Scott D Solomon, and Lee-Jen Wei",
@@ -2668,6 +3664,162 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Restricted mean survival time",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
+    "id": "195",
+    "title": "Breaking Free from the Hazard Ratio: Embracing the Restricted Mean Survival Time in Clinical Trials",
+    "authors": "Larry Han",
+    "journal": "NEJM Evidence (2023)",
+    "url": "https://doi.org/10.1056/EVIDe2300142",
+    "summary": "Editorial discussing limitations in interpreting hazard ratios and the use of restricted mean survival time to communicate treatment benefit in clinical trials. Highlights the importance of clinically interpretable summaries when proportional hazards assumptions are doubtful.",
+    "area": "Statistical methodology",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Restricted mean survival time",
+        "chinese": "限制平均存活時間；限制平均失去時間"
+      },
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Restricted mean survival time",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
+    "id": "189",
+    "title": "Censored extreme value estimation",
+    "authors": "Martin Bladt, Igor Rodionov",
+    "journal": "arXiv preprint (2023; revised 2025)",
+    "url": "https://arxiv.org/abs/2312.10499v5",
+    "summary": "Develops extreme Kaplan–Meier integrals based on normalized upper order statistics for tail inference under random censoring. Establishes asymptotic distributional results and real-valued extreme value index estimators, with simulations and a brain cancer application. Version 5 revised 16 February 2025; author website still lists this as a preprint.",
+    "area": "Statistical methodology",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "164",
+    "title": "Comments on: Nonparametric estimation in mixture cure models with covariates",
+    "authors": "César Sánchez-Sellero, Wenceslao González-Manteiga",
+    "journal": "TEST (2023)",
+    "url": "https://doi.org/10.1007/s11749-023-00862-1",
+    "summary": "Discussion of López-Cheda, Peng and Jácome (2023). Examines instability and tail bias in nonparametric cure estimation, risk-set adjustment for latency estimation, and consistency concerns for a simplified estimator. Suggests bias correction and quantile-based assessment.",
+    "area": "Statistical methodology",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "161",
+    "title": "Nonparametric estimation in mixture cure models with covariates",
+    "authors": "Ana López-Cheda, Yingwei Peng, María Amalia Jácome",
+    "journal": "TEST (2023)",
+    "url": "https://doi.org/10.1007/s11749-022-00840-z",
+    "summary": "Reviews nonparametric mixture cure estimation and proposes an EM-based estimator allowing incidence and latency to depend on different covariates. Establishes strong consistency, evaluates finite-sample performance, and illustrates the methods with bank bankruptcy data.",
+    "area": "Statistical methodology",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "153",
+    "title": "On the integration of decision trees with mixture cure model",
+    "authors": "Wisdom Aselisewine, Suvra Pal",
+    "journal": "Statistics in Medicine (2023)",
+    "url": "https://doi.org/10.1002/sim.9850",
+    "summary": "Uses a decision-tree classifier for the incidence component of a mixture cure model while retaining proportional hazards for uncured survival. Fits the model using an EM algorithm, evaluates nonlinear covariate effects and predictive performance, and illustrates the method with leukemia data.",
+    "area": "Statistical methodology",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "194",
+    "title": "Treatment effect measures under nonproportional hazards",
+    "authors": "Steven Snapinn, Qi Jiang, Chunlei Ke",
+    "journal": "Pharmaceutical Statistics (2023)",
+    "url": "https://doi.org/10.1002/pst.2267",
+    "summary": "Critically compares treatment effect summaries under nonproportional hazards. Discusses survival probability and RMST differences as distinct dimensions of benefit, and proposes generalized hazard differences and their inverse as interpretable summary measures.",
+    "area": "Statistical methodology",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Nonproportional hazards",
     "primaryCategory": "Treatment effects in survival studies"
   },
   {
@@ -2695,6 +3847,32 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Nonproportional hazards",
     "primaryCategory": "Nonproportional hazards"
+  },
+  {
+    "id": "152",
+    "title": "A two-sample comparison of mean survival times of uncured subpopulations",
+    "authors": "Dennis Dobler, Eni Musta",
+    "journal": "Electronic Journal of Statistics (2024)",
+    "url": "https://doi.org/10.1214/24-EJS2249",
+    "summary": "Compares mean survival among uncured subpopulations separately from cure fractions. Develops nonparametric estimation with permutation and asymptotic tests, then extends inference to covariate adjustment through a logistic-Cox mixture cure model. Applications use breast cancer and leukemia data. Supersedes the photographed 2023 Part I preprint.",
+    "area": "Statistical methodology",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
   },
   {
     "id": "71",
@@ -2745,6 +3923,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Regression models for survival data"
   },
   {
+    "id": "162",
+    "title": "Mixture cure model methodology in survival analysis: Some recent results for the one-sample case",
+    "authors": "Ross Maller, Sidney Resnick, Soudabeh Shemehsavar, Muzhi Zhao",
+    "journal": "Statistics Surveys (2024)",
+    "url": "https://doi.org/10.1214/24-SS147",
+    "summary": "Surveys one-sample mixture cure methodology, including tests for long-term survivors, cure probability estimation, and sufficient follow-up. Discusses the role of extreme value methods, recent results, and open problems.",
+    "area": "Statistical methodology",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical methodology"
+  },
+  {
     "id": "108",
     "title": "Progression-Free Survival Analysis With a Graphical Estimand Approach in the Phase 2 SAMCO-PRODIGE 54 Trial",
     "authors": "Yi-Cheng Tai, Weijing Wang, Martin T. Wells",
@@ -2761,6 +3957,28 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Other / not yet classified",
     "primaryCategory": "Statistical methodology"
+  },
+  {
+    "id": "191",
+    "title": "Visualizing hypothesis tests in survival analysis under anticipated delayed effects",
+    "authors": "José L. Jiménez, Isobel Barrott, Francesca Gasperoni, Dominic Magirr",
+    "journal": "Pharmaceutical Statistics (2024)",
+    "url": "https://doi.org/10.1002/pst.2393",
+    "summary": "Introduces a graphical approach to compare weighted log-rank tests and RMST-based tests when delayed treatment effects are anticipated. Clarifies how methods emphasize different survival-curve differences, supporting method selection beyond power and type I error comparisons.",
+    "area": "Statistical methodology",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Treatment effects in survival studies"
   },
   {
     "id": "109",
@@ -2783,6 +4001,46 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Clinical trials",
     "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "190",
+    "title": "Assessing delayed treatment benefits of immunotherapy using long-term average hazard: a novel test/estimation approach",
+    "authors": "Miki Horiguchi, Lu Tian, Kenneth L. Kehl, Hajime Uno",
+    "journal": "Lifetime Data Analysis (2025)",
+    "url": "https://doi.org/10.1007/s10985-025-09671-0",
+    "summary": "Introduces survival-weighted long-term average hazard for testing and estimating delayed treatment benefits. Provides nonparametric estimation and between-group differences and ratios with coherent testing and effect estimation. Simulations assess power relative to alternative survival measures.",
+    "area": "Statistical methodology",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical methodology"
+  },
+  {
+    "id": "192",
+    "title": "Censored and extreme losses: Functional convergence and applications to tail goodness-of-fit",
+    "authors": "Martin Bladt, Christoffer Øhlenschlæger",
+    "journal": "Insurance: Mathematics and Economics (2025)",
+    "url": "https://doi.org/10.1016/j.insmatheco.2025.103157",
+    "summary": "Establishes functional convergence of extreme Nelson–Aalen and Kaplan–Meier estimators for censored heavy-tailed losses. Develops tail goodness-of-fit statistics and rules for selecting the number of upper order statistics. Evaluates the methods with simulations and French motor insurance claims.",
+    "area": "Statistical methodology",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
   },
   {
     "id": "107",
