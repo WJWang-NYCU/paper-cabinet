@@ -1053,7 +1053,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Cure models and long-term survival"
+    "primaryCategory": "Ingrid Van Keilegom and collaborators"
   },
   {
     "id": "163",
@@ -1071,7 +1071,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Cure models and long-term survival"
+    "primaryCategory": "Ingrid Van Keilegom and collaborators"
   },
   {
     "id": "34",

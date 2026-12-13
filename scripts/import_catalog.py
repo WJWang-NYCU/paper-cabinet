@@ -183,6 +183,8 @@ def infer_primary_category(paper):
         return "Strawderman's papers"
     if "tsiatis" in paper["authors"].lower():
         return "Tsiatis and collaborators"
+    if "van keilegom" in paper["authors"].lower():
+        return "Ingrid Van Keilegom and collaborators"
     if (
         re.search(r"(?:two|2)[ -]sample", corpus)
         and paper["dataType"] == "Censored event-time data"
