@@ -205,7 +205,7 @@ window.PAPER_CATALOG = [
     "year": 2024,
     "topics": [],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "120",
@@ -1053,7 +1053,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Ingrid Van Keilegom and collaborators"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "163",
@@ -1071,7 +1071,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Ingrid Van Keilegom and collaborators"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "34",
@@ -1305,7 +1305,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "139",
@@ -1323,7 +1323,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Missing covariates",
-    "primaryCategory": "Missing-data methods"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "142",
@@ -1336,7 +1336,7 @@ window.PAPER_CATALOG = [
     "year": 2009,
     "topics": [],
     "dataType": "Clinical trials",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "137",
@@ -1349,7 +1349,7 @@ window.PAPER_CATALOG = [
     "year": 2009,
     "topics": [],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "143",
@@ -1362,7 +1362,7 @@ window.PAPER_CATALOG = [
     "year": 2010,
     "topics": [],
     "dataType": "Clinical trials",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "138",
@@ -1375,7 +1375,7 @@ window.PAPER_CATALOG = [
     "year": 2019,
     "topics": [],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "134",
@@ -1388,7 +1388,7 @@ window.PAPER_CATALOG = [
     "year": 2022,
     "topics": [],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "140",
@@ -1406,7 +1406,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "129",
@@ -1424,7 +1424,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "133",
@@ -1437,7 +1437,7 @@ window.PAPER_CATALOG = [
     "year": 2024,
     "topics": [],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "131",
@@ -1459,7 +1459,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Clinical trials",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "132",
@@ -1472,7 +1472,7 @@ window.PAPER_CATALOG = [
     "year": 2025,
     "topics": [],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "130",
@@ -1490,7 +1490,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "141",
@@ -1508,7 +1508,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "135",
@@ -1526,7 +1526,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "136",
@@ -1539,7 +1539,7 @@ window.PAPER_CATALOG = [
     "year": 2026,
     "topics": [],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Recurrent events and HF-ACTION"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "165",
@@ -1742,7 +1742,7 @@ window.PAPER_CATALOG = [
     "year": 1999,
     "topics": [],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Survival prediction and model assessment"
   },
   {
     "id": "85",
@@ -1755,7 +1755,7 @@ window.PAPER_CATALOG = [
     "year": 2000,
     "topics": [],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Survival prediction and model assessment"
   },
   {
     "id": "83",
@@ -1768,7 +1768,7 @@ window.PAPER_CATALOG = [
     "year": 2006,
     "topics": [],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Survival prediction and model assessment"
   },
   {
     "id": "86",
@@ -1781,7 +1781,7 @@ window.PAPER_CATALOG = [
     "year": 2008,
     "topics": [],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Survival prediction and model assessment"
   },
   {
     "id": "51",
@@ -2074,7 +2074,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "93",
@@ -2346,7 +2346,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "170",
@@ -2590,7 +2590,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "69",
@@ -2758,7 +2758,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Clinical trials",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "20",
@@ -2866,7 +2866,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "19",
@@ -2948,7 +2948,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Cox proportional hazards",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "180",
@@ -3014,7 +3014,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Recurrent-event methods"
   },
   {
     "id": "111",
@@ -3062,7 +3062,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "70",
@@ -3202,7 +3202,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Cox proportional hazards",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "30",
@@ -3530,7 +3530,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Survival prediction and model assessment"
   },
   {
     "id": "125",
@@ -3712,7 +3712,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Censored extremes"
   },
   {
     "id": "164",
@@ -3738,7 +3738,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "161",
@@ -3768,7 +3768,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "153",
@@ -3794,7 +3794,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Regression models for survival data"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "194",
@@ -3938,7 +3938,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
-    "primaryCategory": "Statistical methodology"
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "108",
@@ -4040,7 +4040,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Censored event-time data",
-    "primaryCategory": "Censoring and survival-data methods"
+    "primaryCategory": "Censored extremes"
   },
   {
     "id": "107",

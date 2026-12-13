@@ -186,9 +186,17 @@ def infer_primary_category(paper):
     if (
         re.search(r"(?:two|2)[ -]sample", corpus)
         and paper["dataType"] == "Censored event-time data"
-        and paper["area"] == "Statistical methodology"
+        and paper["area"] in {"Statistical methodology", "Survival analysis"}
     ):
         return "Two-sample inference with censored data"
+    if any(term in corpus for term in ["cure model", "cured subpopulation", "proportion of immunes"]):
+        return "Cure models and long-term survival"
+    if "recurrent event" in corpus:
+        return "Recurrent-event methods"
+    if any(term in corpus for term in ["prognostic classification", "time-dependent roc", "brier score", "random survival forest"]):
+        return "Survival prediction and model assessment"
+    if "censor" in corpus and "extreme" in corpus:
+        return "Censored extremes"
     if topics & {"C-index", "Concordance"}:
         return "Prognostic model evaluation"
     if "Missing data" in topics:
