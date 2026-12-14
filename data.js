@@ -275,6 +275,28 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Treatment effects in survival studies"
   },
   {
+    "id": "222",
+    "title": "Lasso-adjusted treatment effect estimation under covariate-adaptive randomization",
+    "authors": "Hanzhong Liu, Fuyi Tu, Wei Ma",
+    "journal": "Biometrika (2023)",
+    "url": "https://doi.org/10.1093/biomet/asac036",
+    "summary": "Develops regression adjustment theory for treatment effects under covariate-adaptive randomization, allowing model misspecification and many baseline covariates. Studies two lasso-adjusted estimators with class-specific optimality and proposes consistent nonparametric variance estimators applicable across randomization methods.",
+    "area": "Causal inference",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Treatment-effect estimation",
+    "primaryCategory": "Treatment effects in survival studies"
+  },
+  {
     "id": "150",
     "title": "Optimal Covariate Balancing Conditions in Propensity Score Estimation",
     "authors": "Jianqing Fan, Kosuke Imai, Inbeom Lee, Han Liu, Yang Ning, Xiaolin Yang",
@@ -1154,6 +1176,59 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Ingrid Van Keilegom and collaborators"
   },
   {
+    "id": "220",
+    "title": "Assessing cure status prediction from survival data using receiver operating characteristic curves",
+    "authors": "Maïlis Amico, Ingrid Van Keilegom, Bo Han",
+    "journal": "Biometrika (2021)",
+    "url": "https://doi.org/10.1093/biomet/asaa080",
+    "summary": "Estimates ROC curves for cured versus noncured status when censoring leaves cure status partly unobserved. Uses weighted empirical distributions for sensitivity and specificity, with weights obtained from a mixture cure model. Evaluates classification performance through simulations and breast cancer data.",
+    "area": "Ingrid Van Keilegom and collaborators",
+    "year": 2021,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Ingrid Van Keilegom and collaborators"
+  },
+  {
+    "id": "219",
+    "title": "Estimation of the cure rate for distributions in the Gumbel maximum domain of attraction under insufficient follow-up",
+    "authors": "Mikael Escobar-Bach, Ross Maller, Ingrid Van Keilegom, Muzhi Zhao",
+    "journal": "Biometrika (2022)",
+    "url": "https://doi.org/10.1093/biomet/asaa106",
+    "summary": "Uses extreme value extrapolation to estimate the cure proportion when follow-up is insufficient and susceptible survival lies in the Gumbel maximum domain of attraction. Establishes consistency and asymptotic normality under stated assumptions, studies generalized Gamma distributions, and illustrates performance with simulations and breast cancer data.",
+    "area": "Ingrid Van Keilegom and collaborators",
+    "year": 2022,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Ingrid Van Keilegom and collaborators"
+  },
+  {
+    "id": "224",
+    "title": "Dependent censoring based on parametric copulas",
+    "authors": "Claudia Czado, Ingrid Van Keilegom",
+    "journal": "Biometrika (2023)",
+    "url": "https://doi.org/10.1093/biomet/asac067",
+    "summary": "Models dependent right censoring using parametric survival and censoring margins joined by a parametric copula with an unknown association parameter. Gives sufficient identification conditions for the joint distribution, studies estimation, and illustrates performance with simulations and pancreatic cancer data.",
+    "area": "Ingrid Van Keilegom and collaborators",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Ingrid Van Keilegom and collaborators"
+  },
+  {
     "id": "163",
     "title": "Nonparametric estimation of conditional cure models for heavy-tailed distributions and under insufficient follow-up",
     "authors": "Mikael Escobar-Bach, Ingrid Van Keilegom",
@@ -1169,6 +1244,24 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Other / not yet classified",
+    "primaryCategory": "Ingrid Van Keilegom and collaborators"
+  },
+  {
+    "id": "221",
+    "title": "Copula based dependent censoring in cure models",
+    "authors": "Morine Delhelle, Ingrid Van Keilegom",
+    "journal": "TEST (2025)",
+    "url": "https://doi.org/10.1007/s11749-024-00961-7",
+    "summary": "Develops a fully parametric mixture cure model with dependent survival and censoring times linked by a copula. Allows estimation of the cure fraction, copula choice, and association rather than fixing the dependence structure. Establishes identification conditions and studies asymptotic and finite-sample behavior, with a breast cancer application.",
+    "area": "Ingrid Van Keilegom and collaborators",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
     "primaryCategory": "Ingrid Van Keilegom and collaborators"
   },
   {
@@ -3683,6 +3776,32 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Other / not yet classified",
     "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "223",
+    "title": "Analyzing differences between restricted mean survival time curves using pseudo-values",
+    "authors": "Federico Ambrogi, Simona Iacobelli, Per Kragh Andersen",
+    "journal": "BMC Medical Research Methodology (2022)",
+    "url": "https://doi.org/10.1186/s12874-022-01559-z",
+    "summary": "Uses pseudo-value regression to estimate the difference between RMST curves over follow-up, with covariate adjustment and simultaneous confidence bands. Studies crossing survival curves and time until treatment equipoise through simulations and clinical examples.",
+    "area": "Statistical methodology",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Restricted mean survival time",
+        "chinese": "限制平均存活時間；限制平均失去時間"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Restricted mean survival time",
+    "primaryCategory": "Treatment effects in survival studies"
   },
   {
     "id": "31",
