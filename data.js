@@ -1459,7 +1459,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Clinical trials",
-    "primaryCategory": "Recurrent-event methods"
+    "primaryCategory": "Ye and Shao"
   },
   {
     "id": "132",
@@ -3378,7 +3378,7 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Log-rank tests and weighting",
-    "primaryCategory": "Treatment effects in survival studies"
+    "primaryCategory": "Ye and Shao"
   },
   {
     "id": "185",
@@ -4215,5 +4215,67 @@ window.PAPER_CATALOG = [
     "dataType": "Other / not yet classified",
     "primaryCategory": "Causal inference",
     "collectionSection": "Chien-Lin Su and collaborators"
+  },
+  {
+    "id": "208",
+    "title": "Toward Better Practice of Covariate Adjustment in Analyzing Randomized Clinical Trials",
+    "authors": "Ting Ye, Jun Shao, Yanyao Yi, Qingyuan Zhao",
+    "journal": "Journal of the American Statistical Association (2023)",
+    "url": "https://doi.org/10.1080/01621459.2022.2049278",
+    "summary": "Studies model-assisted covariate adjustment under simple and covariate-adaptive randomization. Recommends heterogeneous covariance adjustment including randomization covariates to obtain efficiency gains, broad applicability, and standard errors robust to misspecification and heteroscedasticity. Covers multiple treatment arms and functions of response means.",
+    "area": "Ting Ye, Jun Shao and collaborators",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Ye and Shao"
+  },
+  {
+    "id": "210",
+    "title": "Covariate-adjusted log-rank test: guaranteed efficiency gain and universal applicability",
+    "authors": "Ting Ye, Jun Shao, Yanyao Yi",
+    "journal": "Biometrika (2024)",
+    "url": "https://doi.org/10.1093/biomet/asad045",
+    "summary": "Proposes a nonparametric covariate-adjusted log-rank test for right-censored outcomes with a simple explicit formula and guaranteed asymptotic efficiency gain over the unadjusted test. The same procedure applies to simple randomization and common covariate-adaptive designs, including stratified permuted blocks and Pocock–Simon minimization.",
+    "area": "Ting Ye, Jun Shao and collaborators",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Ye and Shao"
+  },
+  {
+    "id": "209",
+    "title": "A general form of covariate adjustment in clinical trials under covariate-adaptive randomization",
+    "authors": "Marlena S. Bannick, Jun Shao, Jingyi Liu, Yu Du, Yanyao Yi, Ting Ye",
+    "journal": "Biometrika (2025)",
+    "url": "https://doi.org/10.1093/biomet/asaf029",
+    "summary": "Develops general theory for augmented inverse propensity weighted estimators under covariate-adaptive randomization, including nonlinear and machine learning working models with cross-fitting. Establishes asymptotic normality and conditions for efficiency gain and universal applicability, and proposes joint calibration. Implemented in the RobinCar R package.",
+    "area": "Ting Ye, Jun Shao and collaborators",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Ye and Shao"
   }
 ];

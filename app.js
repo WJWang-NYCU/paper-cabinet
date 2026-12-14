@@ -13,6 +13,7 @@ const unclassifiedDataType = 'Other / not yet classified';
 const causalFoundations = 'Foundations and Methods';
 
 const collectionKeywords = {
+  'Ye and Shao': 'covariate adjustment · randomized trials · survival and recurrent events',
   [causalCollection]: 'propensity scores · marginal structural models · g-formula',
   'Clinical infectious diseases': 'antiviral therapy · COVID-19 · clinical trials',
   'Clinical oncology': 'immunotherapy · long-term survival · treatment outcomes',

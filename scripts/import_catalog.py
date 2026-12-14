@@ -179,6 +179,9 @@ def infer_primary_category(paper):
     """Choose one reader-facing research topic; data types remain cross-search tags."""
     corpus = " ".join(str(value) for value in paper.values()).lower()
     topics = {topic["english"] for topic in paper.get("topics", [])}
+    authors = {name.strip().casefold() for name in paper["authors"].split(",")}
+    if {"ting ye", "jun shao"} <= authors:
+        return "Ye and Shao"
     if "strawderman" in paper["authors"].lower():
         return "Strawderman's papers"
     if "tsiatis" in paper["authors"].lower():
