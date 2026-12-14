@@ -15,15 +15,18 @@ const twoSampleCollection = 'Two-sample inference with censored data';
 // Also list methods that directly compare two groups with censored survival outcomes.
 const twoSamplePaperIds = new Set(['40', '42', '52', '69', '70', '71', '156', '199', '206', '210']);
 
+const clusteredCollection = 'Clustered right-censored data';
+
 function paperCollections(paper) {
-  const primary = paper.primaryCategory || paper.area;
-  return primary !== twoSampleCollection && twoSamplePaperIds.has(String(paper.id))
-    ? [primary, twoSampleCollection]
-    : [primary];
+  const collections = new Set([paper.primaryCategory || paper.area]);
+  if (twoSamplePaperIds.has(String(paper.id))) collections.add(twoSampleCollection);
+  if (paper.dataType === clusteredCollection) collections.add(clusteredCollection);
+  return [...collections];
 }
 
 const collectionKeywords = {
   'Chien-Lin Su and collaborators': 'recurrent events · pseudo-observations · doubly robust estimation',
+  [clusteredCollection]: 'paired survival data · within-cluster correlation · fixed-time survival comparisons',
   [causalCollection]: 'propensity scores · marginal structural models · g-formula',
   'Clinical infectious diseases': 'antiviral therapy · COVID-19 · clinical trials',
   'Clinical oncology': 'immunotherapy · long-term survival · treatment outcomes',
@@ -75,32 +78,36 @@ function searchableWords(value) {
     .replace(/[‐‑–—-]/g, ' ')
     .replace(/censor(?:ed|ing)?/g, 'censor')
     .replace(/analyses/g, 'analysis')
-    .replace(/\bdata\b/g, 'data')
+    .replace(/\bclusters?\b/g, 'clustered')
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim()
     .split(/\s+/)
     .filter(word => word.length > 1);
 }
-function activeConcepts(query) {
-  const text = String(query).toLowerCase();
-  return conceptAliases.filter(({ aliases }) => aliases.some(alias => text.includes(alias))).map(({ topic }) => topic);
+function paperSearchText(paper) {
+  const collections = paperCollections(paper);
+  return [
+    paper.title, paper.authors, paper.journal, paper.url, paper.summary,
+    paper.area, paper.dataType, paper.collectionSection, ...collections,
+    ...collections.map(collection => collectionKeywords[collection]),
+    collectionKeywords[paper.collectionSection],
+    ...paper.topics.map(topic => `${topic.english} ${topic.chinese}`),
+    paper.dataType === clusteredCollection ? '群集資料 群聚資料 成對資料 群集右設限資料' : '',
+  ].join(' ');
 }
-function paperText(paper) {
-  return normalized([paper.title, paper.authors, paper.journal, paper.summary, paper.primaryCategory, paper.area, ...paper.topics.map(topic => `${topic.english} ${topic.chinese}`)].join(' '));
-}
-function paperWords(paper) {
-  return new Set(searchableWords([paper.title, paper.authors, paper.journal, paper.summary, paper.primaryCategory, paper.area, paper.dataType, ...paper.topics.map(topic => `${topic.english} ${topic.chinese}`)].join(' ')));
-}
-function wordMatches(words, queryWord) {
-  return [...words].some(word => word === queryWord || word.startsWith(queryWord) || queryWord.startsWith(word));
-}
+
 function matches(paper, query) {
   if (!query.trim()) return true;
-  const direct = paperText(paper).includes(normalized(query));
-  const concepts = activeConcepts(query);
+  const phrase = normalized(query);
+  const text = paperSearchText(paper);
+  if (phrase && normalized(text).includes(phrase)) return true;
+  const concepts = conceptAliases.filter(({ aliases }) => aliases.some(alias => normalized(alias) === phrase));
+  if (concepts.some(({ topic }) => paper.topics.some(tag => tag.english === topic))) return true;
   const words = searchableWords(query);
-  const flexibleTextMatch = words.length > 0 && words.every(word => wordMatches(paperWords(paper), word));
-  return direct || flexibleTextMatch || concepts.some(concept => paper.topics.some(topic => topic.english === concept));
+  const available = new Set(searchableWords(text));
+  return words.length > 0 && words.every(word =>
+    available.has(word) || (word.length >= 4 && [...available].some(candidate => candidate.startsWith(word)))
+  );
 }
 function makePaper(paper) {
   const fragment = template.content.cloneNode(true);
@@ -190,6 +197,7 @@ function render() {
   countElement.textContent = query || selectedArea || selectedType
     ? `${matchesFound.length} matching paper${matchesFound.length === 1 ? '' : 's'}`
     : `${catalog.length} papers`;
+  areaIndex.style.display = query.trim() ? 'none' : '';
   renderAreaIndex();
   catalogElement.replaceChildren();
   if (!matchesFound.length) {
@@ -242,6 +250,12 @@ function render() {
 }
 buildBrowseControls();
 search.addEventListener('input', render);
+search.addEventListener('keydown', event => {
+  if (event.key === 'Enter') {
+    event.preventDefault();
+    countElement.scrollIntoView({ block: 'start' });
+  }
+});
 areaFilter.addEventListener('change', () => { updateTypeOptions(); render(); });
 typeFilter.addEventListener('change', render);
 clearButton.addEventListener('click', () => { search.value = ''; areaFilter.value = ''; updateTypeOptions(); render(); search.focus(); });
