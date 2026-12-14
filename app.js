@@ -8,7 +8,12 @@ const areaIndex = document.querySelector('#area-index');
 const areaFilter = document.querySelector('#area-filter');
 const typeFilter = document.querySelector('#type-filter');
 
+const causalCollection = 'Causal inference';
+const unclassifiedDataType = 'Other / not yet classified';
+const causalFoundations = 'Foundations and Methods';
+
 const collectionKeywords = {
+  [causalCollection]: 'propensity scores · marginal structural models · g-formula',
   'Clinical infectious diseases': 'antiviral therapy · COVID-19 · clinical trials',
   'Clinical oncology': 'immunotherapy · long-term survival · treatment outcomes',
   'Clinical trial design and analysis': 'superiority · equivalence · noninferiority',
@@ -96,10 +101,12 @@ function makePaper(paper) {
   const summary = fragment.querySelector('.summary');
   summary.textContent = paper.summary;
   const topics = fragment.querySelector('.topics');
-  const dataTag = document.createElement('span');
-  dataTag.className = 'topic data-tag';
-  dataTag.textContent = paper.dataType || 'Unclassified';
-  topics.append(dataTag);
+  if ((paper.primaryCategory || paper.area) !== causalCollection || (paper.dataType && paper.dataType !== unclassifiedDataType)) {
+    const dataTag = document.createElement('span');
+    dataTag.className = 'topic data-tag';
+    dataTag.textContent = paper.dataType || 'Unclassified';
+    topics.append(dataTag);
+  }
   paper.topics.forEach(topic => {
     const tag = document.createElement('span');
     tag.className = 'topic';
@@ -194,11 +201,15 @@ function render() {
     section.append(heading);
     const byGroup = new Map();
     papers.forEach(paper => {
-      const groupName = paper.collectionSection || paper.dataType || 'Other / not yet classified';
+      const dataType = paper.dataType || unclassifiedDataType;
+      const defaultGroup = area === causalCollection && dataType === unclassifiedDataType ? causalFoundations : dataType;
+      const groupName = paper.collectionSection || defaultGroup;
       if (!byGroup.has(groupName)) byGroup.set(groupName, []);
       byGroup.get(groupName).push(paper);
     });
-    [...byGroup.entries()].sort(([a], [b]) => a.localeCompare(b)).forEach(([groupName, groupedPapers]) => {
+    [...byGroup.entries()].sort(([a], [b]) => {
+      return Number(b === causalFoundations) - Number(a === causalFoundations) || a.localeCompare(b);
+    }).forEach(([groupName, groupedPapers]) => {
       const group = document.createElement('section'); group.className = 'data-type';
       const subheading = document.createElement('h3'); subheading.className = 'data-type-title'; subheading.textContent = groupName;
       group.append(subheading);
