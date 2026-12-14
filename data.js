@@ -93,6 +93,32 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Causal inference"
   },
   {
+    "id": "213",
+    "title": "Causal inference in survival analysis using pseudo-observations",
+    "authors": "Per K. Andersen, Elisavet Syriopoulou, Erik T. Parner",
+    "journal": "Statistics in Medicine (2017)",
+    "url": "https://doi.org/10.1002/sim.7297",
+    "summary": "Uses pseudo-observations with standardization and inverse probability of treatment weighting to estimate average causal effects on survival probabilities, restricted mean survival, and competing-risk cumulative incidence. Illustrates the methods with simulations and an acute myeloid leukemia transplantation study.",
+    "area": "Causal inference",
+    "year": 2017,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Log-rank tests and weighting"
+  },
+  {
     "id": "116",
     "title": "Causal Inference: What If",
     "authors": "Miguel A. Hernán, James M. Robins",
@@ -109,6 +135,29 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Other / not yet classified",
     "primaryCategory": "Causal inference"
+  },
+  {
+    "id": "205",
+    "title": "Doubly robust estimation and causal inference for recurrent event data",
+    "authors": "Chien-Lin Su, Russell Steele, Ian Shrier",
+    "journal": "Statistics in Medicine (2020)",
+    "url": "https://doi.org/10.1002/sim.8541",
+    "summary": "Combines a treatment-weighted Nelson–Aalen estimator with conditional regression under a semiparametric multiplicative rate model to estimate causal effects on recurrent events. Establishes consistency and asymptotic normality and provides residual diagnostics, simulations, and an application to circus artist injuries.",
+    "area": "Causal inference",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference",
+    "collectionSection": "Chien-Lin Su and collaborators"
   },
   {
     "id": "202",
@@ -146,6 +195,25 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Causal inference"
   },
   {
+    "id": "204",
+    "title": "Causal inference for recurrent event data using pseudo-observations",
+    "authors": "Chien-Lin Su, Robert W. Platt, Jean-François Plante",
+    "journal": "Biostatistics (2022)",
+    "url": "https://doi.org/10.1093/biostatistics/kxaa020",
+    "summary": "Uses pseudo-observations to compare cumulative rate functions in observational recurrent-event studies. Proposes treatment weighting, regression, and doubly robust estimators, bootstrap variance estimation, residual diagnostics, and adjusted two-sample tests. Applied to hospital readmission data.",
+    "area": "Causal inference",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference",
+    "collectionSection": "Chien-Lin Su and collaborators"
+  },
+  {
     "id": "176",
     "title": "Causality and the Cox Regression Model",
     "authors": "Torben Martinussen",
@@ -175,6 +243,36 @@ window.PAPER_CATALOG = [
     "topics": [],
     "dataType": "Other / not yet classified",
     "primaryCategory": "Causal inference"
+  },
+  {
+    "id": "212",
+    "title": "Doubly robust nonparametric instrumental variable estimators for survival outcomes",
+    "authors": "Youjin Lee, Edward H. Kennedy, Nandita Mitra",
+    "journal": "Biostatistics (2023)",
+    "url": "https://doi.org/10.1093/biostatistics/kxab036",
+    "summary": "Develops efficient influence function-based, doubly robust estimators of local average treatment effects on survival probabilities using binary or continuous instruments. Addresses covariate-dependent and outcome-dependent censoring and permits machine learning nuisance estimation. Applied to cancer screening in the PLCO trial.",
+    "area": "Causal inference",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Treatment-effect estimation",
+    "primaryCategory": "Treatment effects in survival studies"
   },
   {
     "id": "150",
@@ -1180,6 +1278,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Missing-data methods"
   },
   {
+    "id": "207",
+    "title": "Pseudo-population bootstrap methods for imputed survey data",
+    "authors": "S. Chen, D. Haziza, C. Léger, Z. Mashreghi",
+    "journal": "Biometrika (2019)",
+    "url": "https://doi.org/10.1093/biomet/asz001",
+    "summary": "Develops two pseudo-population bootstrap schemes for variance estimation with singly imputed survey data. Establishes asymptotic properties for population totals and quantiles, accounting for sampling and imputation uncertainty, and evaluates bias and confidence-interval coverage in simulations.",
+    "area": "Missing data",
+    "year": 2019,
+    "topics": [
+      {
+        "english": "Missing data",
+        "chinese": "缺失資料；未觀測共變數；不完整觀測"
+      }
+    ],
+    "dataType": "Missing covariates",
+    "primaryCategory": "Missing-data methods"
+  },
+  {
     "id": "102",
     "title": "Sensitivity analysis for clinical trials with missing continuous outcome data using controlled multiple imputation: A practical guide",
     "authors": "Suzie Cro, Tim P. Morris, Michael G. Kenward, James R. Carpenter",
@@ -1438,28 +1554,6 @@ window.PAPER_CATALOG = [
     "topics": [],
     "dataType": "Other / not yet classified",
     "primaryCategory": "Recurrent-event methods"
-  },
-  {
-    "id": "131",
-    "title": "Improve the Precision of Area Under the Curve Estimation for Recurrent Events Through Covariate Adjustment",
-    "authors": "Jiren Sun, Tuo Wang, Yanyao Yi, Ting Ye, Jun Shao, Yu Du",
-    "journal": "Statistics in Medicine (2025)",
-    "url": "https://doi.org/10.1002/sim.70187",
-    "summary": "Uses nonparametric covariate adjustment to improve precision for the area under a recurrent-event mean cumulative function in randomized trials.",
-    "area": "Recurrent events and HF-ACTION",
-    "year": 2025,
-    "topics": [
-      {
-        "english": "Nonparametric inference",
-        "chinese": "無母數推論；NPMLE；單調估計"
-      },
-      {
-        "english": "Regression models",
-        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
-      }
-    ],
-    "dataType": "Clinical trials",
-    "primaryCategory": "Ye and Shao"
   },
   {
     "id": "132",
@@ -3109,6 +3203,50 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Censoring and survival-data methods"
   },
   {
+    "id": "215",
+    "title": "Pseudo-observations in survival analysis",
+    "authors": "Per Kragh Andersen, Maja Pohar Perme",
+    "journal": "Statistical Methods in Medical Research (2010)",
+    "url": "https://doi.org/10.1177/0962280209105020",
+    "summary": "Reviews pseudo-observation regression for fixed-time survival probabilities, RMST, and multistate transition or occupation probabilities, including competing-risk cumulative incidence. Discusses graphical and numerical model diagnostics and sensitivity to covariate-dependent censoring, with a bone marrow transplantation example.",
+    "area": "Statistical methodology",
+    "year": 2010,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "206",
+    "title": "Analyzing survival curves at a fixed point in time for paired and clustered right-censored data",
+    "authors": "Pei-Fang Su, Yunchan Chi, Chun-Yi Lee, Yu Shyr, Yi-De Liao",
+    "journal": "Computational Statistics & Data Analysis (2011)",
+    "url": "https://doi.org/10.1016/j.csda.2010.10.001",
+    "summary": "Extends tests comparing survival probabilities at a fixed time to paired and clustered right-censored data. Accounts for within-pair and within-cluster correlation, evaluates performance through simulation, and illustrates implementation with two real datasets.",
+    "area": "Statistical methodology",
+    "year": 2011,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
     "id": "41",
     "title": "The use of restricted mean survival time to estimate the treatment effect in randomized clinical trials when the proportional hazards assumption is in doubt",
     "authors": "Patrick Royston and Mahesh K B Parmar",
@@ -3253,6 +3391,28 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Treatment effects in survival studies"
   },
   {
+    "id": "214",
+    "title": "Asymptotic theory of generalized estimating equations based on jack-knife pseudo-observations",
+    "authors": "Morten Overgaard, Erik Thorlund Parner, Jan Pedersen",
+    "journal": "The Annals of Statistics (2017)",
+    "url": "https://doi.org/10.1214/16-AOS1516",
+    "summary": "Establishes general asymptotic theory for estimating equations based on jackknife pseudo-observations when the underlying estimator is a smooth functional of the empirical distribution. Applies p-variation methods to Kaplan–Meier, Aalen–Johansen, RMST, and cause-specific lifetime lost under completely independent censoring.",
+    "area": "Statistical methodology",
+    "year": 2017,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
     "id": "33",
     "title": "The Kaplan–Meier Integral in the Presence of Covariates: A Review",
     "authors": "Thomas A. Gerds, Jan Beyersmann, Liis Starkopf, Sandra Frank, Mark J. van der Laan, Martin Schumacher",
@@ -3281,6 +3441,24 @@ window.PAPER_CATALOG = [
     "journal": "Journal of Hematology & Oncology (2019)",
     "url": "https://doi.org/10.1186/s13045-019-0835-1",
     "summary": "Reports long-term outcomes from the IMPACT precision oncology program in advanced cancer. Compares genomically matched and unmatched therapy in 1,307 treated patients; matched therapy was associated with longer overall survival. Develops a five-factor prognostic score using clinical and molecular features.",
+    "area": "Statistical methodology",
+    "year": 2019,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical methodology"
+  },
+  {
+    "id": "217",
+    "title": "Using pseudo-observations for estimation in relative survival",
+    "authors": "Klemen Pavlič, Maja Pohar Perme",
+    "journal": "Biostatistics (2019)",
+    "url": "https://doi.org/10.1093/biostatistics/kxy008",
+    "summary": "Proposes pseudo-observation estimation of marginal relative survival using patient mortality and general population mortality. Derives precise and approximate variance estimators and compares performance with the Pohar Perme estimator through theory, simulations, and bladder cancer data. The survival measure equals net survival under additional assumptions.",
     "area": "Statistical methodology",
     "year": 2019,
     "topics": [
@@ -3355,19 +3533,15 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Statistical methodology"
   },
   {
-    "id": "156",
-    "title": "Robust tests for treatment effect in survival analysis under covariate-adaptive randomization",
-    "authors": "Ting Ye, Jun Shao",
-    "journal": "Journal of the Royal Statistical Society: Series B (Statistical Methodology) (2020)",
-    "url": "https://doi.org/10.1111/rssb.12392",
-    "summary": "Derives asymptotic distributions of partial-likelihood score tests under covariate-adaptive randomization and model misspecification. Shows why conventional robust score and unstratified log-rank tests can be conservative, and proposes modified variance estimation for valid, model-robust inference.",
+    "id": "218",
+    "title": "Regression models using parametric pseudo-observations",
+    "authors": "Martin Nygård Johansen, Søren Lundbye-Christensen, Erik Thorlund Parner",
+    "journal": "Statistics in Medicine (2020)",
+    "url": "https://doi.org/10.1002/sim.8586",
+    "summary": "Constructs pseudo-observations from flexible spline-based parametric survival estimators for regression on cumulative risk. Compares parametric and Kaplan–Meier-based pseudo-observations through simulations, finding reduced variability in some settings, and illustrates the method with a data example.",
     "area": "Statistical methodology",
     "year": 2020,
     "topics": [
-      {
-        "english": "Log-rank tests and weighting",
-        "chinese": "log-rank 檢定；加權；傾向分數加權"
-      },
       {
         "english": "Survival analysis",
         "chinese": "存活分析；事件時間；發病時間；設限資料"
@@ -3377,8 +3551,8 @@ window.PAPER_CATALOG = [
         "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
-    "dataType": "Log-rank tests and weighting",
-    "primaryCategory": "Ye and Shao"
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Regression models for survival data"
   },
   {
     "id": "185",
@@ -3489,6 +3663,28 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Nonproportional hazards"
   },
   {
+    "id": "203",
+    "title": "Analysis of survival data with cure fraction and variable selection: A pseudo-observations approach",
+    "authors": "Chien-Lin Su, Sy Han Chiou, Feng-Chang Lin, Robert W. Platt",
+    "journal": "Statistical Methods in Medical Research (2022)",
+    "url": "https://doi.org/10.1177/09622802221108579",
+    "summary": "Develops pseudo-observation estimators for covariate effects in proportional hazards mixture cure and bounded cumulative hazard models. Uses penalized generalized estimating equations for variable selection, with simulations and applications to melanoma and high-dimensional dental data.",
+    "area": "Statistical methodology",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
     "id": "31",
     "title": "CondiS: A conditional survival distribution-based method for censored data imputation overcoming the hurdle in machine learning-based survival analysis",
     "authors": "Yizhuo Wang, Christopher R. Flowers, Ziyi Li, Xuelin Huang",
@@ -3560,6 +3756,32 @@ window.PAPER_CATALOG = [
       }
     ],
     "dataType": "Cox proportional hazards",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "216",
+    "title": "Event History Regression with Pseudo-Observations: Computational Approaches and an Implementation in R",
+    "authors": "Michael C. Sachs, Erin E. Gabriel",
+    "journal": "Journal of Statistical Software (2022)",
+    "url": "https://doi.org/10.18637/jss.v102.i09",
+    "summary": "Presents the eventglm R package for pseudo-observation regression of cumulative incidence and restricted mean survival. Provides a generalized linear model interface, computational approaches, residual diagnostics, sampling weights, and appropriate variance estimation, with replication and simulation code.",
+    "area": "Statistical methodology",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Other / not yet classified",
     "primaryCategory": "Regression models for survival data"
   },
   {
@@ -3739,6 +3961,28 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Other / not yet classified",
     "primaryCategory": "Cure models and long-term survival"
+  },
+  {
+    "id": "211",
+    "title": "Fast approximations of pseudo-observations in the context of right censoring and interval censoring",
+    "authors": "Olivier Bouaziz",
+    "journal": "Biometrical Journal (2023)",
+    "url": "https://doi.org/10.1002/bimj.202200071",
+    "summary": "Derives fast asymptotic approximations to pseudo-observations for survival probabilities and RMST, avoiding repeated jackknife fits. Uses von Mises expansions for right-censored data and score and Hessian representations for parametric interval-censored models. Evaluates accuracy and computation time using simulations and real data.",
+    "area": "Statistical methodology",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Interval censoring",
+        "chinese": "區間設限；兩次回診之間發病；只知道事件發生的時間區間"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Interval-censored data",
+    "primaryCategory": "Interval-censored data methods"
   },
   {
     "id": "161",
@@ -4069,6 +4313,116 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Competing risks"
   },
   {
+    "id": "156",
+    "title": "Robust tests for treatment effect in survival analysis under covariate-adaptive randomization",
+    "authors": "Ting Ye, Jun Shao",
+    "journal": "Journal of the Royal Statistical Society: Series B (Statistical Methodology) (2020)",
+    "url": "https://doi.org/10.1111/rssb.12392",
+    "summary": "Derives asymptotic distributions of partial-likelihood score tests under covariate-adaptive randomization and model misspecification. Shows why conventional robust score and unstratified log-rank tests can be conservative, and proposes modified variance estimation for valid, model-robust inference.",
+    "area": "Ting Ye, Jun Shao and collaborators",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Ye and Shao"
+  },
+  {
+    "id": "208",
+    "title": "Toward Better Practice of Covariate Adjustment in Analyzing Randomized Clinical Trials",
+    "authors": "Ting Ye, Jun Shao, Yanyao Yi, Qingyuan Zhao",
+    "journal": "Journal of the American Statistical Association (2023)",
+    "url": "https://doi.org/10.1080/01621459.2022.2049278",
+    "summary": "Studies model-assisted covariate adjustment under simple and covariate-adaptive randomization. Recommends heterogeneous covariance adjustment including randomization covariates to obtain efficiency gains, broad applicability, and standard errors robust to misspecification and heteroscedasticity. Covers multiple treatment arms and functions of response means.",
+    "area": "Ting Ye, Jun Shao and collaborators",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Ye and Shao"
+  },
+  {
+    "id": "210",
+    "title": "Covariate-adjusted log-rank test: guaranteed efficiency gain and universal applicability",
+    "authors": "Ting Ye, Jun Shao, Yanyao Yi",
+    "journal": "Biometrika (2024)",
+    "url": "https://doi.org/10.1093/biomet/asad045",
+    "summary": "Proposes a nonparametric covariate-adjusted log-rank test for right-censored outcomes with a simple explicit formula and guaranteed asymptotic efficiency gain over the unadjusted test. The same procedure applies to simple randomization and common covariate-adaptive designs, including stratified permuted blocks and Pocock–Simon minimization.",
+    "area": "Ting Ye, Jun Shao and collaborators",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Ye and Shao"
+  },
+  {
+    "id": "209",
+    "title": "A general form of covariate adjustment in clinical trials under covariate-adaptive randomization",
+    "authors": "Marlena S. Bannick, Jun Shao, Jingyi Liu, Yu Du, Yanyao Yi, Ting Ye",
+    "journal": "Biometrika (2025)",
+    "url": "https://doi.org/10.1093/biomet/asaf029",
+    "summary": "Develops general theory for augmented inverse propensity weighted estimators under covariate-adaptive randomization, including nonlinear and machine learning working models with cross-fitting. Establishes asymptotic normality and conditions for efficiency gain and universal applicability, and proposes joint calibration. Implemented in the RobinCar R package.",
+    "area": "Ting Ye, Jun Shao and collaborators",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Ye and Shao"
+  },
+  {
+    "id": "131",
+    "title": "Improve the Precision of Area Under the Curve Estimation for Recurrent Events Through Covariate Adjustment",
+    "authors": "Jiren Sun, Tuo Wang, Yanyao Yi, Ting Ye, Jun Shao, Yu Du",
+    "journal": "Statistics in Medicine (2025)",
+    "url": "https://doi.org/10.1002/sim.70187",
+    "summary": "Uses nonparametric covariate adjustment to improve precision for the area under a recurrent-event mean cumulative function in randomized trials.",
+    "area": "Ting Ye, Jun Shao and collaborators",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Ye and Shao"
+  },
+  {
     "id": "127",
     "title": "Doubly robust tests of exposure effects under high-dimensional confounding",
     "authors": "Oliver Dukes, Vahe Avagyan, Stijn Vansteelandt",
@@ -4173,109 +4527,5 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Heart-failure trial data",
     "primaryCategory": "Recurrent events and HF-ACTION"
-  },
-  {
-    "id": "205",
-    "title": "Doubly robust estimation and causal inference for recurrent event data",
-    "authors": "Chien-Lin Su, Russell Steele, Ian Shrier",
-    "journal": "Statistics in Medicine (2020)",
-    "url": "https://doi.org/10.1002/sim.8541",
-    "summary": "Combines a treatment-weighted Nelson–Aalen estimator with conditional regression under a semiparametric multiplicative rate model to estimate causal effects on recurrent events. Establishes consistency and asymptotic normality and provides residual diagnostics, simulations, and an application to circus artist injuries.",
-    "area": "Causal inference",
-    "year": 2020,
-    "topics": [
-      {
-        "english": "Semiparametric inference",
-        "chinese": "半參數推論；未知基線函數；效率界"
-      },
-      {
-        "english": "Regression models",
-        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
-      }
-    ],
-    "dataType": "Other / not yet classified",
-    "primaryCategory": "Causal inference",
-    "collectionSection": "Chien-Lin Su and collaborators"
-  },
-  {
-    "id": "204",
-    "title": "Causal inference for recurrent event data using pseudo-observations",
-    "authors": "Chien-Lin Su, Robert W. Platt, Jean-François Plante",
-    "journal": "Biostatistics (2022)",
-    "url": "https://doi.org/10.1093/biostatistics/kxaa020",
-    "summary": "Uses pseudo-observations to compare cumulative rate functions in observational recurrent-event studies. Proposes treatment weighting, regression, and doubly robust estimators, bootstrap variance estimation, residual diagnostics, and adjusted two-sample tests. Applied to hospital readmission data.",
-    "area": "Causal inference",
-    "year": 2022,
-    "topics": [
-      {
-        "english": "Regression models",
-        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
-      }
-    ],
-    "dataType": "Other / not yet classified",
-    "primaryCategory": "Causal inference",
-    "collectionSection": "Chien-Lin Su and collaborators"
-  },
-  {
-    "id": "208",
-    "title": "Toward Better Practice of Covariate Adjustment in Analyzing Randomized Clinical Trials",
-    "authors": "Ting Ye, Jun Shao, Yanyao Yi, Qingyuan Zhao",
-    "journal": "Journal of the American Statistical Association (2023)",
-    "url": "https://doi.org/10.1080/01621459.2022.2049278",
-    "summary": "Studies model-assisted covariate adjustment under simple and covariate-adaptive randomization. Recommends heterogeneous covariance adjustment including randomization covariates to obtain efficiency gains, broad applicability, and standard errors robust to misspecification and heteroscedasticity. Covers multiple treatment arms and functions of response means.",
-    "area": "Ting Ye, Jun Shao and collaborators",
-    "year": 2023,
-    "topics": [
-      {
-        "english": "Regression models",
-        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
-      }
-    ],
-    "dataType": "Clinical trials",
-    "primaryCategory": "Ye and Shao"
-  },
-  {
-    "id": "210",
-    "title": "Covariate-adjusted log-rank test: guaranteed efficiency gain and universal applicability",
-    "authors": "Ting Ye, Jun Shao, Yanyao Yi",
-    "journal": "Biometrika (2024)",
-    "url": "https://doi.org/10.1093/biomet/asad045",
-    "summary": "Proposes a nonparametric covariate-adjusted log-rank test for right-censored outcomes with a simple explicit formula and guaranteed asymptotic efficiency gain over the unadjusted test. The same procedure applies to simple randomization and common covariate-adaptive designs, including stratified permuted blocks and Pocock–Simon minimization.",
-    "area": "Ting Ye, Jun Shao and collaborators",
-    "year": 2024,
-    "topics": [
-      {
-        "english": "Log-rank tests and weighting",
-        "chinese": "log-rank 檢定；加權；傾向分數加權"
-      },
-      {
-        "english": "Nonparametric inference",
-        "chinese": "無母數推論；NPMLE；單調估計"
-      },
-      {
-        "english": "Regression models",
-        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
-      }
-    ],
-    "dataType": "Log-rank tests and weighting",
-    "primaryCategory": "Ye and Shao"
-  },
-  {
-    "id": "209",
-    "title": "A general form of covariate adjustment in clinical trials under covariate-adaptive randomization",
-    "authors": "Marlena S. Bannick, Jun Shao, Jingyi Liu, Yu Du, Yanyao Yi, Ting Ye",
-    "journal": "Biometrika (2025)",
-    "url": "https://doi.org/10.1093/biomet/asaf029",
-    "summary": "Develops general theory for augmented inverse propensity weighted estimators under covariate-adaptive randomization, including nonlinear and machine learning working models with cross-fitting. Establishes asymptotic normality and conditions for efficiency gain and universal applicability, and proposes joint calibration. Implemented in the RobinCar R package.",
-    "area": "Ting Ye, Jun Shao and collaborators",
-    "year": 2025,
-    "topics": [
-      {
-        "english": "Regression models",
-        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
-      }
-    ],
-    "dataType": "Clinical trials",
-    "primaryCategory": "Ye and Shao"
   }
 ];
