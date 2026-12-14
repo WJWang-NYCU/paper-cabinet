@@ -1919,6 +1919,19 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Tsiatis and collaborators"
   },
   {
+    "id": "231",
+    "title": "Evaluating the Yield of Medical Tests",
+    "authors": "Frank E. Harrell Jr., Robert M. Califf, David B. Pryor, Kerry L. Lee, Robert A. Rosati",
+    "journal": "JAMA (1982)",
+    "url": "https://doi.org/10.1001/jama.1982.03320430047030",
+    "summary": "Presents a method for evaluating the prognostic information supplied by a medical test beyond information from clinical history, examination, and routine measurements. Applies the method to treadmill exercise testing in suspected coronary artery disease, illustrating limited added prognostic information in that setting.",
+    "area": "Statistical prediction",
+    "year": 1982,
+    "topics": [],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Statistical prediction"
+  },
+  {
     "id": "84",
     "title": "Assessment and comparison of prognostic classification schemes for survival data",
     "authors": "Erika Graf, Claudia Schmoor, Willi Sauerbrei, Martin Schumacher",
@@ -1943,6 +1956,80 @@ window.PAPER_CATALOG = [
     "topics": [],
     "dataType": "Censored event-time data",
     "primaryCategory": "Survival prediction and model assessment"
+  },
+  {
+    "id": "230",
+    "title": "Overall C as a measure of discrimination in survival analysis: model specific population value and confidence interval estimation",
+    "authors": "Michael J. Pencina, Ralph B. D’Agostino",
+    "journal": "Statistics in Medicine (2004)",
+    "url": "https://doi.org/10.1002/sim.1802",
+    "summary": "Studies the population interpretation and estimation of overall C for a survival prediction model. Relates concordance to modified Kendall’s tau, constructs asymptotic confidence intervals, evaluates interval coverage in simulations, and illustrates assessment of a Framingham Heart Study model.",
+    "area": "Prognostic model evaluation",
+    "year": 2004,
+    "topics": [
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
+  },
+  {
+    "id": "229",
+    "title": "A time-dependent discrimination index for survival data",
+    "authors": "Laura Antolini, Patrizia Boracchi, Elia Biganzoli",
+    "journal": "Statistics in Medicine (2005)",
+    "url": "https://doi.org/10.1002/sim.2427",
+    "summary": "Defines time-dependent concordance by comparing subjects’ predicted survival probabilities at observed event times, allowing models with time-varying effects or covariates. Derives jackknife confidence intervals using correlated U-statistics and evaluates a breast cancer relapse prediction model with independent validation.",
+    "area": "Prognostic model evaluation",
+    "year": 2005,
+    "topics": [
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
+  },
+  {
+    "id": "227",
+    "title": "Concordance probability and discriminatory power in proportional hazards regression",
+    "authors": "Mithat Gönen, Glenn Heller",
+    "journal": "Biometrika (2005)",
+    "url": "https://doi.org/10.1093/biomet/92.4.965",
+    "summary": "Derives concordance probability for the Cox proportional hazards model as a function of regression coefficients and the covariate distribution. Develops an estimator without direct use of observed event or censoring times, establishes its asymptotic distribution using U-statistic theory, and illustrates application to lung cancer prediction.",
+    "area": "Prognostic model evaluation",
+    "year": 2005,
+    "topics": [
+      {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
   },
   {
     "id": "83",
@@ -1971,6 +2058,28 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Survival prediction and model assessment"
   },
   {
+    "id": "228",
+    "title": "On the C-statistics for evaluating overall adequacy of risk prediction procedures with censored survival data",
+    "authors": "Hajime Uno, Tianxi Cai, Michael J. Pencina, Ralph B. D’Agostino, L. J. Wei",
+    "journal": "Statistics in Medicine (2011)",
+    "url": "https://doi.org/10.1002/sim.4154",
+    "summary": "Proposes an inverse probability of censoring weighted C-statistic targeting a concordance measure that does not depend on the study-specific censoring distribution. Establishes consistency and large-sample inference and examines finite-sample performance for assessing risk-score discrimination with censored outcomes.",
+    "area": "Prognostic model evaluation",
+    "year": 2011,
+    "topics": [
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
+  },
+  {
     "id": "51",
     "title": "Why significant variables aren’t automatically good predictors",
     "authors": "Adeline Lo, Herman Chernoff, Tian Zheng, Shaw-Hwa Lo",
@@ -1987,6 +2096,28 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Predictor selection",
     "primaryCategory": "Statistical prediction"
+  },
+  {
+    "id": "226",
+    "title": "Assessing the prediction accuracy of a cure model for censored survival data with long-term survivors: Application to breast cancer data",
+    "authors": "Junichi Asano, Akihiro Hirakawa",
+    "journal": "Journal of Biopharmaceutical Statistics (2017)",
+    "url": "https://doi.org/10.1080/10543406.2017.1293082",
+    "summary": "Proposes C-statistics weighted by cure status to evaluate discrimination in Cox proportional hazards cure models, complementing AUC assessment of cure probabilities. Studies estimator and confidence-interval performance through simulations and demonstrates predictive model selection with breast cancer data.",
+    "area": "Statistical prediction",
+    "year": 2017,
+    "topics": [
+      {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Cox proportional hazards",
+    "primaryCategory": "Cure models and long-term survival"
   },
   {
     "id": "88",
@@ -2066,6 +2197,28 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Sample size and power",
     "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
+    "id": "225",
+    "title": "A practical perspective on the concordance index for the evaluation and selection of prognostic time-to-event models",
+    "authors": "Enrico Longato, Martina Vettoretti, Barbara Di Camillo",
+    "journal": "Journal of Biomedical Informatics (2020)",
+    "url": "https://doi.org/10.1016/j.jbi.2020.103496",
+    "summary": "Explains practical interpretation of the C-index for survival model evaluation and selection. Highlights dependence on the evaluation time horizon and the nonlinear relationship between concordance and numbers of incorrectly ranked subjects, and discusses how these features affect comparisons of prognostic models.",
+    "area": "Prognostic model evaluation",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "C-index",
+        "chinese": "一致性指數；預後模型辨識力；concordance"
+      },
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      }
+    ],
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
   },
   {
     "id": "90",
