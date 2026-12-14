@@ -164,6 +164,10 @@ def infer_topics(record):
 def infer_data_type(record):
     corpus = " ".join(str(value) for value in record.values()).lower()
     title = record.get("title", "").casefold()
+    if title.startswith("mixture cure model methodology in survival analysis:"):
+        return "Review"
+    if "insufficient follow-up" in title and re.search(r"\bcure\b", title):
+        return "Insufficient follow-up (mixture cure models)"
     if re.search(r"clustered right[- ]censored", title):
         return "Clustered right-censored data"
     for label, terms in DATA_TYPE_RULES:

@@ -16,16 +16,21 @@ const twoSampleCollection = 'Two-sample inference with censored data';
 const twoSamplePaperIds = new Set(['40', '42', '52', '69', '70', '71', '156', '199', '206', '210']);
 
 const clusteredCollection = 'Clustered right-censored data';
+const insufficientFollowUpCollection = 'Insufficient follow-up (mixture cure models)';
 
 function paperCollections(paper) {
   const collections = new Set([paper.primaryCategory || paper.area]);
   if (twoSamplePaperIds.has(String(paper.id))) collections.add(twoSampleCollection);
   if (paper.dataType === clusteredCollection) collections.add(clusteredCollection);
+  if (paper.dataType === insufficientFollowUpCollection || String(paper.id) === '162') {
+    collections.add(insufficientFollowUpCollection);
+  }
   return [...collections];
 }
 
 const collectionKeywords = {
   'Chien-Lin Su and collaborators': 'recurrent events · pseudo-observations · doubly robust estimation',
+  [insufficientFollowUpCollection]: 'mixture cure models · sufficient follow-up · cure rate estimation',
   [clusteredCollection]: 'paired survival data · within-cluster correlation · fixed-time survival comparisons',
   [causalCollection]: 'propensity scores · marginal structural models · g-formula',
   'Clinical infectious diseases': 'antiviral therapy · COVID-19 · clinical trials',

@@ -1207,7 +1207,7 @@ window.PAPER_CATALOG = [
     "area": "Ingrid Van Keilegom and collaborators",
     "year": 2022,
     "topics": [],
-    "dataType": "Other / not yet classified",
+    "dataType": "Insufficient follow-up (mixture cure models)",
     "primaryCategory": "Ingrid Van Keilegom and collaborators"
   },
   {
@@ -1243,7 +1243,7 @@ window.PAPER_CATALOG = [
         "chinese": "無母數推論；NPMLE；單調估計"
       }
     ],
-    "dataType": "Other / not yet classified",
+    "dataType": "Insufficient follow-up (mixture cure models)",
     "primaryCategory": "Ingrid Van Keilegom and collaborators"
   },
   {
@@ -4300,7 +4300,7 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Other / not yet classified",
+    "dataType": "Review",
     "primaryCategory": "Cure models and long-term survival"
   },
   {
