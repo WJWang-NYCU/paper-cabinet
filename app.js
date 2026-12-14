@@ -192,17 +192,17 @@ function render() {
     const heading = document.createElement('summary'); heading.className = 'area-title';
     heading.innerHTML = `<span class="area-copy"><span class="area-name">${area}</span><small class="area-keywords">${collectionKeywords[area] || 'related research papers'}</small></span><span class="area-meta"><strong>${papers.length} papers</strong><em>Open</em></span>`;
     section.append(heading);
-    const byDataType = new Map();
+    const byGroup = new Map();
     papers.forEach(paper => {
-      const dataType = paper.dataType || 'Other / not yet classified';
-      if (!byDataType.has(dataType)) byDataType.set(dataType, []);
-      byDataType.get(dataType).push(paper);
+      const groupName = paper.collectionSection || paper.dataType || 'Other / not yet classified';
+      if (!byGroup.has(groupName)) byGroup.set(groupName, []);
+      byGroup.get(groupName).push(paper);
     });
-    [...byDataType.entries()].sort(([a], [b]) => a.localeCompare(b)).forEach(([dataType, typedPapers]) => {
+    [...byGroup.entries()].sort(([a], [b]) => a.localeCompare(b)).forEach(([groupName, groupedPapers]) => {
       const group = document.createElement('section'); group.className = 'data-type';
-      const subheading = document.createElement('h3'); subheading.className = 'data-type-title'; subheading.textContent = dataType;
+      const subheading = document.createElement('h3'); subheading.className = 'data-type-title'; subheading.textContent = groupName;
       group.append(subheading);
-      typedPapers.forEach(paper => group.append(makePaper(paper)));
+      groupedPapers.forEach(paper => group.append(makePaper(paper)));
       section.append(group);
     });
     catalogElement.append(section);

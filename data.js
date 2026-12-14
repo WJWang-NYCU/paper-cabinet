@@ -4173,5 +4173,47 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Heart-failure trial data",
     "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "205",
+    "title": "Doubly robust estimation and causal inference for recurrent event data",
+    "authors": "Chien-Lin Su, Russell Steele, Ian Shrier",
+    "journal": "Statistics in Medicine (2020)",
+    "url": "https://doi.org/10.1002/sim.8541",
+    "summary": "Combines a treatment-weighted Nelson–Aalen estimator with conditional regression under a semiparametric multiplicative rate model to estimate causal effects on recurrent events. Establishes consistency and asymptotic normality and provides residual diagnostics, simulations, and an application to circus artist injuries.",
+    "area": "Causal inference",
+    "year": 2020,
+    "topics": [
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference",
+    "collectionSection": "Chien-Lin Su and collaborators"
+  },
+  {
+    "id": "204",
+    "title": "Causal inference for recurrent event data using pseudo-observations",
+    "authors": "Chien-Lin Su, Robert W. Platt, Jean-François Plante",
+    "journal": "Biostatistics (2022)",
+    "url": "https://doi.org/10.1093/biostatistics/kxaa020",
+    "summary": "Uses pseudo-observations to compare cumulative rate functions in observational recurrent-event studies. Proposes treatment weighting, regression, and doubly robust estimators, bootstrap variance estimation, residual diagnostics, and adjusted two-sample tests. Applied to hospital readmission data.",
+    "area": "Causal inference",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Causal inference",
+    "collectionSection": "Chien-Lin Su and collaborators"
   }
 ];

@@ -281,6 +281,12 @@ def main():
             paper["area"] = "Prognostic model evaluation"
             paper["dataType"] = "C-index and concordance"
         paper["primaryCategory"] = infer_primary_category(paper)
+        if (
+            paper["area"] in {"Causal inference", "Causal inference — Chien-Lin Su"}
+            and "chien-lin su" in paper["authors"].casefold()
+        ):
+            paper["primaryCategory"] = "Causal inference"
+            paper["collectionSection"] = "Chien-Lin Su and collaborators"
         catalog.append(paper)
 
     # Curated reference sets can supplement an Excel catalogue.  Keeping these
