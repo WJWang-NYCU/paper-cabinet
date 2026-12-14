@@ -13,7 +13,7 @@ const unclassifiedDataType = 'Other / not yet classified';
 const causalFoundations = 'Foundations and Methods';
 
 const collectionKeywords = {
-  'Ye and Shao': 'covariate adjustment · randomized trials · survival and recurrent events',
+  'Chien-Lin Su and collaborators': 'recurrent events · pseudo-observations · doubly robust estimation',
   [causalCollection]: 'propensity scores · marginal structural models · g-formula',
   'Clinical infectious diseases': 'antiviral therapy · COVID-19 · clinical trials',
   'Clinical oncology': 'immunotherapy · long-term survival · treatment outcomes',
@@ -46,6 +46,8 @@ const collectionKeywords = {
   'Tsiatis and collaborators': 'semiparametric inference · covariate adjustment · event-time models',
   'Two-sample inference with censored data': 'two-sample comparisons · censored data · survival distributions',
   'Tumor-incidence data methods': 'carcinogenesis · tumor occurrence · animal studies',
+  'Vansteelandt and collaborators': 'doubly robust inference · high-dimensional confounding · efficient influence functions',
+  'Ye and Shao': 'covariate adjustment · randomized trials · survival and recurrent events',
 };
 
 const conceptAliases = [
@@ -214,6 +216,13 @@ function render() {
       const group = document.createElement('section'); group.className = 'data-type';
       const subheading = document.createElement('h3'); subheading.className = 'data-type-title'; subheading.textContent = groupName;
       group.append(subheading);
+      const keywords = collectionKeywords[groupName];
+      if (keywords) {
+        const topicLine = document.createElement('small');
+        topicLine.className = 'area-keywords';
+        topicLine.textContent = keywords;
+        group.append(topicLine);
+      }
       groupedPapers.forEach(paper => group.append(makePaper(paper)));
       section.append(group);
     });
