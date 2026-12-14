@@ -11,6 +11,16 @@ const typeFilter = document.querySelector('#type-filter');
 const causalCollection = 'Causal inference';
 const unclassifiedDataType = 'Other / not yet classified';
 const causalFoundations = 'Foundations and Methods';
+const twoSampleCollection = 'Two-sample inference with censored data';
+// Also list methods that directly compare two groups with censored survival outcomes.
+const twoSamplePaperIds = new Set(['40', '42', '52', '69', '70', '71', '156', '199', '206', '210']);
+
+function paperCollections(paper) {
+  const primary = paper.primaryCategory || paper.area;
+  return primary !== twoSampleCollection && twoSamplePaperIds.has(String(paper.id))
+    ? [primary, twoSampleCollection]
+    : [primary];
+}
 
 const collectionKeywords = {
   'Chien-Lin Su and collaborators': 'recurrent events · pseudo-observations · doubly robust estimation',
@@ -44,7 +54,7 @@ const collectionKeywords = {
   "Strawderman's papers": 'causal inference · censoring martingales · survivor functions',
   'Treatment effects in survival studies': 'restricted mean survival time · treatment effects',
   'Tsiatis and collaborators': 'semiparametric inference · covariate adjustment · event-time models',
-  'Two-sample inference with censored data': 'two-sample comparisons · censored data · survival distributions',
+  [twoSampleCollection]: 'two-sample comparisons · censored data · survival distributions',
   'Tumor-incidence data methods': 'carcinogenesis · tumor occurrence · animal studies',
   'Vansteelandt and collaborators': 'doubly robust inference · high-dimensional confounding · efficient influence functions',
   'Ye and Shao': 'covariate adjustment · randomized trials · survival and recurrent events',
@@ -129,7 +139,7 @@ function addOption(select, value, label) {
 function updateTypeOptions() {
   const selectedArea = areaFilter.value;
   const selectedType = typeFilter.value;
-  const source = selectedArea ? catalog.filter(paper => (paper.primaryCategory || paper.area) === selectedArea) : catalog;
+  const source = selectedArea ? catalog.filter(paper => paperCollections(paper).includes(selectedArea)) : catalog;
   const types = [...new Set(source.map(paper => paper.dataType || 'Unclassified'))].sort((a, b) => a.localeCompare(b));
   typeFilter.replaceChildren();
   addOption(typeFilter, '', 'All classifications');
@@ -140,10 +150,9 @@ function updateTypeOptions() {
 function renderAreaIndex() {
   const selectedArea = areaFilter.value;
   const counts = new Map();
-  catalog.forEach(paper => {
-    const category = paper.primaryCategory || paper.area;
+  catalog.forEach(paper => paperCollections(paper).forEach(category => {
     counts.set(category, (counts.get(category) || 0) + 1);
-  });
+  }));
   areaIndex.replaceChildren();
   const entries = [['', 'All papers', catalog.length], ...[...counts.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([area, count]) => [area, area, count])];
   entries.forEach(([value, label, count]) => {
@@ -163,7 +172,7 @@ function renderAreaIndex() {
 }
 
 function buildBrowseControls() {
-  const areas = [...new Set(catalog.map(paper => paper.primaryCategory || paper.area))].sort((a, b) => a.localeCompare(b));
+  const areas = [...new Set(catalog.flatMap(paperCollections))].sort((a, b) => a.localeCompare(b));
   areaFilter.replaceChildren();
   addOption(areaFilter, '', 'All collections');
   areas.forEach(area => addOption(areaFilter, area, area));
@@ -175,7 +184,7 @@ function render() {
   const selectedArea = areaFilter.value;
   const selectedType = typeFilter.value;
   const matchesFound = catalog.filter(paper => matches(paper, query)
-    && (!selectedArea || (paper.primaryCategory || paper.area) === selectedArea)
+    && (!selectedArea || paperCollections(paper).includes(selectedArea))
     && (!selectedType || (paper.dataType || 'Unclassified') === selectedType));
   clearButton.hidden = !query && !selectedArea && !selectedType;
   countElement.textContent = query || selectedArea || selectedType
@@ -192,9 +201,11 @@ function render() {
   }
   const grouped = new Map();
   matchesFound.sort((a,b) => a.year - b.year || a.title.localeCompare(b.title)).forEach(paper => {
-    const category = paper.primaryCategory || paper.area;
-    if (!grouped.has(category)) grouped.set(category, []);
-    grouped.get(category).push(paper);
+    const categories = selectedArea ? [selectedArea] : paperCollections(paper);
+    categories.forEach(category => {
+      if (!grouped.has(category)) grouped.set(category, []);
+      grouped.get(category).push(paper);
+    });
   });
   [...grouped.entries()].sort(([a], [b]) => a.localeCompare(b)).forEach(([area, papers]) => {
     const section = document.createElement('details'); section.className = 'area';
