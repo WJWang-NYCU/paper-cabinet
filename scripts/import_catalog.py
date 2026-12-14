@@ -163,6 +163,9 @@ def infer_topics(record):
 
 def infer_data_type(record):
     corpus = " ".join(str(value) for value in record.values()).lower()
+    title = record.get("title", "").casefold()
+    if re.search(r"clustered right[- ]censored", title):
+        return "Clustered right-censored data"
     for label, terms in DATA_TYPE_RULES:
         if any(term in corpus for term in terms):
             return label

@@ -3243,7 +3243,7 @@ window.PAPER_CATALOG = [
         "chinese": "存活分析；事件時間；發病時間；設限資料"
       }
     ],
-    "dataType": "Censored event-time data",
+    "dataType": "Clustered right-censored data",
     "primaryCategory": "Censoring and survival-data methods"
   },
   {
