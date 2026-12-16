@@ -4953,5 +4953,101 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Heart-failure trial data",
     "primaryCategory": "Recurrent events and HF-ACTION"
+  },
+  {
+    "id": "239",
+    "title": "Disentangling Whether from When in a Neural Mixture Cure Model for Failure Time Data",
+    "authors": "Matthew Engelhard, Ricardo Henao",
+    "journal": "Proceedings of Machine Learning Research, AISTATS (2022)",
+    "url": "https://proceedings.mlr.press/v151/engelhard22a.html",
+    "summary": "Develops a neural mixture cure model that separates information predicting failure occurrence from information predicting failure timing. Uses representation learning and ideas from causal inference to improve timing prediction without specifying parametric failure distributions and to mitigate selection effects in observed failure and censoring times.",
+    "area": "Machine learning",
+    "year": 2022,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Cure models and long-term survival"
+  },
+  {
+    "id": "242",
+    "title": "Efficient estimation of semiparametric transformation models for counting processes",
+    "authors": "Donglin Zeng, D. Y. Lin",
+    "journal": "Biometrika (2006)",
+    "url": "https://doi.org/10.1093/biomet/93.3.627",
+    "summary": "Develops transformation models for counting-process intensities with potentially time-varying covariates, encompassing proportional intensity and linear transformation models. Establishes consistency, asymptotic normality, efficient regression estimation, and variance estimation for nonparametric maximum likelihood estimators. Includes simulations and two medical studies.",
+    "area": "Semiparametric inference",
+    "year": 2006,
+    "topics": [
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Semiparametric methods"
+  },
+  {
+    "id": "240",
+    "title": "Concordance measure and discriminatory accuracy in transformation cure models",
+    "authors": "Yilong Zhang, Yongzhao Shao",
+    "journal": "Biostatistics (2018)",
+    "url": "https://doi.org/10.1093/biostatistics/kxx016",
+    "summary": "Develops concordance-based k-index measures for transformation models, including promotion time and mixture cure models with latent cure status. Provides explicit consistent estimators and asymptotic normality under the assumed models, with limits independent of the censoring distribution. Illustrated through simulations and melanoma data.",
+    "area": "Prognostic model evaluation",
+    "year": 2018,
+    "topics": [
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Cure models and long-term survival"
+  },
+  {
+    "id": "241",
+    "title": "Semiparametric Transformation Models for Survival Data With a Cure Fraction",
+    "authors": "Donglin Zeng, Guosheng Yin, Joseph G. Ibrahim",
+    "journal": "Journal of the American Statistical Association (2006)",
+    "url": "https://doi.org/10.1198/016214505000001122",
+    "summary": "Proposes biologically motivated semiparametric transformation cure models encompassing proportional hazards and proportional odds cure models. Develops a recursive maximum likelihood algorithm and establishes consistency, asymptotic normality, and semiparametric efficiency for regression estimates. Evaluates performance through simulations and a melanoma clinical trial.",
+    "area": "Statistical methodology",
+    "year": 2006,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Clinical trials",
+    "primaryCategory": "Cure models and long-term survival"
   }
 ];
