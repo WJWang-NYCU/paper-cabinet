@@ -1265,6 +1265,24 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Ingrid Van Keilegom and collaborators"
   },
   {
+    "id": "238",
+    "title": "The wisdom of the commons: ensemble tree classifiers for prostate cancer prognosis",
+    "authors": "James A. Koziol, Anne C. Feng, Zhenyu Jia, Yipeng Wang, Seven Goodison, Michael McClelland, Dan Mercola",
+    "journal": "Bioinformatics (2009)",
+    "url": "https://doi.org/10.1093/bioinformatics/btn354",
+    "summary": "Combines gene-expression-based regression trees into ensemble consensus classifiers for prostate cancer prognosis after radical prostatectomy. In two clinical datasets, identifies nonprogressors, early progressors, and late progressors; the consensus classifications predict time to progression independently of established clinical prognostic factors.",
+    "area": "Machine learning",
+    "year": 2009,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Machine learning"
+  },
+  {
     "id": "34",
     "title": "Deep Kernel Learning",
     "authors": "Andrew Gordon Wilson, Zhiting Hu, Ruslan Salakhutdinov, Eric P. Xing",
@@ -1932,6 +1950,42 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Statistical prediction"
   },
   {
+    "id": "232",
+    "title": "The Meaning and Use of the Area under a Receiver Operating Characteristic (ROC) Curve",
+    "authors": "James A. Hanley, Barbara J. McNeil",
+    "journal": "Radiology (1982)",
+    "url": "https://doi.org/10.1148/radiology.143.1.7063747",
+    "summary": "Interprets AUC as the probability that a randomly selected diseased subject ranks above a nondiseased subject and relates this probability to the Wilcoxon statistic. Provides approximate standard errors and guidance for sample sizes needed for precise AUC estimation and diagnostic accuracy comparisons.",
+    "area": "Statistical prediction",
+    "year": 1982,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
+    "id": "234",
+    "title": "A Method of Comparing the Areas under Receiver Operating Characteristic Curves Derived from the Same Cases",
+    "authors": "James A. Hanley, Barbara J. McNeil",
+    "journal": "Radiology (1983)",
+    "url": "https://doi.org/10.1148/radiology.148.3.6878708",
+    "summary": "Compares ROC areas estimated from the same patients while accounting for correlation due to paired ratings. Uses the AUC–Wilcoxon relationship and binormal assumptions to approximate between-area correlation, improving standard-error estimation and power for paired diagnostic comparisons.",
+    "area": "Statistical prediction",
+    "year": 1983,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
     "id": "84",
     "title": "Assessment and comparison of prognostic classification schemes for survival data",
     "authors": "Erika Graf, Claudia Schmoor, Willi Sauerbrei, Martin Schumacher",
@@ -2032,6 +2086,36 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Prognostic model evaluation"
   },
   {
+    "id": "235",
+    "title": "Survival Model Predictive Accuracy and ROC Curves",
+    "authors": "Patrick J. Heagerty, Yingye Zheng",
+    "journal": "Biometrics (2005)",
+    "url": "https://doi.org/10.1111/j.0006-341X.2005.030814.x",
+    "summary": "Develops time-dependent sensitivity, specificity, and ROC summaries based on survival risk sets and connects them to global concordance. Shows how Cox regression output can estimate these measures and introduces semiparametric methods for proportional and nonproportional hazards, with simulations and survival-data applications.",
+    "area": "Prognostic model evaluation",
+    "year": 2005,
+    "topics": [
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
+  },
+  {
     "id": "83",
     "title": "Consistent estimation of the expected Brier score in general survival models with right-censored event times",
     "authors": "Thomas A. Gerds, Martin Schumacher",
@@ -2058,6 +2142,54 @@ window.PAPER_CATALOG = [
     "primaryCategory": "Survival prediction and model assessment"
   },
   {
+    "id": "237",
+    "title": "The Concordance Index C and the Mann–Whitney Parameter Pr(X > Y) with Randomly Censored Data",
+    "authors": "James A. Koziol, Zhenyu Jia",
+    "journal": "Biometrical Journal (2009)",
+    "url": "https://doi.org/10.1002/bimj.200800228",
+    "summary": "Shows that Harrell’s C for comparing two survival distributions targets a censoring-dependent parameter under random censoring rather than the Mann–Whitney probability Pr(X > Y). Recommends Efron’s estimator of that probability and compares the approaches through simulations and prostate cancer prognosis data.",
+    "area": "Prognostic model evaluation",
+    "year": 2009,
+    "topics": [
+      {
+        "english": "C-index",
+        "chinese": "一致性指數；預後模型辨識力；concordance"
+      },
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
+  },
+  {
+    "id": "236",
+    "title": "Estimation methods for time-dependent AUC models with survival data",
+    "authors": "Hung Hung, Chin-Tsang Chiang",
+    "journal": "Canadian Journal of Statistics (2010)",
+    "url": "https://doi.org/10.1002/cjs.10046",
+    "summary": "Proposes a nonparametric estimator of time-dependent AUC and generalized linear models with time-varying coefficients for covariate-specific AUC. Develops estimation procedures, limiting Gaussian processes, variance estimates, and confidence regions, with simulations and an ACTG 175 application.",
+    "area": "Statistical prediction",
+    "year": 2010,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
     "id": "228",
     "title": "On the C-statistics for evaluating overall adequacy of risk prediction procedures with censored survival data",
     "authors": "Hajime Uno, Tianxi Cai, Michael J. Pencina, Ralph B. D’Agostino, L. J. Wei",
@@ -2074,6 +2206,28 @@ window.PAPER_CATALOG = [
       {
         "english": "Survival analysis",
         "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
+  },
+  {
+    "id": "233",
+    "title": "Interpreting the concordance statistic of a logistic regression model: relation to the variance and odds ratio of a continuous explanatory variable",
+    "authors": "Peter C. Austin, Ewout W. Steyerberg",
+    "journal": "BMC Medical Research Methodology (2012)",
+    "url": "https://doi.org/10.1186/1471-2288-12-82",
+    "summary": "Derives relationships between logistic-model concordance, a continuous predictor’s odds ratio, and its variance under binormal assumptions. Uses simulations to examine other predictor distributions and shows why discrimination depends on population heterogeneity as well as effect size.",
+    "area": "Prognostic model evaluation",
+    "year": 2012,
+    "topics": [
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
       }
     ],
     "dataType": "C-index and concordance",
