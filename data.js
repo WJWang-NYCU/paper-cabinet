@@ -5049,5 +5049,133 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Clinical trials",
     "primaryCategory": "Cure models and long-term survival"
+  },
+  {
+    "id": "246",
+    "title": "Comment on “Usefulness of artificial intelligence for predicting recurrence following surgery for pancreatic cancer: Retrospective cohort study”",
+    "authors": "Yu Cai",
+    "journal": "International Journal of Surgery (2021)",
+    "url": "https://doi.org/10.1016/j.ijsu.2021.106117",
+    "summary": "Commentary on AI prediction of pancreatic cancer recurrence after surgery. Raises concerns about omission of preoperative treatment and established prognostic factors, discusses limited discrimination, and suggests considering serum biomarkers such as CA19-9 when evaluating prediction models.",
+    "area": "Clinical oncology",
+    "year": 2021,
+    "topics": [],
+    "dataType": "Clinical review / outcome perspective",
+    "primaryCategory": "Clinical oncology"
+  },
+  {
+    "id": "249",
+    "title": "Training artificial neural networks directly on the concordance index for censored data using genetic algorithms",
+    "authors": "Jonas Kalderstam, Patrik Edén, Pär-Ola Bendahl, Carina Strand, Mårten Fernö, Mattias Ohlsson",
+    "journal": "Artificial Intelligence in Medicine (2013)",
+    "url": "https://doi.org/10.1016/j.artmed.2013.03.001",
+    "summary": "Trains neural-network ensembles directly on the C-index using genetic algorithms. Compares performance with Cox regression in nonlinear simulated data and a breast cancer dataset. Finds improved discrimination in the nonlinear simulation and similar performance to Cox regression in the clinical example.",
+    "area": "Prognostic model evaluation",
+    "year": 2013,
+    "topics": [
+      {
+        "english": "C-index",
+        "chinese": "一致性指數；預後模型辨識力；concordance"
+      },
+      {
+        "english": "Concordance",
+        "chinese": "一致性；Kendall's tau；排序關聯"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "C-index and concordance",
+    "primaryCategory": "Prognostic model evaluation"
+  },
+  {
+    "id": "247",
+    "title": "A Selective Review on Random Survival Forests for High Dimensional Data",
+    "authors": "Hong Wang, Gang Li",
+    "journal": "Quantitative Bio-Science (2017)",
+    "url": "https://doi.org/10.22283/qbs.2017.36.2.85",
+    "summary": "Reviews random survival forests for high-dimensional time-to-event data. Introduces the ensemble framework and surveys splitting criteria, variable selection, advanced topics, biomedical applications, and directions for further methodological research.",
+    "area": "Machine learning",
+    "year": 2017,
+    "topics": [],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Survival prediction and model assessment"
+  },
+  {
+    "id": "245",
+    "title": "A survival tree based on stabilized score tests for high-dimensional covariates",
+    "authors": "Takeshi Emura, Wei-Chern Hsu, Wen-Chi Chou",
+    "journal": "Journal of Applied Statistics (2023)",
+    "url": "https://doi.org/10.1080/02664763.2021.1990224",
+    "summary": "Proposes survival trees using stabilized score tests to improve splitting with high-dimensional covariates. Develops a matrix-based testing algorithm and recursive partitioning, implemented in the uni.survival.tree R package. Evaluates performance through simulations and lung cancer data.",
+    "area": "Machine learning",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "248",
+    "title": "Comparison of State-of-the-Art Neural Network Survival Models with the Pooled Cohort Equations for Cardiovascular Disease Risk Prediction",
+    "authors": "Yu Deng, Lei Liu, Hongmei Jiang, Yifan Peng, Yishu Wei, Zhiyang Zhou, Yizhen Zhong, Yun Zhao, Xiaoyun Yang, Jingzhi Yu, Zhiyong Lu, Abel Kho, Hongyan Ning, Norrina B. Allen, John T. Wilkins, Kiang Liu, Donald M. Lloyd-Jones, Lihui Zhao",
+    "journal": "BMC Medical Research Methodology (2023)",
+    "url": "https://doi.org/10.1186/s12874-022-01829-w",
+    "summary": "Compares Nnet-survival, DeepSurv, Cox-nnet, an interaction-augmented Cox model, and Pooled Cohort Equations for 10-year cardiovascular risk using six cohorts. Evaluates discrimination and calibration with common predictors across race and sex groups; performance varies by group, and all models overestimate risk in external validation.",
+    "area": "Machine learning",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Cox proportional hazards",
+        "chinese": "Cox 比例風險模型；比例風險迴歸"
+      }
+    ],
+    "dataType": "Cox proportional hazards",
+    "primaryCategory": "Machine learning"
+  },
+  {
+    "id": "243",
+    "title": "High-Dimensional Survival Analysis: Methods and Applications",
+    "authors": "Stephen Salerno, Yi Li",
+    "journal": "Annual Review of Statistics and Its Application (2023)",
+    "url": "https://doi.org/10.1146/annurev-statistics-032921-022127",
+    "summary": "Reviews feature selection, statistical inference, and machine learning approaches for survival prediction with high-dimensional covariates. Explains statistical principles and extensions involving competing and semi-competing events, illustrated using the Boston Lung Cancer Survival Cohort.",
+    "area": "Machine learning",
+    "year": 2023,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Regression models for survival data"
+  },
+  {
+    "id": "244",
+    "title": "Deep learning for survival analysis: a review",
+    "authors": "Simon Wiegrebe, Philipp Kopper, Raphael Sonabend, Bernd Bischl, Andreas Bender",
+    "journal": "Artificial Intelligence Review (2024)",
+    "url": "https://doi.org/10.1007/s10462-023-10681-3",
+    "summary": "Systematically reviews deep learning methods for time-to-event analysis, classifying methods by survival tasks and neural-network attributes. Highlights the concentration on single-event right-censored settings and gaps in more complex settings. Provides an open interactive methods database at survival-org.github.io/DL4Survival.",
+    "area": "Machine learning",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
   }
 ];
