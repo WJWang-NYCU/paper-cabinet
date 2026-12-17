@@ -5177,5 +5177,218 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Censored event-time data",
     "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "259",
+    "title": "Open access epidemiological data from the COVID-19 outbreak",
+    "authors": "Bo Xu, Moritz U. G. Kraemer; Open COVID-19 Data Curation Group",
+    "journal": "The Lancet Infectious Diseases (2020)",
+    "url": "https://doi.org/10.1016/S1473-3099(20)30119-5",
+    "summary": "Describes an openly available, continuously curated repository of individual-level COVID-19 case information. Includes demographics, location, travel history, symptoms, and onset and confirmation dates to support epidemiological analysis and outbreak response.",
+    "area": "Clinical infectious diseases",
+    "year": 2020,
+    "topics": [],
+    "dataType": "Clinical evidence / review",
+    "primaryCategory": "Clinical infectious diseases"
+  },
+  {
+    "id": "257",
+    "title": "Nonparametric Estimation of a Survivorship Function with Doubly Censored Data",
+    "authors": "Bruce W. Turnbull",
+    "journal": "Journal of the American Statistical Association (1974)",
+    "url": "https://doi.org/10.1080/01621459.1974.10480146",
+    "summary": "Proposes an iterative method for estimating a response-time distribution when observations may be left or right censored. Uses product-limit and self-consistency ideas, establishes maximum likelihood and consistency properties under stated assumptions, and derives asymptotic variances and covariances.",
+    "area": "Nonparametric inference",
+    "year": 1974,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "256",
+    "title": "A Large Sample Study of Generalized Maximum Likelihood Estimators from Incomplete Data Via Self-Consistency",
+    "authors": "Wei-Yann Tsai, John Crowley",
+    "journal": "The Annals of Statistics (1985)",
+    "url": "https://doi.org/10.1214/aos/1176349740",
+    "summary": "Develops large-sample theory for self-consistent distribution estimators from incomplete data, including existence, uniform consistency, iterated-logarithm behavior, and weak convergence. Applies the framework to right-censored product-limit estimation and doubly censored data.",
+    "area": "Nonparametric inference",
+    "year": 1985,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "251",
+    "title": "Information Bounds and Nonparametric Maximum Likelihood Estimation",
+    "authors": "Piet Groeneboom, Jon A. Wellner",
+    "journal": "Birkhäuser — book (1992)",
+    "url": "https://doi.org/10.1007/978-3-0348-8621-5",
+    "summary": "Develops information bounds for nonparametric and semiparametric models and nonparametric maximum likelihood estimation in inverse problems. Covers differentiability, convolution and minimax theory, interval censoring, and deconvolution.",
+    "area": "Nonparametric inference",
+    "year": 1992,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "252",
+    "title": "Asymptotic Properties of Self-Consistent Estimators Based on Doubly Censored Data",
+    "authors": "M. G. Gu, C.-H. Zhang",
+    "journal": "The Annals of Statistics (1993)",
+    "url": "https://doi.org/10.1214/aos/1176349140",
+    "summary": "Studies self-consistent estimators of survival functions from observations subject to left or right censoring. Establishes strong uniform consistency, asymptotic normality, and asymptotic efficiency under mild conditions on the censoring distributions.",
+    "area": "Nonparametric inference",
+    "year": 1993,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "254",
+    "title": "Algorithms for computing self-consistent and maximum likelihood estimators with doubly censored data",
+    "authors": "Per A. Mykland, Jian-Jian Ren",
+    "journal": "The Annals of Statistics (1996)",
+    "url": "https://doi.org/10.1214/aos/1032298293",
+    "summary": "Characterizes self-consistent estimators and the nonparametric maximum likelihood estimator for doubly censored data. Gives necessary and sufficient conditions for a self-consistent estimator to be the NPMLE, develops computational algorithms, and examines their relationship with EM.",
+    "area": "Nonparametric inference",
+    "year": 1996,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "258",
+    "title": "A Hybrid Algorithm for Computation of the Nonparametric Maximum Likelihood Estimator from Censored Data",
+    "authors": "Jon A. Wellner, Yihui Zhan",
+    "journal": "Journal of the American Statistical Association (1997)",
+    "url": "https://doi.org/10.1080/01621459.1997.10474049",
+    "summary": "Combines EM and a modified iterative convex minorant algorithm for censored-data NPMLE computation with concave log-likelihoods. Proves global convergence and demonstrates faster convergence than EM or naive ICM for doubly censored data, facilitating bootstrap confidence bands.",
+    "area": "Nonparametric inference",
+    "year": 1997,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "253",
+    "title": "The Iterative Convex Minorant Algorithm for Nonparametric Estimation",
+    "authors": "Geurt Jongbloed",
+    "journal": "Journal of Computational and Graphical Statistics (1998)",
+    "url": "https://doi.org/10.1080/10618600.1998.10474778",
+    "summary": "Develops an iterative convex minorant algorithm for minimizing smooth convex functions under order constraints in nonparametric estimation. Establishes convergence and compares computational performance with the EM algorithm for case-2 interval-censored data.",
+    "area": "Nonparametric inference",
+    "year": 1998,
+    "topics": [
+      {
+        "english": "Interval censoring",
+        "chinese": "區間設限；兩次回診之間發病；只知道事件發生的時間區間"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Interval-censored data",
+    "primaryCategory": "Interval-censored data methods"
+  },
+  {
+    "id": "260",
+    "title": "On Algorithms for the Nonparametric Maximum Likelihood Estimator of the Failure Function With Censored Data",
+    "authors": "Ying Zhang, Mortaza Jamshidian",
+    "journal": "Journal of Computational and Graphical Statistics (2004)",
+    "url": "https://doi.org/10.1198/1061860043038",
+    "summary": "Compares iterative convex minorant, generalized Rosen projection, and EM algorithms for NPMLE computation with doubly censored and case-2 interval-censored data. Simulation studies favor hybrid EM–projection algorithms, particularly with large samples.",
+    "area": "Nonparametric inference",
+    "year": 2004,
+    "topics": [
+      {
+        "english": "Interval censoring",
+        "chinese": "區間設限；兩次回診之間發病；只知道事件發生的時間區間"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Interval-censored data",
+    "primaryCategory": "Interval-censored data methods"
+  },
+  {
+    "id": "255",
+    "title": "The choices of weights in the iterative convex minorant algorithm",
+    "authors": "Jos Smalbil",
+    "journal": "Delft University of Technology — BSc thesis (2015)",
+    "url": "https://diamhomes.ewi.tudelft.nl/~gjongbloed/teaching.html",
+    "summary": "BSc thesis on weight choices in the iterative convex minorant algorithm. Title, author, year, and degree level are confirmed by the supervisor’s university page. Full text was not located; no methodological findings are summarized.",
+    "area": "Nonparametric inference",
+    "year": 2015,
+    "topics": [
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      }
+    ],
+    "dataType": "Other / not yet classified",
+    "primaryCategory": "Nonparametric methods"
+  },
+  {
+    "id": "250",
+    "title": "Survival Analysis For Left Censored Data",
+    "authors": "Guadalupe Gomez, Olga Julià, Frederic Utzet, Melvin L. Moeschberger",
+    "journal": "Survival Analysis: State of the Art — book chapter (1992)",
+    "url": "https://doi.org/10.1007/978-94-015-7983-4_16",
+    "summary": "Derives a left-censoring analogue of the Kaplan–Meier estimator using a backward differential equation. Establishes self-consistency, a redistribution-to-the-left representation, consistency, influence functions, and asymptotic normality under independent left censoring.",
+    "area": "Statistical methodology",
+    "year": 1992,
+    "topics": [
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Censored event-time data",
+    "primaryCategory": "Censoring and survival-data methods"
   }
 ];
