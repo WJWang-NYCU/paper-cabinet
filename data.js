@@ -5390,5 +5390,269 @@ window.PAPER_CATALOG = [
     ],
     "dataType": "Censored event-time data",
     "primaryCategory": "Censoring and survival-data methods"
+  },
+  {
+    "id": "261",
+    "title": "A Linear Rank Test for Use When the Main Interest Is in Differences in Cure Rates",
+    "authors": "Robert J. Gray, Anastasios A. Tsiatis",
+    "journal": "Biometrics (1989)",
+    "url": "https://doi.org/10.2307/2531691",
+    "summary": "Derives an optimal linear rank test for alternatives emphasizing differences in cure rates and compares it with log-rank and Kaplan–Meier plateau-based tests. With censoring, the proposed test assesses equality of survival distributions with power directed toward late differences; it is not a pure test of cure-rate equality.",
+    "area": "Clinical trial design",
+    "year": 1989,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Tsiatis and collaborators"
+  },
+  {
+    "id": "262",
+    "title": "Sample size calculation for the proportional hazards cure model",
+    "authors": "Songfeng Wang, Jiajia Zhang, Wenbin Lu",
+    "journal": "Statistics in Medicine (2012)",
+    "url": "https://doi.org/10.1002/sim.5465",
+    "summary": "Develops weighted log-rank sample-size calculations under a mixture cure model with proportional hazards among uncured patients and logistic cure probabilities. Allows treatment differences in uncured survival, cure fraction, or both, and examines accrual patterns and accrual and follow-up durations using simulations and a melanoma trial.",
+    "area": "Clinical trial design",
+    "year": 2012,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Cure models and long-term survival"
+  },
+  {
+    "id": "263",
+    "title": "NPHMC: An R-package for estimating sample size of proportional hazards mixture cure model",
+    "authors": "Chao Cai, Songfeng Wang, Wenbin Lu, Jiajia Zhang",
+    "journal": "Computer Methods and Programs in Biomedicine (2014)",
+    "url": "https://doi.org/10.1016/j.cmpb.2013.10.001",
+    "summary": "Presents the NPHMC R package for sample-size and power calculations in trials with a cure fraction under a proportional hazards mixture cure model. Implements parametric exponential and Weibull survival specifications and a nonparametric approach using historical data, with options for accrual patterns and follow-up duration.",
+    "area": "Clinical trial design",
+    "year": 2014,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Cure models and long-term survival"
+  },
+  {
+    "id": "265",
+    "title": "A novel sample size formula for the weighted log-rank test under the proportional hazards cure model",
+    "authors": "Xiaoping Xiong, Jianrong Wu",
+    "journal": "Pharmaceutical Statistics (2017)",
+    "url": "https://doi.org/10.1002/pst.1790",
+    "summary": "Derives a weighted log-rank sample-size formula under fixed alternatives in proportional hazards cure models, providing an alternative to local-alternative approximations. Evaluates its accuracy in simulations for designing survival trials with cure fractions.",
+    "area": "Clinical trial design",
+    "year": 2017,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Cure models and long-term survival"
+  },
+  {
+    "id": "264",
+    "title": "Sample size calculation for testing differences between cure rates with the optimal log-rank test",
+    "authors": "Jianrong Wu",
+    "journal": "Journal of Biopharmaceutical Statistics (2017)",
+    "url": "https://doi.org/10.1080/10543406.2016.1148711",
+    "summary": "Derives sample-size formulas for optimal weighted and standard log-rank tests when groups differ in cure probabilities and share the same uncured survival distribution. Uses local proportional-distributions alternatives and evaluates accuracy and relative efficiency through simulations.",
+    "area": "Clinical trial design",
+    "year": 2017,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Sample size and power for survival trials"
+  },
+  {
+    "id": "266",
+    "title": "Sample size calculation for mixture cure model with restricted mean survival time as a primary endpoint",
+    "authors": "Zhaojin Li, Xiang Geng, Yawen Hou, Zheng Chen",
+    "journal": "Statistical Methods in Medical Research (2024)",
+    "url": "https://doi.org/10.1177/09622802241265501",
+    "summary": "Develops sample-size calculations for a mixture cure model using the between-group restricted mean survival time difference. Accommodates nonproportional hazards in uncured survival, evaluates accuracy through simulations, and illustrates the approach using an endometrial cancer trial.",
+    "area": "Clinical trial design",
+    "year": 2024,
+    "topics": [
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
+        "english": "Restricted mean survival time",
+        "chinese": "限制平均存活時間；限制平均失去時間"
+      },
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Sample size and power",
+    "primaryCategory": "Cure models and long-term survival"
+  },
+  {
+    "id": "267",
+    "title": "A General Approach for Sample Size Calculation With Nonproportional Hazards and Cure Rates",
+    "authors": "Huan Cheng, Xiaoyun Li, Jianghua He",
+    "journal": "Pharmaceutical Statistics (2025)",
+    "url": "https://doi.org/10.1002/pst.70024",
+    "summary": "Introduces a unified sample-size approach accommodating different cure models and nonproportional hazards, including delayed treatment effects and crossing hazards. Supports weighted log-rank and Maxcombo tests, with Monte Carlo validation and comparisons against existing methods.",
+    "area": "Clinical trial design",
+    "year": 2025,
+    "topics": [
+      {
+        "english": "Log-rank tests and weighting",
+        "chinese": "log-rank 檢定；加權；傾向分數加權"
+      },
+      {
+        "english": "Sample size and power",
+        "chinese": "樣本數；檢定力；試驗設計"
+      },
+      {
+        "english": "Nonproportional hazards",
+        "chinese": "非比例風險；比例風險假設"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Log-rank tests and weighting",
+    "primaryCategory": "Cure models and long-term survival"
+  },
+  {
+    "id": "269",
+    "title": "Efficient Estimation for the Proportional Odds Model with Bivariate Current Status Data",
+    "authors": "Bin Zhang, Xingwei Tong, Jianguo Sun",
+    "journal": "Far East Journal of Theoretical Statistics (2009)",
+    "url": "https://www.pphmj.com/abstract/3880.htm",
+    "summary": "Develops efficient estimation of regression parameters for bivariate current status data using a copula joint survival model with marginal proportional odds models. Evaluates finite-sample performance through simulations and illustrates the approach using a tumorigenicity experiment.",
+    "area": "Semiparametric inference",
+    "year": 2009,
+    "topics": [
+      {
+        "english": "Current status data",
+        "chinese": "現況資料；每人只檢查一次；只知道檢查時是否已發病"
+      },
+      {
+        "english": "Semiparametric inference",
+        "chinese": "半參數推論；未知基線函數；效率界"
+      },
+      {
+        "english": "Regression models",
+        "chinese": "迴歸分析；共變數效果；比例勝算；比例風險"
+      }
+    ],
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
+  },
+  {
+    "id": "270",
+    "title": "A generalization of the Mantel-Haenszel tests to bivariate current status data",
+    "authors": "Kam-Fai Wong, Wei-Yann Tsai",
+    "journal": "Manuscript — journal publication not verified (n.d.)",
+    "url": "https://statsite.nuk.edu.tw/var/file/37/1037/img/1127/kfwong.pdf",
+    "summary": "Develops generalized Mantel–Haenszel tests for bivariate current status data, with asymptotic properties, simulations, and a Taiwanese community cardiovascular epidemiology example. Summary based on the supplied manuscript and matching seminar abstract; a formal journal version has not been verified.",
+    "area": "Statistical methodology",
+    "year": 9999,
+    "topics": [
+      {
+        "english": "Current status data",
+        "chinese": "現況資料；每人只檢查一次；只知道檢查時是否已發病"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      }
+    ],
+    "dataType": "Current status data",
+    "primaryCategory": "Current-status data methods"
+  },
+  {
+    "id": "268",
+    "title": "Nonparametric estimation from current status data with competing risks",
+    "authors": "Nicholas P. Jewell, Mark J. van der Laan, Tanya Henneman",
+    "journal": "Biometrika (2003)",
+    "url": "https://doi.org/10.1093/biomet/90.1.183",
+    "summary": "Studies nonparametric estimation of cumulative incidence functions from current status competing-risks data. Discusses maximum likelihood estimation and simpler alternatives, illustrates methods using natural and operative menopause, and considers exact observation of one cause of failure before monitoring.",
+    "area": "Statistical methodology",
+    "year": 2003,
+    "topics": [
+      {
+        "english": "Competing risks",
+        "chinese": "競爭風險；次分布風險；多事件結局"
+      },
+      {
+        "english": "Current status data",
+        "chinese": "現況資料；每人只檢查一次；只知道檢查時是否已發病"
+      },
+      {
+        "english": "Survival analysis",
+        "chinese": "存活分析；事件時間；發病時間；設限資料"
+      },
+      {
+        "english": "Nonparametric inference",
+        "chinese": "無母數推論；NPMLE；單調估計"
+      },
+      {
+        "english": "Binary outcomes",
+        "chinese": "二元結果；是否發病；二元反應"
+      }
+    ],
+    "dataType": "Competing risks",
+    "primaryCategory": "Competing risks"
   }
 ];
